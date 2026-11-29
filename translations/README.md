@@ -41,7 +41,9 @@ in segment order:
   (`/data/translations/zh/*.jsonl`, see the dataloader).
 - **Repetition loops:** windows whose output ran into a repetition loop (0.4% of the Chinese
   windows) were translated again with a stronger repetition penalty. The few that still looped
-  are cut after the first repetition.
+  are cut after the first repetition. Where the new output ran on past the source (more than 16
+  times the source length, against 0.13% of normal windows), it is cut at the last sentence end
+  within that length.
 - **Quality:** these are unreviewed machine translations. In the D4064 pilot review (MQM), the
   main errors were in Tibetan case-particle parsing.
 
