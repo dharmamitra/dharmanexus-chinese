@@ -34,8 +34,14 @@ in segment order:
 - **Alignment:** each window's English is split back onto its segments by an exact search over
   the window that combines a Gale–Church-style length model with dictionary-based word
   alignment probabilities.
-- **Scope (Chinese):** the Taishō canon (`ZH_T*`) and the Manji Shinsan Zokuzōkyō / Xuzangjing
-  (`ZH_X*`). The Kanseki Repository (`ZH_KR*`) texts are not translated.
+- **Scope (Chinese):** all of `segments/`: the Taishō canon (`ZH_T*`), the Manji Shinsan
+  Zokuzōkyō / Xuzangjing (`ZH_X*`) and the Kanseki Repository (`ZH_KR*`, added 2026-11-29).
+- **Not in this folder:** `ZH_KR3k0013` and `ZH_KR3k0059` (two large encyclopedias). Their files are over
+  GitHub's 100 MB file limit, so they are loaded on the server as loose files
+  (`/data/translations/zh/*.jsonl`, see the dataloader).
+- **Repetition loops:** windows whose output ran into a repetition loop (0.4% of the Chinese
+  windows) were translated again with a stronger repetition penalty. The few that still looped
+  are cut after the first repetition.
 - **Quality:** these are unreviewed machine translations. In the D4064 pilot review (MQM), the
   main errors were in Tibetan case-particle parsing.
 
