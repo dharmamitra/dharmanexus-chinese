@@ -9,7 +9,7 @@
       {"unsandhied": "開元", "lemma": "開元", "tag": "proper noun"},
       {"unsandhied": "釋教", "lemma": "釋教", "tag": "proper noun"},
       {"unsandhied": "錄", "lemma": "錄", "tag": "noun"},
-      {"unsandhied": "略", "lemma": "略", "tag": "adverb"},
+      {"unsandhied": "略", "lemma": "略", "tag": "noun"},
       {"unsandhied": "出", "lemma": "出", "tag": "verb"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
       {"unsandhied": "第一", "lemma": "第一", "tag": "numeral"}
@@ -33,7 +33,8 @@
       {"unsandhied": "三", "lemma": "三", "tag": "noun"},
       {"unsandhied": "字", "lemma": "字", "tag": "noun"},
       {"unsandhied": "唐", "lemma": "唐", "tag": "proper noun"},
-      {"unsandhied": "西崇福寺", "lemma": "西崇福寺", "tag": "proper noun"},
+      {"unsandhied": "西崇福", "lemma": "西崇福", "tag": "proper noun"},
+      {"unsandhied": "寺", "lemma": "寺", "tag": "noun"},
       {"unsandhied": "沙門", "lemma": "沙門", "tag": "noun"},
       {"unsandhied": "智昇", "lemma": "智昇", "tag": "proper noun"},
       {"unsandhied": "撰", "lemma": "撰", "tag": "verb"}
@@ -41,8 +42,8 @@
     "named_entities": [
       {"text": "庚午歲", "type": "DATE", "words": [3, 5]},
       {"text": "唐", "type": "POLITY", "words": [7, 8]},
-      {"text": "西崇福寺", "type": "INSTITUTION", "words": [8, 9]},
-      {"text": "智昇", "type": "PERSON", "words": [10, 11]}
+      {"text": "西崇福寺", "type": "INSTITUTION", "words": [8, 10]},
+      {"text": "智昇", "type": "PERSON", "words": [11, 12]}
     ]
   },
   {
@@ -52,14 +53,12 @@
     "analyzed": "菩 薩 藏 三 藏 ",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T55n2155_p0724a06",
     "full_analysis": [
-      {"unsandhied": "菩", "lemma": "菩", "tag": "noun"},
-      {"unsandhied": "薩", "lemma": "薩", "tag": "noun"},
+      {"unsandhied": "菩薩", "lemma": "菩薩", "tag": "noun"},
       {"unsandhied": "藏", "lemma": "藏", "tag": "noun"},
-      {"unsandhied": "三藏", "lemma": "三藏", "tag": "numeral"}
+      {"unsandhied": "三", "lemma": "三", "tag": "noun"},
+      {"unsandhied": "藏", "lemma": "藏", "tag": "noun"}
     ],
-    "named_entities": [
-      {"text": "薩", "type": "TEXT", "words": [1, 2]}
-    ]
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T55_2155_001:0724a09_16",
@@ -160,16 +159,16 @@
       {"unsandhied": "計", "lemma": "計", "tag": "verb"},
       {"unsandhied": "四百八十三", "lemma": "四百八十三", "tag": "numeral"},
       {"unsandhied": "紙", "lemma": "紙", "tag": "noun"},
-      {"unsandhied": "薑", "lemma": "薑", "tag": "noun"},
+      {"unsandhied": "薑", "lemma": "薑", "tag": "proper noun"},
       {"unsandhied": "海", "lemma": "海", "tag": "noun"},
       {"unsandhied": "鹹", "lemma": "鹹", "tag": "noun"}
     ],
     "named_entities": [
-      {"text": "摩訶般若波羅蜜經", "type": "TEXT", "words": [0, 2]},
       {"text": "大品般若經", "type": "TEXT", "words": [6, 9]},
       {"text": "姚秦", "type": "POLITY", "words": [9, 10]},
       {"text": "鳩摩羅什", "type": "PERSON", "words": [11, 12]},
-      {"text": "僧叡", "type": "PERSON", "words": [13, 14]}
+      {"text": "僧叡", "type": "PERSON", "words": [13, 14]},
+      {"text": "薑海鹹", "type": "PERSON", "words": [19, 22]}
     ]
   },
   {
@@ -218,7 +217,7 @@
       {"unsandhied": "三百一十三", "lemma": "三百一十三", "tag": "numeral"},
       {"unsandhied": "紙", "lemma": "紙", "tag": "noun"},
       {"unsandhied": "河", "lemma": "河", "tag": "noun"},
-      {"unsandhied": "淡", "lemma": "淡", "tag": "adjective"}
+      {"unsandhied": "淡", "lemma": "淡", "tag": "noun"}
     ],
     "named_entities": [
       {"text": "光讚般若波羅蜜經", "type": "TEXT", "words": [0, 3]},
@@ -230,7 +229,8 @@
       {"text": "符秦", "type": "POLITY", "words": [21, 22]},
       {"text": "天竺", "type": "PLACE", "words": [22, 23]},
       {"text": "曇摩蜱", "type": "PERSON", "words": [24, 25]},
-      {"text": "竺佛念", "type": "PERSON", "words": [26, 27]}
+      {"text": "竺佛念", "type": "PERSON", "words": [26, 27]},
+      {"text": "河淡", "type": "TEXT", "words": [38, 40]}
     ]
   },
   {
@@ -264,12 +264,10 @@
       {"unsandhied": "鱗", "lemma": "鱗", "tag": "noun"}
     ],
     "named_entities": [
-      {"text": "道行般若波羅蜜經", "type": "TEXT", "words": [0, 3]},
       {"text": "般若道行品", "type": "TEXT", "words": [7, 10]},
       {"text": "後漢", "type": "POLITY", "words": [10, 11]},
       {"text": "月支", "type": "PLACE", "words": [11, 12]},
-      {"text": "支婁迦讖", "type": "PERSON", "words": [13, 14]},
-      {"text": "鱗", "type": "PERSON", "words": [21, 22]}
+      {"text": "支婁迦讖", "type": "PERSON", "words": [13, 14]}
     ]
   },
   {
@@ -299,8 +297,7 @@
     "named_entities": [
       {"text": "小品般若波羅蜜經", "type": "TEXT", "words": [0, 3]},
       {"text": "姚秦", "type": "POLITY", "words": [5, 6]},
-      {"text": "鳩摩羅什", "type": "PERSON", "words": [7, 8]},
-      {"text": "潛", "type": "PERSON", "words": [15, 16]}
+      {"text": "鳩摩羅什", "type": "PERSON", "words": [7, 8]}
     ]
   },
   {
@@ -317,7 +314,8 @@
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
       {"unsandhied": "亦", "lemma": "亦", "tag": "adverb"},
       {"unsandhied": "名", "lemma": "名", "tag": "verb"},
-      {"unsandhied": "大明度", "lemma": "大明度", "tag": "proper noun"},
+      {"unsandhied": "大明", "lemma": "大明", "tag": "proper noun"},
+      {"unsandhied": "度", "lemma": "度", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "吳", "lemma": "吳", "tag": "proper noun"},
       {"unsandhied": "月支", "lemma": "月支", "tag": "proper noun"},
@@ -341,7 +339,7 @@
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "十三", "lemma": "十三", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
-      {"unsandhied": "同", "lemma": "同", "tag": "adjective"},
+      {"unsandhied": "同", "lemma": "同", "tag": "verb"},
       {"unsandhied": "帙", "lemma": "帙", "tag": "noun"},
       {"unsandhied": "計", "lemma": "計", "tag": "verb"},
       {"unsandhied": "二百二十一", "lemma": "二百二十一", "tag": "numeral"},
@@ -350,14 +348,14 @@
     ],
     "named_entities": [
       {"text": "大明度無極經", "type": "TEXT", "words": [0, 3]},
-      {"text": "大明度經", "type": "TEXT", "words": [7, 9]},
-      {"text": "吳", "type": "POLITY", "words": [9, 10]},
-      {"text": "月支", "type": "PLACE", "words": [10, 11]},
-      {"text": "支謙", "type": "PERSON", "words": [12, 13]},
-      {"text": "勝天王般若波羅蜜經", "type": "TEXT", "words": [14, 17]},
-      {"text": "陳", "type": "POLITY", "words": [19, 20]},
-      {"text": "優禪尼國", "type": "PLACE", "words": [20, 22]},
-      {"text": "月婆首那", "type": "PERSON", "words": [24, 25]}
+      {"text": "大明度經", "type": "TEXT", "words": [7, 10]},
+      {"text": "吳", "type": "POLITY", "words": [10, 11]},
+      {"text": "月支", "type": "PLACE", "words": [11, 12]},
+      {"text": "支謙", "type": "PERSON", "words": [13, 14]},
+      {"text": "勝天王般若波羅蜜經", "type": "TEXT", "words": [15, 18]},
+      {"text": "陳", "type": "POLITY", "words": [20, 21]},
+      {"text": "優禪尼國", "type": "PLACE", "words": [21, 23]},
+      {"text": "月婆首那", "type": "PERSON", "words": [25, 26]}
     ]
   },
   {
@@ -370,23 +368,25 @@
       {"unsandhied": "文殊師利", "lemma": "文殊師利", "tag": "proper noun"},
       {"unsandhied": "所", "lemma": "所", "tag": "particle"},
       {"unsandhied": "說", "lemma": "說", "tag": "verb"},
-      {"unsandhied": "摩訶般若波羅蜜", "lemma": "摩訶般若波羅蜜", "tag": "proper noun"},
+      {"unsandhied": "摩訶", "lemma": "摩訶", "tag": "proper noun"},
+      {"unsandhied": "般若波羅蜜", "lemma": "般若波羅蜜", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "一", "lemma": "一", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
       {"unsandhied": "梁", "lemma": "梁", "tag": "proper noun"},
       {"unsandhied": "扶南", "lemma": "扶南", "tag": "proper noun"},
-      {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
+      {"unsandhied": "三", "lemma": "三", "tag": "numeral"},
+      {"unsandhied": "藏", "lemma": "藏", "tag": "noun"},
       {"unsandhied": "曼陀羅仙", "lemma": "曼陀羅仙", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
       {"unsandhied": "文殊師利", "lemma": "文殊師利", "tag": "proper noun"}
     ],
     "named_entities": [
-      {"text": "文殊師利所說摩訶般若波羅蜜經", "type": "TEXT", "words": [0, 5]},
-      {"text": "梁", "type": "POLITY", "words": [7, 8]},
-      {"text": "扶南", "type": "PLACE", "words": [8, 9]},
-      {"text": "曼陀羅仙", "type": "PERSON", "words": [10, 11]},
-      {"text": "文殊師利", "type": "TEXT", "words": [12, 13]}
+      {"text": "文殊師利所說摩訶般若波羅蜜經", "type": "TEXT", "words": [0, 6]},
+      {"text": "梁", "type": "POLITY", "words": [8, 9]},
+      {"text": "扶南", "type": "PLACE", "words": [9, 10]},
+      {"text": "曼陀羅仙", "type": "PERSON", "words": [12, 13]},
+      {"text": "文殊師利", "type": "TEXT", "words": [14, 15]}
     ]
   },
   {
@@ -404,7 +404,8 @@
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
       {"unsandhied": "梁", "lemma": "梁", "tag": "proper noun"},
       {"unsandhied": "扶南", "lemma": "扶南", "tag": "proper noun"},
-      {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
+      {"unsandhied": "三", "lemma": "三", "tag": "numeral"},
+      {"unsandhied": "藏", "lemma": "藏", "tag": "noun"},
       {"unsandhied": "僧伽婆羅", "lemma": "僧伽婆羅", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
       {"unsandhied": "濡首", "lemma": "濡首", "tag": "proper noun"},
@@ -414,11 +415,10 @@
       {"unsandhied": "分衛", "lemma": "分衛", "tag": "noun"}
     ],
     "named_entities": [
-      {"text": "所說般若波羅蜜經", "type": "TEXT", "words": [0, 4]},
       {"text": "梁", "type": "POLITY", "words": [6, 7]},
       {"text": "扶南", "type": "PLACE", "words": [7, 8]},
-      {"text": "僧伽婆羅", "type": "PERSON", "words": [9, 10]},
-      {"text": "濡首菩薩無上清淨分衛", "type": "TEXT", "words": [11, 16]}
+      {"text": "僧伽婆羅", "type": "PERSON", "words": [10, 11]},
+      {"text": "濡首菩薩無上清淨分衛", "type": "TEXT", "words": [12, 17]}
     ]
   },
   {
@@ -448,7 +448,6 @@
       {"unsandhied": "鳩摩羅", "lemma": "鳩摩羅", "tag": "proper noun"}
     ],
     "named_entities": [
-      {"text": "經", "type": "TEXT", "words": [0, 1]},
       {"text": "宋", "type": "POLITY", "words": [3, 4]},
       {"text": "朔公", "type": "PERSON", "words": [5, 6]},
       {"text": "南海郡", "type": "PLACE", "words": [7, 9]},
@@ -464,9 +463,9 @@
     "analyzed": "什譯金剛般若波羅蜜經一卷婆伽婆元魏天竺三藏菩提留支譯金剛般若",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T55n2155_p0724b26",
     "full_analysis": [
-      {"unsandhied": "什", "lemma": "什", "tag": "pronoun"},
+      {"unsandhied": "什", "lemma": "什", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
-      {"unsandhied": "金剛", "lemma": "金剛", "tag": "noun"},
+      {"unsandhied": "金剛", "lemma": "金剛", "tag": "proper noun"},
       {"unsandhied": "般若波羅蜜", "lemma": "般若波羅蜜", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "一", "lemma": "一", "tag": "numeral"},
@@ -516,7 +515,6 @@
       {"unsandhied": "隋", "lemma": "隋", "tag": "proper noun"}
     ],
     "named_entities": [
-      {"text": "波羅蜜經", "type": "TEXT", "words": [0, 2]},
       {"text": "祇樹林", "type": "INSTITUTION", "words": [4, 6]},
       {"text": "陳", "type": "POLITY", "words": [6, 7]},
       {"text": "天竺", "type": "PLACE", "words": [7, 8]},
@@ -532,7 +530,7 @@
     "analyzed": "大業中三藏笈多譯能斷金剛般若波羅蜜多經一卷室羅筏唐三藏玄奘譯",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T55n2155_p0724b26",
     "full_analysis": [
-      {"unsandhied": "大業", "lemma": "大業", "tag": "proper noun"},
+      {"unsandhied": "大業", "lemma": "大業", "tag": "numeral"},
       {"unsandhied": "中", "lemma": "中", "tag": "noun"},
       {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
       {"unsandhied": "笈多", "lemma": "笈多", "tag": "proper noun"},
@@ -574,8 +572,7 @@
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "一", "lemma": "一", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
-      {"unsandhied": "名稱", "lemma": "名稱", "tag": "proper noun"},
-      {"unsandhied": "城", "lemma": "城", "tag": "noun"},
+      {"unsandhied": "名稱城", "lemma": "名稱城", "tag": "proper noun"},
       {"unsandhied": "唐", "lemma": "唐", "tag": "proper noun"},
       {"unsandhied": "天后", "lemma": "天后", "tag": "proper noun"},
       {"unsandhied": "代", "lemma": "代", "tag": "noun"},
@@ -587,10 +584,10 @@
     "named_entities": [
       {"text": "內典錄", "type": "TEXT", "words": [1, 3]},
       {"text": "能斷金剛般若波羅蜜多經", "type": "TEXT", "words": [3, 7]},
-      {"text": "名稱城", "type": "PLACE", "words": [9, 11]},
-      {"text": "唐", "type": "POLITY", "words": [11, 12]},
-      {"text": "天后", "type": "PERSON", "words": [12, 13]},
-      {"text": "義淨", "type": "PERSON", "words": [15, 16]}
+      {"text": "名稱城", "type": "PLACE", "words": [9, 10]},
+      {"text": "唐", "type": "POLITY", "words": [10, 11]},
+      {"text": "天后", "type": "PERSON", "words": [11, 12]},
+      {"text": "義淨", "type": "PERSON", "words": [14, 15]}
     ]
   },
   {
@@ -611,22 +608,19 @@
       {"unsandhied": "一", "lemma": "一", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
       {"unsandhied": "唐", "lemma": "唐", "tag": "proper noun"},
-      {"unsandhied": "天", "lemma": "天", "tag": "proper noun"},
-      {"unsandhied": "后", "lemma": "后", "tag": "coordinating conjunction"},
+      {"unsandhied": "天后", "lemma": "天后", "tag": "proper noun"},
       {"unsandhied": "代", "lemma": "代", "tag": "noun"},
       {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
       {"unsandhied": "菩提流志", "lemma": "菩提流志", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
-      {"unsandhied": "仁王", "lemma": "仁王", "tag": "proper noun"},
-      {"unsandhied": "護", "lemma": "護", "tag": "proper noun"}
+      {"unsandhied": "仁王護", "lemma": "仁王護", "tag": "proper noun"}
     ],
     "named_entities": [
       {"text": "實相般若波羅蜜經", "type": "TEXT", "words": [5, 8]},
       {"text": "唐", "type": "POLITY", "words": [10, 11]},
-      {"text": "天", "type": "PERSON", "words": [11, 12]},
-      {"text": "后", "type": "DATE", "words": [12, 13]},
-      {"text": "菩提流志", "type": "PERSON", "words": [15, 16]},
-      {"text": "仁王護", "type": "TEXT", "words": [17, 19]}
+      {"text": "天后", "type": "PERSON", "words": [11, 12]},
+      {"text": "菩提流志", "type": "PERSON", "words": [14, 15]},
+      {"text": "仁王護", "type": "PERSON", "words": [16, 17]}
     ]
   },
   {
@@ -645,8 +639,7 @@
       {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
       {"unsandhied": "鳩摩羅什", "lemma": "鳩摩羅什", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
-      {"unsandhied": "般若波羅蜜多", "lemma": "般若波羅蜜多", "tag": "noun"},
-      {"unsandhied": "心", "lemma": "心", "tag": "noun"},
+      {"unsandhied": "般若波羅蜜多心", "lemma": "般若波羅蜜多心", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "一", "lemma": "一", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
@@ -657,8 +650,8 @@
       {"text": "國般若波羅蜜經", "type": "TEXT", "words": [0, 3]},
       {"text": "姚秦", "type": "POLITY", "words": [5, 6]},
       {"text": "鳩摩羅什", "type": "PERSON", "words": [7, 8]},
-      {"text": "般若波羅蜜多心經", "type": "TEXT", "words": [9, 12]},
-      {"text": "唐", "type": "POLITY", "words": [14, 15]}
+      {"text": "般若波羅蜜多心經", "type": "TEXT", "words": [9, 11]},
+      {"text": "唐", "type": "POLITY", "words": [13, 14]}
     ]
   },
   {
@@ -701,7 +694,7 @@
     "full_analysis": [
       {"unsandhied": "十五", "lemma": "十五", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
-      {"unsandhied": "同", "lemma": "同", "tag": "adjective"},
+      {"unsandhied": "同", "lemma": "同", "tag": "verb"},
       {"unsandhied": "帙", "lemma": "帙", "tag": "noun"},
       {"unsandhied": "計", "lemma": "計", "tag": "verb"},
       {"unsandhied": "一百九十九", "lemma": "一百九十九", "tag": "numeral"},
@@ -716,11 +709,9 @@
     "analyzed": "【翔】。",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T55n2155_p0724b26",
     "full_analysis": [
-      {"unsandhied": "翔", "lemma": "翔", "tag": "noun"}
+      {"unsandhied": "翔", "lemma": "翔", "tag": "proper noun"}
     ],
-    "named_entities": [
-      {"text": "翔", "type": "SCHOOL", "words": [0, 1]}
-    ]
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T55_2155_001:0724c02_37",
@@ -738,7 +729,8 @@
       {"unsandhied": "八十二", "lemma": "八十二", "tag": "numeral"},
       {"unsandhied": "部", "lemma": "部", "tag": "noun"},
       {"unsandhied": "大", "lemma": "大", "tag": "adjective"},
-      {"unsandhied": "寶積", "lemma": "寶積", "tag": "noun"},
+      {"unsandhied": "寶", "lemma": "寶", "tag": "noun"},
+      {"unsandhied": "積", "lemma": "積", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "一百二十", "lemma": "一百二十", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
@@ -767,13 +759,13 @@
       {"unsandhied": "字", "lemma": "字", "tag": "noun"}
     ],
     "named_entities": [
-      {"text": "寶積部", "type": "SCHOOL", "words": [0, 2]},
-      {"text": "寶積部", "type": "SCHOOL", "words": [2, 4]},
+      {"text": "寶積", "type": "TEXT", "words": [2, 3]},
       {"text": "秦", "type": "POLITY", "words": [4, 5]},
-      {"text": "大寶積經", "type": "TEXT", "words": [8, 11]},
-      {"text": "唐", "type": "POLITY", "words": [13, 14]},
-      {"text": "南天竺", "type": "PLACE", "words": [14, 15]},
-      {"text": "菩提流志", "type": "PERSON", "words": [16, 17]}
+      {"text": "大寶積經", "type": "TEXT", "words": [8, 12]},
+      {"text": "唐", "type": "POLITY", "words": [14, 15]},
+      {"text": "南天竺", "type": "PLACE", "words": [15, 16]},
+      {"text": "菩提流志", "type": "PERSON", "words": [17, 18]},
+      {"text": "火", "type": "DEITY", "words": [27, 28]}
     ]
   },
   {
@@ -861,8 +853,7 @@
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T55n2155_p0724c20",
     "full_analysis": [
       {"unsandhied": "阿閦", "lemma": "阿閦", "tag": "proper noun"},
-      {"unsandhied": "佛", "lemma": "佛", "tag": "noun"},
-      {"unsandhied": "國", "lemma": "國", "tag": "noun"},
+      {"unsandhied": "佛國", "lemma": "佛國", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "二", "lemma": "二", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
@@ -871,8 +862,7 @@
       {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
       {"unsandhied": "支婁迦讖", "lemma": "支婁迦讖", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
-      {"unsandhied": "大", "lemma": "大", "tag": "adjective"},
-      {"unsandhied": "乘", "lemma": "乘", "tag": "noun"},
+      {"unsandhied": "大乘", "lemma": "大乘", "tag": "adjective"},
       {"unsandhied": "十", "lemma": "十", "tag": "numeral"},
       {"unsandhied": "法", "lemma": "法", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
@@ -942,7 +932,7 @@
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "八", "lemma": "八", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
-      {"unsandhied": "同", "lemma": "同", "tag": "verb"},
+      {"unsandhied": "同", "lemma": "同", "tag": "adjective"},
       {"unsandhied": "帙", "lemma": "帙", "tag": "noun"},
       {"unsandhied": "計", "lemma": "計", "tag": "verb"},
       {"unsandhied": "一百四十四", "lemma": "一百四十四", "tag": "numeral"},
@@ -950,32 +940,31 @@
       {"unsandhied": "服", "lemma": "服", "tag": "noun"}
     ],
     "named_entities": [
-      {"text": "阿閦佛國經", "type": "TEXT", "words": [0, 4]},
-      {"text": "後漢", "type": "POLITY", "words": [6, 7]},
-      {"text": "月支", "type": "PLACE", "words": [7, 8]},
-      {"text": "支婁迦讖", "type": "PERSON", "words": [9, 10]},
-      {"text": "大乘十法經", "type": "TEXT", "words": [11, 16]},
-      {"text": "王舍城", "type": "PLACE", "words": [22, 23]},
-      {"text": "梁", "type": "POLITY", "words": [23, 24]},
-      {"text": "扶南", "type": "PLACE", "words": [24, 25]},
-      {"text": "僧伽婆羅", "type": "PERSON", "words": [26, 27]},
-      {"text": "普門品經", "type": "TEXT", "words": [28, 31]},
-      {"text": "普門經", "type": "TEXT", "words": [35, 37]},
-      {"text": "西晉", "type": "POLITY", "words": [37, 38]},
-      {"text": "竺法護", "type": "PERSON", "words": [39, 40]},
-      {"text": "胞胎經", "type": "TEXT", "words": [41, 43]},
-      {"text": "胞胎受身經", "type": "TEXT", "words": [47, 50]},
-      {"text": "西晉", "type": "POLITY", "words": [50, 51]},
-      {"text": "竺法護", "type": "PERSON", "words": [52, 53]},
-      {"text": "文殊師利佛土嚴淨經", "type": "TEXT", "words": [54, 59]},
-      {"text": "西晉", "type": "POLITY", "words": [61, 62]},
-      {"text": "竺法護", "type": "PERSON", "words": [63, 64]},
-      {"text": "法鏡經", "type": "TEXT", "words": [65, 67]},
-      {"text": "後漢", "type": "POLITY", "words": [69, 70]},
-      {"text": "安息", "type": "PLACE", "words": [70, 71]},
-      {"text": "安玄", "type": "PERSON", "words": [72, 73]},
-      {"text": "嚴佛調", "type": "PERSON", "words": [75, 76]},
-      {"text": "服", "type": "TEXT", "words": [87, 88]}
+      {"text": "阿閦佛國經", "type": "TEXT", "words": [0, 3]},
+      {"text": "後漢", "type": "POLITY", "words": [5, 6]},
+      {"text": "月支", "type": "PLACE", "words": [6, 7]},
+      {"text": "支婁迦讖", "type": "PERSON", "words": [8, 9]},
+      {"text": "大乘十法經", "type": "TEXT", "words": [10, 14]},
+      {"text": "王舍城", "type": "PLACE", "words": [20, 21]},
+      {"text": "梁", "type": "POLITY", "words": [21, 22]},
+      {"text": "扶南", "type": "PLACE", "words": [22, 23]},
+      {"text": "僧伽婆羅", "type": "PERSON", "words": [24, 25]},
+      {"text": "普門品經", "type": "TEXT", "words": [26, 29]},
+      {"text": "普門經", "type": "TEXT", "words": [33, 35]},
+      {"text": "西晉", "type": "POLITY", "words": [35, 36]},
+      {"text": "竺法護", "type": "PERSON", "words": [37, 38]},
+      {"text": "胞胎經", "type": "TEXT", "words": [39, 41]},
+      {"text": "胞胎受身經", "type": "TEXT", "words": [45, 48]},
+      {"text": "西晉", "type": "POLITY", "words": [48, 49]},
+      {"text": "竺法護", "type": "PERSON", "words": [50, 51]},
+      {"text": "文殊師利佛土嚴淨經", "type": "TEXT", "words": [52, 57]},
+      {"text": "西晉", "type": "POLITY", "words": [59, 60]},
+      {"text": "竺法護", "type": "PERSON", "words": [61, 62]},
+      {"text": "法鏡經", "type": "TEXT", "words": [63, 65]},
+      {"text": "後漢", "type": "POLITY", "words": [67, 68]},
+      {"text": "安息", "type": "PLACE", "words": [68, 69]},
+      {"text": "安玄", "type": "PERSON", "words": [70, 71]},
+      {"text": "嚴佛調", "type": "PERSON", "words": [73, 74]}
     ]
   },
   {
@@ -985,7 +974,7 @@
     "analyzed": "郁迦羅越問菩薩行經二卷西晉三藏竺法護譯幻士仁賢經一卷西晉三藏",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T55n2155_p0725a05",
     "full_analysis": [
-      {"unsandhied": "郁迦羅越", "lemma": "郁迦羅越", "tag": "noun"},
+      {"unsandhied": "郁迦羅越", "lemma": "郁迦羅越", "tag": "proper noun"},
       {"unsandhied": "問", "lemma": "問", "tag": "noun"},
       {"unsandhied": "菩薩", "lemma": "菩薩", "tag": "noun"},
       {"unsandhied": "行", "lemma": "行", "tag": "noun"},
@@ -996,7 +985,7 @@
       {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
       {"unsandhied": "竺法護", "lemma": "竺法護", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
-      {"unsandhied": "幻士", "lemma": "幻士", "tag": "noun"},
+      {"unsandhied": "幻士", "lemma": "幻士", "tag": "proper noun"},
       {"unsandhied": "仁賢", "lemma": "仁賢", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "一", "lemma": "一", "tag": "numeral"},
@@ -1036,15 +1025,16 @@
       {"unsandhied": "顯", "lemma": "顯", "tag": "verb"},
       {"unsandhied": "人名", "lemma": "人名", "tag": "noun"},
       {"unsandhied": "年代", "lemma": "年代", "tag": "noun"},
-      {"unsandhied": "發覺淨心", "lemma": "發覺淨心", "tag": "noun"},
+      {"unsandhied": "發覺", "lemma": "發覺", "tag": "noun"},
+      {"unsandhied": "淨", "lemma": "淨", "tag": "noun"},
+      {"unsandhied": "心", "lemma": "心", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "二", "lemma": "二", "tag": "numeral"}
     ],
     "named_entities": [
       {"text": "竺法護", "type": "PERSON", "words": [0, 1]},
       {"text": "決定毘尼經", "type": "TEXT", "words": [2, 5]},
-      {"text": "燉煌", "type": "PLACE", "words": [11, 12]},
-      {"text": "發覺淨心經", "type": "TEXT", "words": [17, 19]}
+      {"text": "燉煌", "type": "PLACE", "words": [11, 12]}
     ]
   },
   {
@@ -1143,7 +1133,6 @@
       {"unsandhied": "竺法護", "lemma": "竺法護", "tag": "proper noun"}
     ],
     "named_entities": [
-      {"text": "阿術達菩薩經", "type": "TEXT", "words": [0, 3]},
       {"text": "西晉", "type": "POLITY", "words": [5, 6]},
       {"text": "竺法護", "type": "PERSON", "words": [7, 8]},
       {"text": "離垢施女經", "type": "TEXT", "words": [9, 12]},
@@ -1190,8 +1179,7 @@
     "analyzed": "得 無 垢 女 經 一 卷 元 魏 婆 羅 門 瞿 曇 般 若 流 支 譯 文 殊 師 利 所 說 不 思 議 佛 境 界 經 二 卷 唐 三 藏 菩 提 流 志 譯 南 多 天 后 代 三 字 如幻三昧 經 三 卷 西 晉 三 藏 竺 法 護 譯 聖 善 住 意 天 子 所 問 經 三 卷 元 魏 婆 羅 門 瞿 曇 般 若 流 支 譯 第 三 譯  七 譯 四 闕 太 子 刷 護 經 一 卷 西 晉 三 藏 竺 法 護 譯 太 子 和 休 經 一 卷 僧 祐 錄 云 安 公 錄 中 失 譯 上 六 經 十 一 卷 同 帙 計 一 百 七 十 五 紙   裳   ",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T55n2155_p0725a15",
     "full_analysis": [
-      {"unsandhied": "得", "lemma": "得", "tag": "proper noun"},
-      {"unsandhied": "無垢", "lemma": "無垢", "tag": "verb"},
+      {"unsandhied": "得無垢", "lemma": "得無垢", "tag": "proper noun"},
       {"unsandhied": "女", "lemma": "女", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "一", "lemma": "一", "tag": "numeral"},
@@ -1226,9 +1214,11 @@
       {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
       {"unsandhied": "竺法護", "lemma": "竺法護", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
-      {"unsandhied": "聖善住意", "lemma": "聖善住意", "tag": "noun"},
+      {"unsandhied": "聖", "lemma": "聖", "tag": "proper noun"},
+      {"unsandhied": "善住意", "lemma": "善住意", "tag": "adjective"},
       {"unsandhied": "天子", "lemma": "天子", "tag": "noun"},
-      {"unsandhied": "所問", "lemma": "所問", "tag": "particle"},
+      {"unsandhied": "所", "lemma": "所", "tag": "noun"},
+      {"unsandhied": "問", "lemma": "問", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "三", "lemma": "三", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
@@ -1277,24 +1267,23 @@
       {"unsandhied": "裳", "lemma": "裳", "tag": "noun"}
     ],
     "named_entities": [
-      {"text": "得無垢女經", "type": "TEXT", "words": [0, 4]},
-      {"text": "元魏", "type": "POLITY", "words": [6, 7]},
-      {"text": "瞿曇般若流支", "type": "PERSON", "words": [8, 9]},
-      {"text": "文殊師利所說不思議佛境界經", "type": "TEXT", "words": [10, 17]},
-      {"text": "唐", "type": "POLITY", "words": [19, 20]},
-      {"text": "菩提流志", "type": "PERSON", "words": [21, 22]},
-      {"text": "南多天后代三字如幻三昧經", "type": "TEXT", "words": [23, 30]},
-      {"text": "西晉", "type": "POLITY", "words": [32, 33]},
-      {"text": "竺法護", "type": "PERSON", "words": [34, 35]},
-      {"text": "聖善住意天子所問經", "type": "TEXT", "words": [36, 40]},
-      {"text": "元魏", "type": "POLITY", "words": [42, 43]},
-      {"text": "瞿曇般若流支", "type": "PERSON", "words": [44, 45]},
-      {"text": "太子刷護經", "type": "TEXT", "words": [52, 55]},
-      {"text": "西晉", "type": "POLITY", "words": [57, 58]},
-      {"text": "竺法護", "type": "PERSON", "words": [59, 60]},
-      {"text": "太子和休經", "type": "TEXT", "words": [61, 64]},
-      {"text": "僧祐錄", "type": "TEXT", "words": [66, 68]},
-      {"text": "安公錄", "type": "TEXT", "words": [69, 71]}
+      {"text": "元魏", "type": "POLITY", "words": [5, 6]},
+      {"text": "瞿曇般若流支", "type": "PERSON", "words": [7, 8]},
+      {"text": "文殊師利所說不思議佛境界經", "type": "TEXT", "words": [9, 16]},
+      {"text": "唐", "type": "POLITY", "words": [18, 19]},
+      {"text": "菩提流志", "type": "PERSON", "words": [20, 21]},
+      {"text": "南多天后代三字如幻三昧經", "type": "TEXT", "words": [22, 29]},
+      {"text": "西晉", "type": "POLITY", "words": [31, 32]},
+      {"text": "竺法護", "type": "PERSON", "words": [33, 34]},
+      {"text": "聖善住意天子所問經", "type": "TEXT", "words": [35, 41]},
+      {"text": "元魏", "type": "POLITY", "words": [43, 44]},
+      {"text": "瞿曇般若流支", "type": "PERSON", "words": [45, 46]},
+      {"text": "太子刷護經", "type": "TEXT", "words": [53, 56]},
+      {"text": "西晉", "type": "POLITY", "words": [58, 59]},
+      {"text": "竺法護", "type": "PERSON", "words": [60, 61]},
+      {"text": "太子和休經", "type": "TEXT", "words": [62, 65]},
+      {"text": "僧祐錄", "type": "TEXT", "words": [67, 69]},
+      {"text": "安公錄", "type": "TEXT", "words": [70, 72]}
     ]
   },
   {
@@ -1358,7 +1347,7 @@
     "analyzed": "要慧經一卷後漢安息三藏安世高譯彌勒菩薩所問本願經一卷西晉三藏",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T55n2155_p0725b02",
     "full_analysis": [
-      {"unsandhied": "要", "lemma": "要", "tag": "noun"},
+      {"unsandhied": "要", "lemma": "要", "tag": "adjective"},
       {"unsandhied": "慧", "lemma": "慧", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "一", "lemma": "一", "tag": "numeral"},
@@ -1370,7 +1359,8 @@
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
       {"unsandhied": "彌勒", "lemma": "彌勒", "tag": "proper noun"},
       {"unsandhied": "菩薩", "lemma": "菩薩", "tag": "noun"},
-      {"unsandhied": "所問", "lemma": "所問", "tag": "particle"},
+      {"unsandhied": "所", "lemma": "所", "tag": "particle"},
+      {"unsandhied": "問", "lemma": "問", "tag": "verb"},
       {"unsandhied": "本願", "lemma": "本願", "tag": "adjective"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "一", "lemma": "一", "tag": "numeral"},
@@ -1379,12 +1369,11 @@
       {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"}
     ],
     "named_entities": [
-      {"text": "要慧經", "type": "TEXT", "words": [0, 3]},
       {"text": "後漢", "type": "POLITY", "words": [5, 6]},
       {"text": "安息", "type": "PLACE", "words": [6, 7]},
       {"text": "安世高", "type": "PERSON", "words": [8, 9]},
-      {"text": "彌勒菩薩所問本願經", "type": "TEXT", "words": [10, 15]},
-      {"text": "西晉", "type": "POLITY", "words": [17, 18]}
+      {"text": "彌勒菩薩所問本願經", "type": "TEXT", "words": [10, 16]},
+      {"text": "西晉", "type": "POLITY", "words": [18, 19]}
     ]
   },
   {
@@ -1408,8 +1397,9 @@
       {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
       {"unsandhied": "支婁迦讖", "lemma": "支婁迦讖", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
-      {"unsandhied": "摩訶衍", "lemma": "摩訶衍", "tag": "noun"},
-      {"unsandhied": "寶嚴", "lemma": "寶嚴", "tag": "adjective"},
+      {"unsandhied": "摩訶衍", "lemma": "摩訶衍", "tag": "proper noun"},
+      {"unsandhied": "寶", "lemma": "寶", "tag": "noun"},
+      {"unsandhied": "嚴", "lemma": "嚴", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"}
     ],
     "named_entities": [
@@ -1418,7 +1408,7 @@
       {"text": "後漢", "type": "POLITY", "words": [9, 10]},
       {"text": "月支", "type": "PLACE", "words": [10, 11]},
       {"text": "支婁迦讖", "type": "PERSON", "words": [12, 13]},
-      {"text": "摩訶衍寶嚴經", "type": "TEXT", "words": [14, 17]}
+      {"text": "摩訶衍寶嚴經", "type": "TEXT", "words": [14, 18]}
     ]
   },
   {
@@ -1435,7 +1425,7 @@
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
       {"unsandhied": "失", "lemma": "失", "tag": "verb"},
       {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
-      {"unsandhied": "名", "lemma": "名", "tag": "noun"},
+      {"unsandhied": "名", "lemma": "名", "tag": "verb"},
       {"unsandhied": "勝鬘", "lemma": "勝鬘", "tag": "proper noun"},
       {"unsandhied": "師子", "lemma": "師子", "tag": "noun"},
       {"unsandhied": "吼", "lemma": "吼", "tag": "noun"},
@@ -1455,7 +1445,6 @@
     "named_entities": [
       {"text": "晉", "type": "POLITY", "words": [2, 3]},
       {"text": "勝鬘", "type": "PERSON", "words": [8, 9]},
-      {"text": "師子吼一乘大方便方廣經", "type": "TEXT", "words": [9, 17]},
       {"text": "宋", "type": "POLITY", "words": [19, 20]},
       {"text": "天竺", "type": "PLACE", "words": [20, 21]},
       {"text": "求", "type": "PERSON", "words": [22, 23]}
@@ -1468,10 +1457,9 @@
     "analyzed": "那跋陀羅譯毘耶婆問經二卷元魏婆羅門瞿曇般若流支譯上八經十一卷",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T55n2155_p0725b02",
     "full_analysis": [
-      {"unsandhied": "那跋陀羅", "lemma": "那跋陀羅", "tag": "pronoun"},
+      {"unsandhied": "那跋陀羅", "lemma": "那跋陀羅", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
-      {"unsandhied": "毘耶婆", "lemma": "毘耶婆", "tag": "proper noun"},
-      {"unsandhied": "問", "lemma": "問", "tag": "noun"},
+      {"unsandhied": "毘耶婆問", "lemma": "毘耶婆問", "tag": "proper noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "二", "lemma": "二", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
@@ -1487,9 +1475,9 @@
     ],
     "named_entities": [
       {"text": "那跋陀羅", "type": "PERSON", "words": [0, 1]},
-      {"text": "毘耶婆問經", "type": "TEXT", "words": [2, 5]},
-      {"text": "元魏", "type": "POLITY", "words": [7, 8]},
-      {"text": "瞿曇般若流支", "type": "PERSON", "words": [9, 10]}
+      {"text": "毘耶婆問經", "type": "TEXT", "words": [2, 4]},
+      {"text": "元魏", "type": "POLITY", "words": [6, 7]},
+      {"text": "瞿曇般若流支", "type": "PERSON", "words": [8, 9]}
     ]
   },
   {
@@ -1525,8 +1513,8 @@
     "analyzed": "大 集 部 大 集 部 總 二 十 四 部 一 百 四 十 二 卷 大 方 等 大 集 經 三 十 卷 北 涼 天 竺 三 藏 曇 無 讖 於 姑 臧 譯 自 四 帙 計 八 百 四 十 九 紙   位   讓   國   有   ",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T55n2155_p0725b06",
     "full_analysis": [
-      {"unsandhied": "大集", "lemma": "大集", "tag": "noun"},
-      {"unsandhied": "部", "lemma": "部", "tag": "noun"},
+      {"unsandhied": "大", "lemma": "大", "tag": "noun"},
+      {"unsandhied": "集部", "lemma": "集部", "tag": "noun"},
       {"unsandhied": "大", "lemma": "大", "tag": "noun"},
       {"unsandhied": "集", "lemma": "集", "tag": "noun"},
       {"unsandhied": "部", "lemma": "部", "tag": "noun"},
@@ -1535,8 +1523,7 @@
       {"unsandhied": "部", "lemma": "部", "tag": "noun"},
       {"unsandhied": "一百四十二", "lemma": "一百四十二", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
-      {"unsandhied": "大", "lemma": "大", "tag": "proper noun"},
-      {"unsandhied": "方等", "lemma": "方等", "tag": "noun"},
+      {"unsandhied": "大方等", "lemma": "大方等", "tag": "proper noun"},
       {"unsandhied": "大集", "lemma": "大集", "tag": "adjective"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "三十", "lemma": "三十", "tag": "numeral"},
@@ -1560,16 +1547,14 @@
       {"unsandhied": "有", "lemma": "有", "tag": "verb"}
     ],
     "named_entities": [
-      {"text": "大集", "type": "TEXT", "words": [0, 1]},
-      {"text": "部", "type": "SCHOOL", "words": [1, 2]},
+      {"text": "大", "type": "TEXT", "words": [0, 1]},
       {"text": "大", "type": "TEXT", "words": [2, 3]},
-      {"text": "集", "type": "SCHOOL", "words": [3, 4]},
-      {"text": "大方等大集經", "type": "TEXT", "words": [10, 14]},
-      {"text": "北涼", "type": "POLITY", "words": [16, 17]},
-      {"text": "天竺", "type": "PLACE", "words": [17, 18]},
-      {"text": "曇無讖", "type": "PERSON", "words": [19, 20]},
-      {"text": "姑臧", "type": "PLACE", "words": [21, 22]},
-      {"text": "位讓國", "type": "PLACE", "words": [29, 32]}
+      {"text": "大方等大集經", "type": "TEXT", "words": [10, 13]},
+      {"text": "北涼", "type": "POLITY", "words": [15, 16]},
+      {"text": "天竺", "type": "PLACE", "words": [16, 17]},
+      {"text": "曇無讖", "type": "PERSON", "words": [18, 19]},
+      {"text": "姑臧", "type": "PLACE", "words": [20, 21]},
+      {"text": "位", "type": "PERSON", "words": [28, 29]}
     ]
   },
   {
@@ -1635,11 +1620,9 @@
       {"unsandhied": "陶", "lemma": "陶", "tag": "proper noun"}
     ],
     "named_entities": [
-      {"text": "大集月藏經", "type": "TEXT", "words": [0, 4]},
       {"text": "高齊", "type": "POLITY", "words": [6, 7]},
       {"text": "天竺", "type": "PLACE", "words": [7, 8]},
-      {"text": "那連提耶舍", "type": "PERSON", "words": [9, 10]},
-      {"text": "陶", "type": "TEXT", "words": [17, 18]}
+      {"text": "那連提耶舍", "type": "PERSON", "words": [9, 10]}
     ]
   },
   {
@@ -1650,11 +1633,9 @@
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T55n2155_p0725b12",
     "full_analysis": [
       {"unsandhied": "大乘", "lemma": "大乘", "tag": "adjective"},
-      {"unsandhied": "大", "lemma": "大", "tag": "adjective"},
-      {"unsandhied": "集", "lemma": "集", "tag": "noun"},
+      {"unsandhied": "大集", "lemma": "大集", "tag": "adjective"},
       {"unsandhied": "地藏", "lemma": "地藏", "tag": "noun"},
-      {"unsandhied": "十", "lemma": "十", "tag": "noun"},
-      {"unsandhied": "輪", "lemma": "輪", "tag": "noun"},
+      {"unsandhied": "十輪", "lemma": "十輪", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "十", "lemma": "十", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
@@ -1671,10 +1652,10 @@
       {"unsandhied": "唐", "lemma": "唐", "tag": "proper noun"}
     ],
     "named_entities": [
-      {"text": "大乘大集地藏十輪經", "type": "TEXT", "words": [0, 7]},
-      {"text": "唐", "type": "POLITY", "words": [9, 10]},
-      {"text": "玄奘", "type": "PERSON", "words": [11, 12]},
-      {"text": "唐", "type": "POLITY", "words": [19, 20]}
+      {"text": "大乘大集地藏十輪經", "type": "TEXT", "words": [0, 5]},
+      {"text": "唐", "type": "POLITY", "words": [7, 8]},
+      {"text": "玄奘", "type": "PERSON", "words": [9, 10]},
+      {"text": "唐", "type": "POLITY", "words": [17, 18]}
     ]
   },
   {
@@ -1684,14 +1665,14 @@
     "analyzed": "大 方 廣 十 輪 經 八 卷 失 譯 大 集 須 彌 藏 經 二 卷 高 齊 天 竺 三 藏 那 連 提 舍 共 法 智 譯 上 二 經 十 卷 同 帙 計 一 百 五 十 三 紙   弔   ",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T55n2155_p0725b16",
     "full_analysis": [
-      {"unsandhied": "大方廣", "lemma": "大方廣", "tag": "proper noun"},
+      {"unsandhied": "大方廣", "lemma": "大方廣", "tag": "adjective"},
       {"unsandhied": "十輪", "lemma": "十輪", "tag": "proper noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "八", "lemma": "八", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
       {"unsandhied": "失", "lemma": "失", "tag": "verb"},
-      {"unsandhied": "譯", "lemma": "譯", "tag": "noun"},
-      {"unsandhied": "大集", "lemma": "大集", "tag": "proper noun"},
+      {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
+      {"unsandhied": "大集", "lemma": "大集", "tag": "adjective"},
       {"unsandhied": "須彌", "lemma": "須彌", "tag": "proper noun"},
       {"unsandhied": "藏", "lemma": "藏", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
@@ -1699,7 +1680,8 @@
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
       {"unsandhied": "高齊", "lemma": "高齊", "tag": "proper noun"},
       {"unsandhied": "天竺", "lemma": "天竺", "tag": "proper noun"},
-      {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
+      {"unsandhied": "三", "lemma": "三", "tag": "numeral"},
+      {"unsandhied": "藏", "lemma": "藏", "tag": "noun"},
       {"unsandhied": "那連提舍", "lemma": "那連提舍", "tag": "proper noun"},
       {"unsandhied": "共", "lemma": "共", "tag": "adposition"},
       {"unsandhied": "法智", "lemma": "法智", "tag": "proper noun"},
@@ -1709,7 +1691,7 @@
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "十", "lemma": "十", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
-      {"unsandhied": "同", "lemma": "同", "tag": "adjective"},
+      {"unsandhied": "同", "lemma": "同", "tag": "verb"},
       {"unsandhied": "帙", "lemma": "帙", "tag": "noun"},
       {"unsandhied": "計", "lemma": "計", "tag": "verb"},
       {"unsandhied": "一百五十三", "lemma": "一百五十三", "tag": "numeral"},
@@ -1721,8 +1703,8 @@
       {"text": "大集須彌藏經", "type": "TEXT", "words": [7, 11]},
       {"text": "高齊", "type": "POLITY", "words": [13, 14]},
       {"text": "天竺", "type": "PLACE", "words": [14, 15]},
-      {"text": "那連提舍", "type": "PERSON", "words": [16, 17]},
-      {"text": "法智", "type": "PERSON", "words": [18, 19]}
+      {"text": "那連提舍", "type": "PERSON", "words": [17, 18]},
+      {"text": "法智", "type": "PERSON", "words": [19, 20]}
     ]
   },
   {
@@ -1739,7 +1721,7 @@
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
       {"unsandhied": "姚秦", "lemma": "姚秦", "tag": "proper noun"},
       {"unsandhied": "罽賓", "lemma": "罽賓", "tag": "proper noun"},
-      {"unsandhied": "三", "lemma": "三", "tag": "noun"},
+      {"unsandhied": "三", "lemma": "三", "tag": "numeral"},
       {"unsandhied": "藏", "lemma": "藏", "tag": "noun"},
       {"unsandhied": "佛陀耶舍", "lemma": "佛陀耶舍", "tag": "proper noun"},
       {"unsandhied": "歸", "lemma": "歸", "tag": "verb"},
@@ -1753,7 +1735,7 @@
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
       {"unsandhied": "宋", "lemma": "宋", "tag": "proper noun"},
       {"unsandhied": "罽賓", "lemma": "罽賓", "tag": "proper noun"},
-      {"unsandhied": "三", "lemma": "三", "tag": "noun"},
+      {"unsandhied": "三", "lemma": "三", "tag": "numeral"},
       {"unsandhied": "藏", "lemma": "藏", "tag": "noun"},
       {"unsandhied": "曇摩蜜多", "lemma": "曇摩蜜多", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
@@ -1764,22 +1746,25 @@
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
       {"unsandhied": "隋", "lemma": "隋", "tag": "proper noun"},
       {"unsandhied": "天竺", "lemma": "天竺", "tag": "proper noun"},
-      {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
+      {"unsandhied": "三", "lemma": "三", "tag": "noun"},
+      {"unsandhied": "藏", "lemma": "藏", "tag": "noun"},
       {"unsandhied": "闍那崛多", "lemma": "闍那崛多", "tag": "proper noun"},
       {"unsandhied": "等", "lemma": "等", "tag": "particle"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
-      {"unsandhied": "觀虛空藏", "lemma": "觀虛空藏", "tag": "verb"},
+      {"unsandhied": "觀虛空藏", "lemma": "觀虛空藏", "tag": "proper noun"},
       {"unsandhied": "菩薩", "lemma": "菩薩", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "一", "lemma": "一", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
       {"unsandhied": "宋", "lemma": "宋", "tag": "proper noun"},
       {"unsandhied": "罽賓", "lemma": "罽賓", "tag": "proper noun"},
-      {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
+      {"unsandhied": "三", "lemma": "三", "tag": "numeral"},
+      {"unsandhied": "藏", "lemma": "藏", "tag": "noun"},
       {"unsandhied": "曇摩蜜多", "lemma": "曇摩蜜多", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
       {"unsandhied": "菩薩", "lemma": "菩薩", "tag": "noun"},
-      {"unsandhied": "念佛三昧", "lemma": "念佛三昧", "tag": "noun"},
+      {"unsandhied": "念佛", "lemma": "念佛", "tag": "noun"},
+      {"unsandhied": "三昧", "lemma": "三昧", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "六", "lemma": "六", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
@@ -1815,16 +1800,16 @@
       {"text": "虛空孕菩薩經", "type": "TEXT", "words": [25, 28]},
       {"text": "隋", "type": "POLITY", "words": [30, 31]},
       {"text": "天竺", "type": "PLACE", "words": [31, 32]},
-      {"text": "闍那崛多", "type": "PERSON", "words": [33, 34]},
-      {"text": "觀虛空藏菩薩經", "type": "TEXT", "words": [36, 39]},
-      {"text": "宋", "type": "POLITY", "words": [41, 42]},
-      {"text": "罽賓", "type": "PLACE", "words": [42, 43]},
-      {"text": "曇摩蜜多", "type": "PERSON", "words": [44, 45]},
-      {"text": "菩薩念佛三昧經", "type": "TEXT", "words": [46, 49]},
-      {"text": "宋", "type": "POLITY", "words": [51, 52]},
-      {"text": "天竺", "type": "PLACE", "words": [52, 53]},
-      {"text": "功德直", "type": "PERSON", "words": [54, 55]},
-      {"text": "玄暢", "type": "PERSON", "words": [56, 57]}
+      {"text": "闍那崛多", "type": "PERSON", "words": [34, 35]},
+      {"text": "觀虛空藏菩薩經", "type": "TEXT", "words": [37, 40]},
+      {"text": "宋", "type": "POLITY", "words": [42, 43]},
+      {"text": "罽賓", "type": "PLACE", "words": [43, 44]},
+      {"text": "曇摩蜜多", "type": "PERSON", "words": [46, 47]},
+      {"text": "菩薩念佛三昧經", "type": "TEXT", "words": [48, 52]},
+      {"text": "宋", "type": "POLITY", "words": [54, 55]},
+      {"text": "天竺", "type": "PLACE", "words": [55, 56]},
+      {"text": "功德直", "type": "PERSON", "words": [57, 58]},
+      {"text": "玄暢", "type": "PERSON", "words": [59, 60]}
     ]
   },
   {
@@ -1834,16 +1819,19 @@
     "analyzed": "大 方 等 大 集 菩 薩 念佛三昧 經 十 卷 隋 天 竺 三 藏 達 摩 笈 多 譯 第 二 譯 自 一 帙 計 一 百 三 十 八 紙   伐   ",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T55n2155_p0725c01",
     "full_analysis": [
-      {"unsandhied": "大方等", "lemma": "大方等", "tag": "adjective"},
+      {"unsandhied": "大", "lemma": "大", "tag": "adjective"},
+      {"unsandhied": "方等", "lemma": "方等", "tag": "noun"},
       {"unsandhied": "大集", "lemma": "大集", "tag": "adjective"},
       {"unsandhied": "菩薩", "lemma": "菩薩", "tag": "noun"},
-      {"unsandhied": "念佛三昧", "lemma": "念佛三昧", "tag": "noun"},
+      {"unsandhied": "念佛", "lemma": "念佛", "tag": "noun"},
+      {"unsandhied": "三昧", "lemma": "三昧", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "十", "lemma": "十", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
       {"unsandhied": "隋", "lemma": "隋", "tag": "proper noun"},
       {"unsandhied": "天竺", "lemma": "天竺", "tag": "proper noun"},
-      {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
+      {"unsandhied": "三", "lemma": "三", "tag": "noun"},
+      {"unsandhied": "藏", "lemma": "藏", "tag": "noun"},
       {"unsandhied": "達摩笈多", "lemma": "達摩笈多", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
       {"unsandhied": "第二", "lemma": "第二", "tag": "numeral"},
@@ -1857,10 +1845,10 @@
       {"unsandhied": "伐", "lemma": "伐", "tag": "noun"}
     ],
     "named_entities": [
-      {"text": "大方等大集菩薩念佛三昧經", "type": "TEXT", "words": [0, 5]},
-      {"text": "隋", "type": "POLITY", "words": [7, 8]},
-      {"text": "天竺", "type": "PLACE", "words": [8, 9]},
-      {"text": "達摩笈多", "type": "PERSON", "words": [10, 11]}
+      {"text": "大方等大集菩薩念佛三昧經", "type": "TEXT", "words": [0, 7]},
+      {"text": "隋", "type": "POLITY", "words": [9, 10]},
+      {"text": "天竺", "type": "PLACE", "words": [10, 11]},
+      {"text": "達摩笈多", "type": "PERSON", "words": [13, 14]}
     ]
   },
   {
@@ -1922,7 +1910,7 @@
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "九", "lemma": "九", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
-      {"unsandhied": "同", "lemma": "同", "tag": "adjective"},
+      {"unsandhied": "同", "lemma": "同", "tag": "verb"},
       {"unsandhied": "帙", "lemma": "帙", "tag": "noun"},
       {"unsandhied": "計", "lemma": "計", "tag": "verb"},
       {"unsandhied": "一百五十五", "lemma": "一百五十五", "tag": "numeral"},
@@ -1978,23 +1966,21 @@
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "十一", "lemma": "十一", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
-      {"unsandhied": "同", "lemma": "同", "tag": "adjective"},
+      {"unsandhied": "同", "lemma": "同", "tag": "verb"},
       {"unsandhied": "帙", "lemma": "帙", "tag": "noun"},
       {"unsandhied": "計", "lemma": "計", "tag": "verb"},
       {"unsandhied": "一百八十八", "lemma": "一百八十八", "tag": "numeral"},
       {"unsandhied": "紙", "lemma": "紙", "tag": "noun"},
-      {"unsandhied": "周", "lemma": "周", "tag": "proper noun"}
+      {"unsandhied": "周", "lemma": "周", "tag": "adjective"}
     ],
     "named_entities": [
-      {"text": "阿差末經", "type": "TEXT", "words": [0, 2]},
       {"text": "西晉", "type": "POLITY", "words": [4, 5]},
       {"text": "竺法護", "type": "PERSON", "words": [6, 7]},
       {"text": "無盡意菩薩經", "type": "TEXT", "words": [8, 11]},
       {"text": "宋", "type": "POLITY", "words": [13, 14]},
       {"text": "涼州", "type": "PLACE", "words": [14, 15]},
       {"text": "智嚴", "type": "PERSON", "words": [16, 17]},
-      {"text": "寶雲", "type": "PERSON", "words": [18, 19]},
-      {"text": "周", "type": "TEXT", "words": [30, 31]}
+      {"text": "寶雲", "type": "PERSON", "words": [18, 19]}
     ]
   },
   {
@@ -2004,8 +1990,8 @@
     "analyzed": "大 集 譬 喻 王 經 二 卷 隋 天 竺 闍 那 崛 多 等 譯 大 哀 經 八 卷 西 晉 三 藏 竺 法 護 譯 上 二 經 十 卷 同 帙 計 一 百 五 十 五 紙   發   ",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T55n2155_p0725c14",
     "full_analysis": [
-      {"unsandhied": "大集", "lemma": "大集", "tag": "adjective"},
-      {"unsandhied": "譬喻", "lemma": "譬喻", "tag": "proper noun"},
+      {"unsandhied": "大集", "lemma": "大集", "tag": "proper noun"},
+      {"unsandhied": "譬喻", "lemma": "譬喻", "tag": "noun"},
       {"unsandhied": "王", "lemma": "王", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "二", "lemma": "二", "tag": "numeral"},
@@ -2033,7 +2019,7 @@
       {"unsandhied": "計", "lemma": "計", "tag": "verb"},
       {"unsandhied": "一百五十五", "lemma": "一百五十五", "tag": "numeral"},
       {"unsandhied": "紙", "lemma": "紙", "tag": "noun"},
-      {"unsandhied": "發", "lemma": "發", "tag": "verb"}
+      {"unsandhied": "發", "lemma": "發", "tag": "noun"}
     ],
     "named_entities": [
       {"text": "大集譬喻王經", "type": "TEXT", "words": [0, 4]},
@@ -2042,7 +2028,8 @@
       {"text": "闍那崛多", "type": "PERSON", "words": [8, 9]},
       {"text": "大哀經", "type": "TEXT", "words": [11, 13]},
       {"text": "西晉", "type": "POLITY", "words": [15, 16]},
-      {"text": "竺法護", "type": "PERSON", "words": [17, 18]}
+      {"text": "竺法護", "type": "PERSON", "words": [17, 18]},
+      {"text": "發", "type": "TEXT", "words": [29, 30]}
     ]
   },
   {
@@ -2053,7 +2040,8 @@
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T55n2155_p0725c21",
     "full_analysis": [
       {"unsandhied": "寶女", "lemma": "寶女", "tag": "noun"},
-      {"unsandhied": "所問", "lemma": "所問", "tag": "particle"},
+      {"unsandhied": "所", "lemma": "所", "tag": "particle"},
+      {"unsandhied": "問", "lemma": "問", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "四", "lemma": "四", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
@@ -2105,20 +2093,18 @@
       {"unsandhied": "殷", "lemma": "殷", "tag": "proper noun"}
     ],
     "named_entities": [
-      {"text": "寶女所問經", "type": "TEXT", "words": [0, 3]},
-      {"text": "西晉", "type": "POLITY", "words": [5, 6]},
-      {"text": "竺法護", "type": "PERSON", "words": [7, 8]},
-      {"text": "無言童子經", "type": "TEXT", "words": [9, 12]},
-      {"text": "西晉", "type": "POLITY", "words": [14, 15]},
-      {"text": "竺法護", "type": "PERSON", "words": [16, 17]},
-      {"text": "自在王菩薩經", "type": "TEXT", "words": [18, 21]},
-      {"text": "姚秦", "type": "POLITY", "words": [23, 24]},
-      {"text": "鳩摩羅什", "type": "PERSON", "words": [25, 26]},
-      {"text": "逍遙園", "type": "INSTITUTION", "words": [27, 28]},
-      {"text": "奮迅王問經", "type": "TEXT", "words": [29, 33]},
-      {"text": "元魏", "type": "POLITY", "words": [35, 36]},
-      {"text": "瞿曇般若流支", "type": "PERSON", "words": [37, 38]},
-      {"text": "殷", "type": "TEXT", "words": [50, 51]}
+      {"text": "西晉", "type": "POLITY", "words": [6, 7]},
+      {"text": "竺法護", "type": "PERSON", "words": [8, 9]},
+      {"text": "無言童子經", "type": "TEXT", "words": [10, 13]},
+      {"text": "西晉", "type": "POLITY", "words": [15, 16]},
+      {"text": "竺法護", "type": "PERSON", "words": [17, 18]},
+      {"text": "自在王菩薩經", "type": "TEXT", "words": [19, 22]},
+      {"text": "姚秦", "type": "POLITY", "words": [24, 25]},
+      {"text": "鳩摩羅什", "type": "PERSON", "words": [26, 27]},
+      {"text": "逍遙園", "type": "INSTITUTION", "words": [28, 29]},
+      {"text": "奮迅王問經", "type": "TEXT", "words": [30, 34]},
+      {"text": "元魏", "type": "POLITY", "words": [36, 37]},
+      {"text": "瞿曇般若流支", "type": "PERSON", "words": [38, 39]}
     ]
   },
   {
@@ -2128,15 +2114,15 @@
     "analyzed": "寶 星 陀 羅 尼 經 十 卷 唐 天 竺 三 藏 波 羅 頗 蜜 多 羅 譯 自 一 帙 計 一 百 三 十 三 紙   湯   ",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T55n2155_p0725c23",
     "full_analysis": [
-      {"unsandhied": "寶", "lemma": "寶", "tag": "noun"},
-      {"unsandhied": "星", "lemma": "星", "tag": "noun"},
+      {"unsandhied": "寶星", "lemma": "寶星", "tag": "noun"},
       {"unsandhied": "陀羅尼", "lemma": "陀羅尼", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "十", "lemma": "十", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
       {"unsandhied": "唐", "lemma": "唐", "tag": "proper noun"},
       {"unsandhied": "天竺", "lemma": "天竺", "tag": "proper noun"},
-      {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
+      {"unsandhied": "三", "lemma": "三", "tag": "noun"},
+      {"unsandhied": "藏", "lemma": "藏", "tag": "noun"},
       {"unsandhied": "波羅頗蜜多羅", "lemma": "波羅頗蜜多羅", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
       {"unsandhied": "自", "lemma": "自", "tag": "pronoun"},
@@ -2148,9 +2134,9 @@
       {"unsandhied": "湯", "lemma": "湯", "tag": "noun"}
     ],
     "named_entities": [
-      {"text": "寶星陀羅尼經", "type": "TEXT", "words": [0, 4]},
-      {"text": "唐", "type": "POLITY", "words": [6, 7]},
-      {"text": "天竺", "type": "PLACE", "words": [7, 8]},
+      {"text": "寶星陀羅尼經", "type": "TEXT", "words": [0, 3]},
+      {"text": "唐", "type": "POLITY", "words": [5, 6]},
+      {"text": "天竺", "type": "PLACE", "words": [6, 7]},
       {"text": "波羅頗蜜多羅", "type": "PERSON", "words": [9, 10]}
     ]
   },
@@ -2178,7 +2164,8 @@
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
       {"unsandhied": "東晉", "lemma": "東晉", "tag": "proper noun"},
       {"unsandhied": "天竺", "lemma": "天竺", "tag": "proper noun"},
-      {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
+      {"unsandhied": "三", "lemma": "三", "tag": "noun"},
+      {"unsandhied": "藏", "lemma": "藏", "tag": "noun"},
       {"unsandhied": "佛陀羅", "lemma": "佛陀羅", "tag": "proper noun"},
       {"unsandhied": "等", "lemma": "等", "tag": "particle"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
@@ -2200,8 +2187,8 @@
       {"text": "大方廣佛華嚴經", "type": "TEXT", "words": [9, 13]},
       {"text": "東晉", "type": "POLITY", "words": [15, 16]},
       {"text": "天竺", "type": "PLACE", "words": [16, 17]},
-      {"text": "佛陀羅", "type": "PERSON", "words": [18, 19]},
-      {"text": "坐朝問道垂", "type": "TEXT", "words": [27, 32]}
+      {"text": "佛陀羅", "type": "PERSON", "words": [19, 20]},
+      {"text": "坐朝問道垂", "type": "TEXT", "words": [28, 33]}
     ]
   },
   {
@@ -2211,8 +2198,7 @@
     "analyzed": "大 方 廣 佛 華 嚴 經 八 十 卷 唐 于 闐 三 藏 實 叉 難 陀 等 譯 南 多 大 唐 天 后 代 三 字 自 八 帙 計 一 千 三 百 七 十 二 紙   拱   平   章   愛   育   黎   首   臣   ",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T55n2155_p0726a01",
     "full_analysis": [
-      {"unsandhied": "大", "lemma": "大", "tag": "adjective"},
-      {"unsandhied": "方廣", "lemma": "方廣", "tag": "noun"},
+      {"unsandhied": "大方廣", "lemma": "大方廣", "tag": "adjective"},
       {"unsandhied": "佛", "lemma": "佛", "tag": "noun"},
       {"unsandhied": "華嚴", "lemma": "華嚴", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
@@ -2220,17 +2206,18 @@
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
       {"unsandhied": "唐", "lemma": "唐", "tag": "proper noun"},
       {"unsandhied": "于闐", "lemma": "于闐", "tag": "proper noun"},
-      {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
+      {"unsandhied": "三", "lemma": "三", "tag": "numeral"},
+      {"unsandhied": "藏", "lemma": "藏", "tag": "noun"},
       {"unsandhied": "實叉難陀", "lemma": "實叉難陀", "tag": "proper noun"},
       {"unsandhied": "等", "lemma": "等", "tag": "particle"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
       {"unsandhied": "南多", "lemma": "南多", "tag": "noun"},
-      {"unsandhied": "大唐", "lemma": "大唐", "tag": "proper noun"},
+      {"unsandhied": "大唐", "lemma": "大唐", "tag": "adjective"},
       {"unsandhied": "天后", "lemma": "天后", "tag": "proper noun"},
       {"unsandhied": "代", "lemma": "代", "tag": "noun"},
-      {"unsandhied": "三", "lemma": "三", "tag": "numeral"},
+      {"unsandhied": "三", "lemma": "三", "tag": "noun"},
       {"unsandhied": "字", "lemma": "字", "tag": "noun"},
-      {"unsandhied": "自", "lemma": "自", "tag": "pronoun"},
+      {"unsandhied": "自", "lemma": "自", "tag": "adposition"},
       {"unsandhied": "八", "lemma": "八", "tag": "numeral"},
       {"unsandhied": "帙", "lemma": "帙", "tag": "noun"},
       {"unsandhied": "計", "lemma": "計", "tag": "verb"},
@@ -2239,20 +2226,19 @@
       {"unsandhied": "拱", "lemma": "拱", "tag": "proper noun"},
       {"unsandhied": "平", "lemma": "平", "tag": "noun"},
       {"unsandhied": "章", "lemma": "章", "tag": "noun"},
-      {"unsandhied": "愛", "lemma": "愛", "tag": "noun"},
-      {"unsandhied": "育", "lemma": "育", "tag": "noun"},
+      {"unsandhied": "愛", "lemma": "愛", "tag": "proper noun"},
+      {"unsandhied": "育", "lemma": "育", "tag": "adjective"},
       {"unsandhied": "黎", "lemma": "黎", "tag": "noun"},
       {"unsandhied": "首", "lemma": "首", "tag": "noun"},
       {"unsandhied": "臣", "lemma": "臣", "tag": "noun"}
     ],
     "named_entities": [
-      {"text": "大方廣佛華嚴經", "type": "TEXT", "words": [0, 5]},
-      {"text": "唐", "type": "POLITY", "words": [7, 8]},
-      {"text": "于闐", "type": "PLACE", "words": [8, 9]},
+      {"text": "大方廣佛華嚴經", "type": "TEXT", "words": [0, 4]},
+      {"text": "唐", "type": "POLITY", "words": [6, 7]},
+      {"text": "于闐", "type": "PLACE", "words": [7, 8]},
       {"text": "實叉難陀", "type": "PERSON", "words": [10, 11]},
       {"text": "大唐", "type": "POLITY", "words": [14, 15]},
-      {"text": "天后", "type": "DATE", "words": [15, 16]},
-      {"text": "拱平章愛育黎首臣", "type": "TEXT", "words": [25, 33]}
+      {"text": "愛育黎", "type": "PERSON", "words": [28, 31]}
     ]
   },
   {
@@ -2271,7 +2257,8 @@
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
       {"unsandhied": "元魏", "lemma": "元魏", "tag": "proper noun"},
       {"unsandhied": "天竺", "lemma": "天竺", "tag": "proper noun"},
-      {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
+      {"unsandhied": "三", "lemma": "三", "tag": "noun"},
+      {"unsandhied": "藏", "lemma": "藏", "tag": "noun"},
       {"unsandhied": "曇摩流支", "lemma": "曇摩流支", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
       {"unsandhied": "度諸", "lemma": "度諸", "tag": "noun"},
@@ -2286,8 +2273,8 @@
       {"text": "信力入印法門經", "type": "TEXT", "words": [0, 5]},
       {"text": "元魏", "type": "POLITY", "words": [7, 8]},
       {"text": "天竺", "type": "PLACE", "words": [8, 9]},
-      {"text": "曇摩流支", "type": "PERSON", "words": [10, 11]},
-      {"text": "度諸佛境界智光嚴經", "type": "TEXT", "words": [12, 18]}
+      {"text": "曇摩流支", "type": "PERSON", "words": [11, 12]},
+      {"text": "度諸佛境界智光嚴經", "type": "TEXT", "words": [13, 19]}
     ]
   },
   {
@@ -2299,9 +2286,10 @@
     "full_analysis": [
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
       {"unsandhied": "失", "lemma": "失", "tag": "verb"},
-      {"unsandhied": "譯", "lemma": "譯", "tag": "noun"},
+      {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
       {"unsandhied": "佛華嚴", "lemma": "佛華嚴", "tag": "noun"},
-      {"unsandhied": "入如來", "lemma": "入如來", "tag": "verb"},
+      {"unsandhied": "入", "lemma": "入", "tag": "verb"},
+      {"unsandhied": "如來", "lemma": "如來", "tag": "noun"},
       {"unsandhied": "德", "lemma": "德", "tag": "noun"},
       {"unsandhied": "智", "lemma": "智", "tag": "noun"},
       {"unsandhied": "不思議", "lemma": "不思議", "tag": "adjective"},
@@ -2311,16 +2299,17 @@
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
       {"unsandhied": "隋", "lemma": "隋", "tag": "proper noun"},
       {"unsandhied": "天竺", "lemma": "天竺", "tag": "proper noun"},
-      {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
+      {"unsandhied": "三", "lemma": "三", "tag": "noun"},
+      {"unsandhied": "藏", "lemma": "藏", "tag": "noun"},
       {"unsandhied": "闍那崛多", "lemma": "闍那崛多", "tag": "proper noun"},
       {"unsandhied": "等", "lemma": "等", "tag": "particle"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"}
     ],
     "named_entities": [
-      {"text": "佛華嚴入如來德智不思議境界經", "type": "TEXT", "words": [3, 10]},
-      {"text": "隋", "type": "POLITY", "words": [12, 13]},
-      {"text": "天竺", "type": "PLACE", "words": [13, 14]},
-      {"text": "闍那崛多", "type": "PERSON", "words": [15, 16]}
+      {"text": "佛華嚴入如來德智不思議境界經", "type": "TEXT", "words": [3, 11]},
+      {"text": "隋", "type": "POLITY", "words": [13, 14]},
+      {"text": "天竺", "type": "PLACE", "words": [14, 15]},
+      {"text": "闍那崛多", "type": "PERSON", "words": [17, 18]}
     ]
   },
   {
@@ -2342,7 +2331,8 @@
       {"unsandhied": "實叉難陀", "lemma": "實叉難陀", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
       {"unsandhied": "大方廣", "lemma": "大方廣", "tag": "proper noun"},
-      {"unsandhied": "佛華嚴", "lemma": "佛華嚴", "tag": "noun"},
+      {"unsandhied": "佛", "lemma": "佛", "tag": "noun"},
+      {"unsandhied": "華嚴", "lemma": "華嚴", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "不", "lemma": "不", "tag": "adjective"}
     ],
@@ -2351,7 +2341,7 @@
       {"text": "唐", "type": "POLITY", "words": [7, 8]},
       {"text": "于闐", "type": "PLACE", "words": [8, 9]},
       {"text": "實叉難陀", "type": "PERSON", "words": [9, 10]},
-      {"text": "大方廣佛華嚴經不", "type": "TEXT", "words": [11, 15]}
+      {"text": "大方廣佛華嚴經不", "type": "TEXT", "words": [11, 16]}
     ]
   },
   {
@@ -2369,7 +2359,8 @@
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
       {"unsandhied": "唐", "lemma": "唐", "tag": "proper noun"},
       {"unsandhied": "于闐", "lemma": "于闐", "tag": "proper noun"},
-      {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
+      {"unsandhied": "三", "lemma": "三", "tag": "numeral"},
+      {"unsandhied": "藏", "lemma": "藏", "tag": "noun"},
       {"unsandhied": "提雲般若", "lemma": "提雲般若", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
       {"unsandhied": "大方廣", "lemma": "大方廣", "tag": "proper noun"},
@@ -2380,11 +2371,10 @@
       {"unsandhied": "一", "lemma": "一", "tag": "numeral"}
     ],
     "named_entities": [
-      {"text": "思議佛境界分", "type": "TEXT", "words": [0, 4]},
       {"text": "唐", "type": "POLITY", "words": [6, 7]},
       {"text": "于闐", "type": "PLACE", "words": [7, 8]},
-      {"text": "提雲般若", "type": "PERSON", "words": [9, 10]},
-      {"text": "大方廣如來不思議境界經", "type": "TEXT", "words": [11, 16]}
+      {"text": "提雲般若", "type": "PERSON", "words": [10, 11]},
+      {"text": "大方廣如來不思議境界經", "type": "TEXT", "words": [12, 17]}
     ]
   },
   {
@@ -2397,7 +2387,8 @@
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
       {"unsandhied": "唐", "lemma": "唐", "tag": "proper noun"},
       {"unsandhied": "于闐", "lemma": "于闐", "tag": "proper noun"},
-      {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
+      {"unsandhied": "三", "lemma": "三", "tag": "numeral"},
+      {"unsandhied": "藏", "lemma": "藏", "tag": "noun"},
       {"unsandhied": "實叉難陀", "lemma": "實叉難陀", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
       {"unsandhied": "大乘", "lemma": "大乘", "tag": "adjective"},
@@ -2410,16 +2401,17 @@
       {"unsandhied": "一", "lemma": "一", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
       {"unsandhied": "唐", "lemma": "唐", "tag": "proper noun"},
-      {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
+      {"unsandhied": "三", "lemma": "三", "tag": "numeral"},
+      {"unsandhied": "藏", "lemma": "藏", "tag": "noun"},
       {"unsandhied": "菩提流", "lemma": "菩提流", "tag": "proper noun"}
     ],
     "named_entities": [
       {"text": "唐", "type": "POLITY", "words": [1, 2]},
       {"text": "于闐", "type": "PLACE", "words": [2, 3]},
-      {"text": "實叉難陀", "type": "PERSON", "words": [4, 5]},
-      {"text": "大乘金剛髻珠菩薩修行分", "type": "TEXT", "words": [6, 13]},
-      {"text": "唐", "type": "POLITY", "words": [15, 16]},
-      {"text": "菩提流", "type": "PERSON", "words": [17, 18]}
+      {"text": "實叉難陀", "type": "PERSON", "words": [5, 6]},
+      {"text": "大乘金剛髻珠菩薩修行分", "type": "TEXT", "words": [7, 14]},
+      {"text": "唐", "type": "POLITY", "words": [16, 17]},
+      {"text": "菩提流", "type": "PERSON", "words": [19, 20]}
     ]
   },
   {
@@ -2429,7 +2421,7 @@
     "analyzed": "志譯大方廣佛華嚴經修慈分一卷唐三藏提雲般若譯上八經十三卷同帙",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T55n2155_p0726a16",
     "full_analysis": [
-      {"unsandhied": "志", "lemma": "志", "tag": "pronoun"},
+      {"unsandhied": "志", "lemma": "志", "tag": "noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
       {"unsandhied": "大方廣", "lemma": "大方廣", "tag": "proper noun"},
       {"unsandhied": "佛華嚴", "lemma": "佛華嚴", "tag": "noun"},
@@ -2448,7 +2440,7 @@
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "十三", "lemma": "十三", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
-      {"unsandhied": "同", "lemma": "同", "tag": "verb"},
+      {"unsandhied": "同", "lemma": "同", "tag": "adjective"},
       {"unsandhied": "帙", "lemma": "帙", "tag": "noun"}
     ],
     "named_entities": [
@@ -2478,7 +2470,7 @@
     "analyzed": "【伏】。",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T55n2155_p0726a16",
     "full_analysis": [
-      {"unsandhied": "伏", "lemma": "伏", "tag": "verb"}
+      {"unsandhied": "伏", "lemma": "伏", "tag": "noun"}
     ],
     "named_entities": []
   },
@@ -2491,16 +2483,17 @@
     "full_analysis": [
       {"unsandhied": "大方廣", "lemma": "大方廣", "tag": "proper noun"},
       {"unsandhied": "普賢", "lemma": "普賢", "tag": "proper noun"},
-      {"unsandhied": "所說", "lemma": "所說", "tag": "particle"},
+      {"unsandhied": "所", "lemma": "所", "tag": "particle"},
+      {"unsandhied": "說", "lemma": "說", "tag": "verb"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "一", "lemma": "一", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
       {"unsandhied": "唐", "lemma": "唐", "tag": "proper noun"},
       {"unsandhied": "于闐", "lemma": "于闐", "tag": "proper noun"},
-      {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
+      {"unsandhied": "三藏", "lemma": "三藏", "tag": "numeral"},
       {"unsandhied": "實叉難陀", "lemma": "實叉難陀", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
-      {"unsandhied": "莊嚴", "lemma": "莊嚴", "tag": "noun"},
+      {"unsandhied": "莊嚴", "lemma": "莊嚴", "tag": "proper noun"},
       {"unsandhied": "菩提", "lemma": "菩提", "tag": "noun"},
       {"unsandhied": "心", "lemma": "心", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
@@ -2509,12 +2502,12 @@
       {"unsandhied": "姚秦", "lemma": "姚秦", "tag": "proper noun"}
     ],
     "named_entities": [
-      {"text": "大方廣普賢所說經", "type": "TEXT", "words": [0, 4]},
-      {"text": "唐", "type": "POLITY", "words": [6, 7]},
-      {"text": "于闐", "type": "PLACE", "words": [7, 8]},
-      {"text": "實叉難陀", "type": "PERSON", "words": [9, 10]},
-      {"text": "莊嚴菩提心經", "type": "TEXT", "words": [11, 15]},
-      {"text": "姚秦", "type": "POLITY", "words": [17, 18]}
+      {"text": "大方廣普賢所說經", "type": "TEXT", "words": [0, 5]},
+      {"text": "唐", "type": "POLITY", "words": [7, 8]},
+      {"text": "于闐", "type": "PLACE", "words": [8, 9]},
+      {"text": "實叉難陀", "type": "PERSON", "words": [10, 11]},
+      {"text": "莊嚴菩提心經", "type": "TEXT", "words": [12, 16]},
+      {"text": "姚秦", "type": "POLITY", "words": [18, 19]}
     ]
   },
   {
@@ -2529,7 +2522,8 @@
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
       {"unsandhied": "大方廣", "lemma": "大方廣", "tag": "proper noun"},
       {"unsandhied": "菩薩", "lemma": "菩薩", "tag": "noun"},
-      {"unsandhied": "十地", "lemma": "十地", "tag": "proper noun"},
+      {"unsandhied": "十", "lemma": "十", "tag": "noun"},
+      {"unsandhied": "地", "lemma": "地", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "一", "lemma": "一", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
@@ -2543,11 +2537,11 @@
     ],
     "named_entities": [
       {"text": "鳩摩羅什", "type": "PERSON", "words": [1, 2]},
-      {"text": "大方廣菩薩十地經", "type": "TEXT", "words": [3, 7]},
-      {"text": "元魏", "type": "POLITY", "words": [9, 10]},
-      {"text": "西域", "type": "PLACE", "words": [10, 11]},
-      {"text": "吉迦夜", "type": "PERSON", "words": [12, 13]},
-      {"text": "曇曜", "type": "PERSON", "words": [14, 15]}
+      {"text": "大方廣菩薩十地經", "type": "TEXT", "words": [3, 8]},
+      {"text": "元魏", "type": "POLITY", "words": [10, 11]},
+      {"text": "西域", "type": "PLACE", "words": [11, 12]},
+      {"text": "吉迦夜", "type": "PERSON", "words": [13, 14]},
+      {"text": "曇曜", "type": "PERSON", "words": [15, 16]}
     ]
   },
   {
@@ -2594,13 +2588,13 @@
     "analyzed": "謙譯諸菩薩求佛本業經一卷西晉清信士聶道真譯菩薩十住行道品一卷",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T55n2155_p0726b01",
     "full_analysis": [
-      {"unsandhied": "謙", "lemma": "謙", "tag": "proper noun"},
+      {"unsandhied": "謙", "lemma": "謙", "tag": "pronoun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
       {"unsandhied": "諸", "lemma": "諸", "tag": "proper noun"},
       {"unsandhied": "菩薩", "lemma": "菩薩", "tag": "noun"},
       {"unsandhied": "求", "lemma": "求", "tag": "noun"},
       {"unsandhied": "佛", "lemma": "佛", "tag": "noun"},
-      {"unsandhied": "本業", "lemma": "本業", "tag": "noun"},
+      {"unsandhied": "本業", "lemma": "本業", "tag": "adjective"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "一", "lemma": "一", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
@@ -2618,7 +2612,6 @@
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"}
     ],
     "named_entities": [
-      {"text": "謙", "type": "PERSON", "words": [0, 1]},
       {"text": "諸菩薩求佛本業經", "type": "TEXT", "words": [2, 8]},
       {"text": "西晉", "type": "POLITY", "words": [10, 11]},
       {"text": "聶道真", "type": "PERSON", "words": [12, 13]},
@@ -2636,13 +2629,14 @@
       {"unsandhied": "直", "lemma": "直", "tag": "adverb"},
       {"unsandhied": "云", "lemma": "云", "tag": "verb"},
       {"unsandhied": "菩薩", "lemma": "菩薩", "tag": "noun"},
-      {"unsandhied": "十住", "lemma": "十住", "tag": "noun"},
+      {"unsandhied": "十", "lemma": "十", "tag": "noun"},
+      {"unsandhied": "住", "lemma": "住", "tag": "noun"},
       {"unsandhied": "西晉", "lemma": "西晉", "tag": "proper noun"},
       {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
       {"unsandhied": "竺法護", "lemma": "竺法護", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
       {"unsandhied": "菩薩", "lemma": "菩薩", "tag": "noun"},
-      {"unsandhied": "十", "lemma": "十", "tag": "proper noun"},
+      {"unsandhied": "十", "lemma": "十", "tag": "noun"},
       {"unsandhied": "住", "lemma": "住", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "一", "lemma": "一", "tag": "numeral"},
@@ -2653,13 +2647,13 @@
       {"unsandhied": "祇多", "lemma": "祇多", "tag": "proper noun"}
     ],
     "named_entities": [
-      {"text": "菩薩十住", "type": "TEXT", "words": [3, 5]},
-      {"text": "西晉", "type": "POLITY", "words": [5, 6]},
-      {"text": "竺法護", "type": "PERSON", "words": [7, 8]},
-      {"text": "菩薩十住經", "type": "TEXT", "words": [9, 13]},
-      {"text": "東晉", "type": "POLITY", "words": [15, 16]},
-      {"text": "西域", "type": "PLACE", "words": [16, 17]},
-      {"text": "祇多", "type": "PERSON", "words": [18, 19]}
+      {"text": "菩薩十住", "type": "TEXT", "words": [3, 6]},
+      {"text": "西晉", "type": "POLITY", "words": [6, 7]},
+      {"text": "竺法護", "type": "PERSON", "words": [8, 9]},
+      {"text": "菩薩十住經", "type": "TEXT", "words": [10, 14]},
+      {"text": "東晉", "type": "POLITY", "words": [16, 17]},
+      {"text": "西域", "type": "PLACE", "words": [17, 18]},
+      {"text": "祇多", "type": "PERSON", "words": [19, 20]}
     ]
   },
   {
@@ -2671,7 +2665,7 @@
     "full_analysis": [
       {"unsandhied": "蜜", "lemma": "蜜", "tag": "pronoun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
-      {"unsandhied": "漸備", "lemma": "漸備", "tag": "noun"},
+      {"unsandhied": "漸備", "lemma": "漸備", "tag": "proper noun"},
       {"unsandhied": "一切智德", "lemma": "一切智德", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "五", "lemma": "五", "tag": "numeral"},
@@ -2685,13 +2679,12 @@
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "十三", "lemma": "十三", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
-      {"unsandhied": "同", "lemma": "同", "tag": "adjective"},
+      {"unsandhied": "同", "lemma": "同", "tag": "verb"},
       {"unsandhied": "帙", "lemma": "帙", "tag": "noun"},
       {"unsandhied": "計", "lemma": "計", "tag": "verb"},
       {"unsandhied": "一百", "lemma": "一百", "tag": "numeral"}
     ],
     "named_entities": [
-      {"text": "蜜", "type": "PERSON", "words": [0, 1]},
       {"text": "漸備一切智德經", "type": "TEXT", "words": [2, 5]},
       {"text": "西晉", "type": "POLITY", "words": [7, 8]},
       {"text": "竺法護", "type": "PERSON", "words": [9, 10]}
@@ -2718,9 +2711,7 @@
     "full_analysis": [
       {"unsandhied": "戎", "lemma": "戎", "tag": "noun"}
     ],
-    "named_entities": [
-      {"text": "戎", "type": "TEXT", "words": [0, 1]}
-    ]
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T55_2155_001:0726b08_18",
@@ -2741,7 +2732,7 @@
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
       {"unsandhied": "等目", "lemma": "等目", "tag": "proper noun"},
       {"unsandhied": "菩薩", "lemma": "菩薩", "tag": "noun"},
-      {"unsandhied": "所問", "lemma": "所問", "tag": "particle"},
+      {"unsandhied": "所問", "lemma": "所問", "tag": "noun"},
       {"unsandhied": "三昧", "lemma": "三昧", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "二", "lemma": "二", "tag": "numeral"},
@@ -2751,7 +2742,7 @@
       {"unsandhied": "竺法護", "lemma": "竺法護", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
       {"unsandhied": "顯", "lemma": "顯", "tag": "proper noun"},
-      {"unsandhied": "無邊", "lemma": "無邊", "tag": "proper noun"},
+      {"unsandhied": "無邊", "lemma": "無邊", "tag": "adjective"},
       {"unsandhied": "佛土", "lemma": "佛土", "tag": "noun"},
       {"unsandhied": "功德", "lemma": "功德", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
@@ -2783,7 +2774,6 @@
       {"unsandhied": "羌", "lemma": "羌", "tag": "noun"}
     ],
     "named_entities": [
-      {"text": "十住經", "type": "TEXT", "words": [0, 2]},
       {"text": "姚秦", "type": "POLITY", "words": [4, 5]},
       {"text": "鳩摩羅什", "type": "PERSON", "words": [6, 7]},
       {"text": "佛陀耶舍", "type": "PERSON", "words": [8, 9]},
@@ -2795,8 +2785,7 @@
       {"text": "玄奘", "type": "PERSON", "words": [30, 31]},
       {"text": "如來興顯經", "type": "TEXT", "words": [32, 35]},
       {"text": "西晉", "type": "POLITY", "words": [37, 38]},
-      {"text": "竺法護", "type": "PERSON", "words": [39, 40]},
-      {"text": "羌", "type": "TEXT", "words": [51, 52]}
+      {"text": "竺法護", "type": "PERSON", "words": [39, 40]}
     ]
   },
   {
@@ -2815,7 +2804,7 @@
       {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
       {"unsandhied": "竺法護", "lemma": "竺法護", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
-      {"unsandhied": "羅摩伽", "lemma": "羅摩伽", "tag": "noun"},
+      {"unsandhied": "羅摩伽", "lemma": "羅摩伽", "tag": "proper noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "四", "lemma": "四", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
@@ -2824,9 +2813,12 @@
       {"unsandhied": "釋聖堅", "lemma": "釋聖堅", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
       {"unsandhied": "大方廣", "lemma": "大方廣", "tag": "proper noun"},
-      {"unsandhied": "佛華嚴", "lemma": "佛華嚴", "tag": "noun"},
+      {"unsandhied": "佛", "lemma": "佛", "tag": "noun"},
+      {"unsandhied": "華嚴", "lemma": "華嚴", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
-      {"unsandhied": "續入法界", "lemma": "續入法界", "tag": "noun"},
+      {"unsandhied": "續", "lemma": "續", "tag": "noun"},
+      {"unsandhied": "入", "lemma": "入", "tag": "noun"},
+      {"unsandhied": "法界", "lemma": "法界", "tag": "noun"},
       {"unsandhied": "品", "lemma": "品", "tag": "noun"},
       {"unsandhied": "一", "lemma": "一", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
@@ -2840,12 +2832,12 @@
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "十一", "lemma": "十一", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
-      {"unsandhied": "同", "lemma": "同", "tag": "adjective"},
+      {"unsandhied": "同", "lemma": "同", "tag": "verb"},
       {"unsandhied": "帙", "lemma": "帙", "tag": "noun"},
       {"unsandhied": "計", "lemma": "計", "tag": "verb"},
       {"unsandhied": "二百一十", "lemma": "二百一十", "tag": "numeral"},
       {"unsandhied": "紙", "lemma": "紙", "tag": "noun"},
-      {"unsandhied": "遐", "lemma": "遐", "tag": "noun"}
+      {"unsandhied": "遐", "lemma": "遐", "tag": "proper noun"}
     ],
     "named_entities": [
       {"text": "度世品經", "type": "TEXT", "words": [0, 3]},
@@ -2854,10 +2846,10 @@
       {"text": "羅摩伽經", "type": "TEXT", "words": [9, 11]},
       {"text": "乞伏秦", "type": "POLITY", "words": [13, 14]},
       {"text": "釋聖堅", "type": "PERSON", "words": [15, 16]},
-      {"text": "大方廣佛華嚴經續入法界品", "type": "TEXT", "words": [17, 22]},
-      {"text": "唐", "type": "POLITY", "words": [24, 25]},
-      {"text": "中天竺", "type": "PLACE", "words": [25, 26]},
-      {"text": "地婆訶羅", "type": "PERSON", "words": [27, 28]}
+      {"text": "大方廣佛華嚴經續入法界品", "type": "TEXT", "words": [17, 25]},
+      {"text": "唐", "type": "POLITY", "words": [27, 28]},
+      {"text": "中天竺", "type": "PLACE", "words": [28, 29]},
+      {"text": "地婆訶羅", "type": "PERSON", "words": [30, 31]}
     ]
   },
   {
@@ -2876,7 +2868,7 @@
       {"unsandhied": "部", "lemma": "部", "tag": "noun"},
       {"unsandhied": "五十八", "lemma": "五十八", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
-      {"unsandhied": "大", "lemma": "大", "tag": "noun"},
+      {"unsandhied": "大", "lemma": "大", "tag": "proper noun"},
       {"unsandhied": "般涅槃", "lemma": "般涅槃", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "四十", "lemma": "四十", "tag": "numeral"},
@@ -2888,16 +2880,16 @@
       {"unsandhied": "於", "lemma": "於", "tag": "adposition"},
       {"unsandhied": "姑臧", "lemma": "姑臧", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
-      {"unsandhied": "自", "lemma": "自", "tag": "pronoun"},
+      {"unsandhied": "自", "lemma": "自", "tag": "adposition"},
       {"unsandhied": "四", "lemma": "四", "tag": "numeral"},
       {"unsandhied": "帙", "lemma": "帙", "tag": "noun"},
       {"unsandhied": "計", "lemma": "計", "tag": "verb"},
       {"unsandhied": "七百八十", "lemma": "七百八十", "tag": "numeral"},
       {"unsandhied": "紙", "lemma": "紙", "tag": "noun"},
       {"unsandhied": "邇", "lemma": "邇", "tag": "noun"},
-      {"unsandhied": "壹", "lemma": "壹", "tag": "noun"},
+      {"unsandhied": "壹", "lemma": "壹", "tag": "numeral"},
       {"unsandhied": "體", "lemma": "體", "tag": "noun"},
-      {"unsandhied": "率", "lemma": "率", "tag": "noun"}
+      {"unsandhied": "率", "lemma": "率", "tag": "adjective"}
     ],
     "named_entities": [
       {"text": "大般涅槃經", "type": "TEXT", "words": [9, 12]},
@@ -2961,7 +2953,7 @@
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "八", "lemma": "八", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
-      {"unsandhied": "同", "lemma": "同", "tag": "adjective"},
+      {"unsandhied": "同", "lemma": "同", "tag": "verb"},
       {"unsandhied": "帙", "lemma": "帙", "tag": "noun"},
       {"unsandhied": "計", "lemma": "計", "tag": "verb"},
       {"unsandhied": "一百八十五", "lemma": "一百八十五", "tag": "numeral"},
@@ -2969,14 +2961,13 @@
       {"unsandhied": "賓", "lemma": "賓", "tag": "noun"}
     ],
     "named_entities": [
-      {"text": "大般涅槃經", "type": "TEXT", "words": [0, 3]},
+      {"text": "大般涅槃經後譯", "type": "TEXT", "words": [0, 5]},
       {"text": "茶毘分", "type": "TEXT", "words": [5, 7]},
       {"text": "唐", "type": "POLITY", "words": [9, 10]},
       {"text": "南海", "type": "PLACE", "words": [10, 11]},
       {"text": "波凌國", "type": "PLACE", "words": [11, 13]},
       {"text": "若那跋陀羅", "type": "PERSON", "words": [14, 15]},
       {"text": "唐", "type": "POLITY", "words": [16, 17]},
-      {"text": "國", "type": "PLACE", "words": [17, 18]},
       {"text": "會寧", "type": "PERSON", "words": [19, 20]},
       {"text": "大周錄", "type": "TEXT", "words": [26, 28]},
       {"text": "大般涅槃經", "type": "TEXT", "words": [30, 33]},
@@ -2993,7 +2984,8 @@
     "analyzed": "方 等 般 泥 洹 經 二 卷 西 晉 三 藏 竺 法 護 譯 四 童 子 三 昧 經 三 卷 隋 天 竺 三 藏 闍 那 崛 多 等 譯 大 悲 經 五 卷 高 齊 天 竺 三 藏 那 連 提 耶 舍 共 法 智 譯 上 三 經 十 卷 同 帙 計 一 百 八 十 二 紙   歸   ",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T55n2155_p0726b29",
     "full_analysis": [
-      {"unsandhied": "方等般泥洹", "lemma": "方等般泥洹", "tag": "noun"},
+      {"unsandhied": "方等", "lemma": "方等", "tag": "noun"},
+      {"unsandhied": "般泥洹", "lemma": "般泥洹", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "二", "lemma": "二", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
@@ -3013,7 +3005,8 @@
       {"unsandhied": "闍那崛多", "lemma": "闍那崛多", "tag": "proper noun"},
       {"unsandhied": "等", "lemma": "等", "tag": "particle"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
-      {"unsandhied": "大悲", "lemma": "大悲", "tag": "proper noun"},
+      {"unsandhied": "大", "lemma": "大", "tag": "proper noun"},
+      {"unsandhied": "悲", "lemma": "悲", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "五", "lemma": "五", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
@@ -3029,7 +3022,7 @@
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "十", "lemma": "十", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
-      {"unsandhied": "同", "lemma": "同", "tag": "adjective"},
+      {"unsandhied": "同", "lemma": "同", "tag": "verb"},
       {"unsandhied": "帙", "lemma": "帙", "tag": "noun"},
       {"unsandhied": "計", "lemma": "計", "tag": "verb"},
       {"unsandhied": "一百八十二", "lemma": "一百八十二", "tag": "numeral"},
@@ -3037,18 +3030,17 @@
       {"unsandhied": "歸", "lemma": "歸", "tag": "noun"}
     ],
     "named_entities": [
-      {"text": "方等般泥洹經", "type": "TEXT", "words": [0, 2]},
-      {"text": "西晉", "type": "POLITY", "words": [4, 5]},
-      {"text": "竺法護", "type": "PERSON", "words": [6, 7]},
-      {"text": "四童子三昧經", "type": "TEXT", "words": [8, 12]},
-      {"text": "隋", "type": "POLITY", "words": [14, 15]},
-      {"text": "天竺", "type": "PLACE", "words": [15, 16]},
-      {"text": "闍那崛多", "type": "PERSON", "words": [17, 18]},
-      {"text": "大悲經", "type": "TEXT", "words": [20, 22]},
-      {"text": "高齊", "type": "POLITY", "words": [24, 25]},
-      {"text": "天竺", "type": "PLACE", "words": [25, 26]},
-      {"text": "那連提耶舍", "type": "PERSON", "words": [27, 28]},
-      {"text": "法智", "type": "PERSON", "words": [29, 30]}
+      {"text": "西晉", "type": "POLITY", "words": [5, 6]},
+      {"text": "竺法護", "type": "PERSON", "words": [7, 8]},
+      {"text": "四童子三昧經", "type": "TEXT", "words": [9, 13]},
+      {"text": "隋", "type": "POLITY", "words": [15, 16]},
+      {"text": "天竺", "type": "PLACE", "words": [16, 17]},
+      {"text": "闍那崛多", "type": "PERSON", "words": [18, 19]},
+      {"text": "大悲經", "type": "TEXT", "words": [21, 24]},
+      {"text": "高齊", "type": "POLITY", "words": [26, 27]},
+      {"text": "天竺", "type": "PLACE", "words": [27, 28]},
+      {"text": "那連提耶舍", "type": "PERSON", "words": [29, 30]},
+      {"text": "法智", "type": "PERSON", "words": [31, 32]}
     ]
   },
   {
@@ -3124,7 +3116,7 @@
       {"text": "普曜經", "type": "TEXT", "words": [36, 38]},
       {"text": "西晉", "type": "POLITY", "words": [40, 41]},
       {"text": "竺法護", "type": "PERSON", "words": [42, 43]},
-      {"text": "王鳴", "type": "TEXT", "words": [54, 56]}
+      {"text": "王鳴", "type": "PERSON", "words": [54, 56]}
     ]
   },
   {
@@ -3153,7 +3145,7 @@
       {"unsandhied": "沙門", "lemma": "沙門", "tag": "noun"},
       {"unsandhied": "曇摩伽陀耶舍", "lemma": "曇摩伽陀耶舍", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
-      {"unsandhied": "薩曇分陀利", "lemma": "薩曇分陀利", "tag": "proper noun"},
+      {"unsandhied": "薩曇分陀利", "lemma": "薩曇分陀利", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "一", "lemma": "一", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
@@ -3179,7 +3171,7 @@
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "十", "lemma": "十", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
-      {"unsandhied": "同", "lemma": "同", "tag": "adjective"},
+      {"unsandhied": "同", "lemma": "同", "tag": "verb"},
       {"unsandhied": "帙", "lemma": "帙", "tag": "noun"},
       {"unsandhied": "計", "lemma": "計", "tag": "verb"},
       {"unsandhied": "一百九十", "lemma": "一百九十", "tag": "numeral"},
@@ -3200,8 +3192,7 @@
       {"text": "安", "type": "PERSON", "words": [26, 27]},
       {"text": "妙法蓮華經", "type": "TEXT", "words": [32, 34]},
       {"text": "姚秦", "type": "POLITY", "words": [36, 37]},
-      {"text": "鳩摩羅什", "type": "PERSON", "words": [38, 39]},
-      {"text": "鳳", "type": "TEXT", "words": [50, 51]}
+      {"text": "鳩摩羅什", "type": "PERSON", "words": [38, 39]}
     ]
   },
   {
@@ -3230,8 +3221,7 @@
     "named_entities": [
       {"text": "正法華經", "type": "TEXT", "words": [0, 2]},
       {"text": "西晉", "type": "POLITY", "words": [4, 5]},
-      {"text": "竺法護", "type": "PERSON", "words": [6, 7]},
-      {"text": "在", "type": "TEXT", "words": [14, 15]}
+      {"text": "竺法護", "type": "PERSON", "words": [6, 7]}
     ]
   },
   {
@@ -3248,7 +3238,8 @@
       {"unsandhied": "隋", "lemma": "隋", "tag": "proper noun"},
       {"unsandhied": "天竺", "lemma": "天竺", "tag": "proper noun"},
       {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
-      {"unsandhied": "崛多笈多", "lemma": "崛多笈多", "tag": "proper noun"},
+      {"unsandhied": "崛多", "lemma": "崛多", "tag": "proper noun"},
+      {"unsandhied": "笈多", "lemma": "笈多", "tag": "proper noun"},
       {"unsandhied": "二", "lemma": "二", "tag": "numeral"},
       {"unsandhied": "法師", "lemma": "法師", "tag": "noun"},
       {"unsandhied": "添", "lemma": "添", "tag": "verb"},
@@ -3279,10 +3270,11 @@
       {"text": "妙法蓮華經", "type": "TEXT", "words": [0, 2]},
       {"text": "隋", "type": "POLITY", "words": [4, 5]},
       {"text": "天竺", "type": "PLACE", "words": [5, 6]},
-      {"text": "崛多笈多", "type": "PERSON", "words": [7, 8]},
-      {"text": "維摩詰所說經", "type": "TEXT", "words": [12, 16]},
-      {"text": "姚秦", "type": "POLITY", "words": [18, 19]},
-      {"text": "鳩摩羅什", "type": "PERSON", "words": [20, 21]}
+      {"text": "崛多", "type": "PERSON", "words": [7, 8]},
+      {"text": "笈多", "type": "PERSON", "words": [8, 9]},
+      {"text": "維摩詰所說經", "type": "TEXT", "words": [13, 17]},
+      {"text": "姚秦", "type": "POLITY", "words": [19, 20]},
+      {"text": "鳩摩羅什", "type": "PERSON", "words": [21, 22]}
     ]
   },
   {
@@ -3301,7 +3293,8 @@
       {"unsandhied": "優婆塞", "lemma": "優婆塞", "tag": "noun"},
       {"unsandhied": "支謙", "lemma": "支謙", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
-      {"unsandhied": "說無垢稱", "lemma": "說無垢稱", "tag": "proper noun"},
+      {"unsandhied": "說", "lemma": "說", "tag": "proper noun"},
+      {"unsandhied": "無垢稱", "lemma": "無垢稱", "tag": "proper noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "六", "lemma": "六", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
@@ -3309,7 +3302,7 @@
       {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
       {"unsandhied": "玄奘", "lemma": "玄奘", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
-      {"unsandhied": "大", "lemma": "大", "tag": "proper noun"},
+      {"unsandhied": "大", "lemma": "大", "tag": "adjective"},
       {"unsandhied": "方等", "lemma": "方等", "tag": "noun"},
       {"unsandhied": "頂", "lemma": "頂", "tag": "noun"},
       {"unsandhied": "王", "lemma": "王", "tag": "noun"},
@@ -3329,7 +3322,8 @@
       {"unsandhied": "梁", "lemma": "梁", "tag": "proper noun"},
       {"unsandhied": "優禪尼", "lemma": "優禪尼", "tag": "proper noun"},
       {"unsandhied": "國", "lemma": "國", "tag": "noun"},
-      {"unsandhied": "王子", "lemma": "王子", "tag": "noun"},
+      {"unsandhied": "王", "lemma": "王", "tag": "noun"},
+      {"unsandhied": "子", "lemma": "子", "tag": "noun"},
       {"unsandhied": "月婆首那", "lemma": "月婆首那", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
       {"unsandhied": "上", "lemma": "上", "tag": "noun"},
@@ -3337,7 +3331,7 @@
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "十一", "lemma": "十一", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
-      {"unsandhied": "同", "lemma": "同", "tag": "adjective"},
+      {"unsandhied": "同", "lemma": "同", "tag": "verb"},
       {"unsandhied": "帙", "lemma": "帙", "tag": "noun"},
       {"unsandhied": "計", "lemma": "計", "tag": "verb"},
       {"unsandhied": "一百九十六", "lemma": "一百九十六", "tag": "numeral"},
@@ -3345,21 +3339,19 @@
       {"unsandhied": "白", "lemma": "白", "tag": "noun"}
     ],
     "named_entities": [
-      {"text": "維摩詰經", "type": "TEXT", "words": [0, 2]},
       {"text": "吳", "type": "POLITY", "words": [4, 5]},
       {"text": "月支", "type": "PLACE", "words": [5, 6]},
       {"text": "支謙", "type": "PERSON", "words": [7, 8]},
-      {"text": "說無垢稱經", "type": "TEXT", "words": [9, 11]},
-      {"text": "唐", "type": "POLITY", "words": [13, 14]},
-      {"text": "玄奘", "type": "PERSON", "words": [15, 16]},
-      {"text": "大方等頂王經", "type": "TEXT", "words": [17, 22]},
-      {"text": "西晉", "type": "POLITY", "words": [24, 25]},
-      {"text": "竺法護", "type": "PERSON", "words": [26, 27]},
-      {"text": "大乘頂王經", "type": "TEXT", "words": [28, 32]},
-      {"text": "梁", "type": "POLITY", "words": [34, 35]},
-      {"text": "優禪尼國", "type": "PLACE", "words": [35, 37]},
-      {"text": "月婆首那", "type": "PERSON", "words": [38, 39]},
-      {"text": "白", "type": "TEXT", "words": [50, 51]}
+      {"text": "說無垢稱經", "type": "TEXT", "words": [9, 12]},
+      {"text": "唐", "type": "POLITY", "words": [14, 15]},
+      {"text": "玄奘", "type": "PERSON", "words": [16, 17]},
+      {"text": "大方等頂王經", "type": "TEXT", "words": [18, 23]},
+      {"text": "西晉", "type": "POLITY", "words": [25, 26]},
+      {"text": "竺法護", "type": "PERSON", "words": [27, 28]},
+      {"text": "大乘頂王經", "type": "TEXT", "words": [29, 33]},
+      {"text": "梁", "type": "POLITY", "words": [35, 36]},
+      {"text": "優禪尼國", "type": "PLACE", "words": [36, 38]},
+      {"text": "月婆首那", "type": "PERSON", "words": [40, 41]}
     ]
   },
   {
@@ -3369,8 +3361,7 @@
     "analyzed": "善 思 童 子 經 二 卷 隋 天 竺 三 藏 闍 那 崛 多 等 譯 大 悲 分 陀 利 經 八 卷 失 譯 上 二 經 十 卷 同 帙 計 二 百 紙   駒   ",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T55n2155_p0726c28",
     "full_analysis": [
-      {"unsandhied": "善思", "lemma": "善思", "tag": "adjective"},
-      {"unsandhied": "童子", "lemma": "童子", "tag": "noun"},
+      {"unsandhied": "善思童子", "lemma": "善思童子", "tag": "proper noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "二", "lemma": "二", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
@@ -3400,12 +3391,11 @@
       {"unsandhied": "駒", "lemma": "駒", "tag": "noun"}
     ],
     "named_entities": [
-      {"text": "善思童子經", "type": "TEXT", "words": [0, 3]},
-      {"text": "隋", "type": "POLITY", "words": [5, 6]},
-      {"text": "天竺", "type": "PLACE", "words": [6, 7]},
-      {"text": "闍那崛多", "type": "PERSON", "words": [8, 9]},
-      {"text": "大悲分陀利經", "type": "TEXT", "words": [11, 14]},
-      {"text": "駒", "type": "TEXT", "words": [28, 29]}
+      {"text": "善思童子經", "type": "TEXT", "words": [0, 2]},
+      {"text": "隋", "type": "POLITY", "words": [4, 5]},
+      {"text": "天竺", "type": "PLACE", "words": [5, 6]},
+      {"text": "闍那崛多", "type": "PERSON", "words": [7, 8]},
+      {"text": "大悲分陀利經", "type": "TEXT", "words": [10, 13]}
     ]
   },
   {
@@ -3436,12 +3426,10 @@
       {"unsandhied": "食", "lemma": "食", "tag": "noun"}
     ],
     "named_entities": [
-      {"text": "悲華經", "type": "TEXT", "words": [0, 3]},
       {"text": "北涼", "type": "POLITY", "words": [5, 6]},
       {"text": "天竺", "type": "PLACE", "words": [6, 7]},
       {"text": "曇無讖", "type": "PERSON", "words": [8, 9]},
-      {"text": "姑臧", "type": "PLACE", "words": [10, 11]},
-      {"text": "食", "type": "TEXT", "words": [18, 19]}
+      {"text": "姑臧", "type": "PLACE", "words": [10, 11]}
     ]
   },
   {
@@ -3470,7 +3458,6 @@
       {"unsandhied": "場", "lemma": "場", "tag": "noun"}
     ],
     "named_entities": [
-      {"text": "金光明最勝王經", "type": "TEXT", "words": [0, 4]},
       {"text": "唐", "type": "POLITY", "words": [6, 7]},
       {"text": "義淨", "type": "PERSON", "words": [8, 9]},
       {"text": "場", "type": "TEXT", "words": [16, 17]}
@@ -3492,7 +3479,8 @@
       {"unsandhied": "沙門", "lemma": "沙門", "tag": "noun"},
       {"unsandhied": "寶貴", "lemma": "寶貴", "tag": "proper noun"},
       {"unsandhied": "合出", "lemma": "合出", "tag": "verb"},
-      {"unsandhied": "伅真陀羅所問", "lemma": "伅真陀羅所問", "tag": "proper noun"},
+      {"unsandhied": "伅真陀羅", "lemma": "伅真陀羅", "tag": "proper noun"},
+      {"unsandhied": "所問", "lemma": "所問", "tag": "particle"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "三", "lemma": "三", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
@@ -3514,14 +3502,13 @@
       {"unsandhied": "化", "lemma": "化", "tag": "noun"}
     ],
     "named_entities": [
-      {"text": "金光明經", "type": "TEXT", "words": [0, 2]},
       {"text": "隋", "type": "POLITY", "words": [4, 5]},
       {"text": "大興善寺", "type": "INSTITUTION", "words": [5, 6]},
       {"text": "寶貴", "type": "PERSON", "words": [7, 8]},
-      {"text": "伅真陀羅所問經", "type": "TEXT", "words": [9, 11]},
-      {"text": "後漢", "type": "POLITY", "words": [13, 14]},
-      {"text": "月支", "type": "PLACE", "words": [14, 15]},
-      {"text": "支婁迦讖", "type": "PERSON", "words": [16, 17]}
+      {"text": "伅真陀羅所問經", "type": "TEXT", "words": [9, 12]},
+      {"text": "後漢", "type": "POLITY", "words": [14, 15]},
+      {"text": "月支", "type": "PLACE", "words": [15, 16]},
+      {"text": "支婁迦讖", "type": "PERSON", "words": [17, 18]}
     ]
   },
   {
@@ -3534,7 +3521,8 @@
       {"unsandhied": "大樹", "lemma": "大樹", "tag": "proper noun"},
       {"unsandhied": "緊那羅", "lemma": "緊那羅", "tag": "noun"},
       {"unsandhied": "王", "lemma": "王", "tag": "noun"},
-      {"unsandhied": "所問", "lemma": "所問", "tag": "particle"},
+      {"unsandhied": "所", "lemma": "所", "tag": "noun"},
+      {"unsandhied": "問", "lemma": "問", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "四", "lemma": "四", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
@@ -3573,7 +3561,7 @@
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "十一", "lemma": "十一", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
-      {"unsandhied": "同", "lemma": "同", "tag": "adjective"},
+      {"unsandhied": "同", "lemma": "同", "tag": "verb"},
       {"unsandhied": "帙", "lemma": "帙", "tag": "noun"},
       {"unsandhied": "計", "lemma": "計", "tag": "verb"},
       {"unsandhied": "一百五十七", "lemma": "一百五十七", "tag": "numeral"},
@@ -3581,17 +3569,17 @@
       {"unsandhied": "被", "lemma": "被", "tag": "noun"}
     ],
     "named_entities": [
-      {"text": "大樹緊那羅王所問經", "type": "TEXT", "words": [0, 5]},
-      {"text": "姚秦", "type": "POLITY", "words": [7, 8]},
-      {"text": "鳩摩羅什", "type": "PERSON", "words": [9, 10]},
-      {"text": "佛昇忉利天為母說法經", "type": "TEXT", "words": [11, 19]},
-      {"text": "西晉", "type": "POLITY", "words": [21, 22]},
-      {"text": "竺法護", "type": "PERSON", "words": [23, 24]},
-      {"text": "道神足無極變化經", "type": "TEXT", "words": [25, 30]},
-      {"text": "西晉", "type": "POLITY", "words": [32, 33]},
-      {"text": "安息", "type": "PLACE", "words": [33, 34]},
-      {"text": "安法欽", "type": "PERSON", "words": [35, 36]},
-      {"text": "被", "type": "TEXT", "words": [47, 48]}
+      {"text": "大樹緊那羅王所問經", "type": "TEXT", "words": [0, 6]},
+      {"text": "姚秦", "type": "POLITY", "words": [8, 9]},
+      {"text": "鳩摩羅什", "type": "PERSON", "words": [10, 11]},
+      {"text": "佛昇忉利天為母說法經", "type": "TEXT", "words": [12, 20]},
+      {"text": "西晉", "type": "POLITY", "words": [22, 23]},
+      {"text": "竺法護", "type": "PERSON", "words": [24, 25]},
+      {"text": "道神足無極變化經", "type": "TEXT", "words": [26, 31]},
+      {"text": "西晉", "type": "POLITY", "words": [33, 34]},
+      {"text": "安息", "type": "PLACE", "words": [34, 35]},
+      {"text": "安法欽", "type": "PERSON", "words": [36, 37]},
+      {"text": "被", "type": "TEXT", "words": [48, 49]}
     ]
   },
   {
@@ -3621,7 +3609,6 @@
       {"unsandhied": "草", "lemma": "草", "tag": "noun"}
     ],
     "named_entities": [
-      {"text": "寶雨經", "type": "TEXT", "words": [0, 3]},
       {"text": "唐", "type": "POLITY", "words": [5, 6]},
       {"text": "南印度", "type": "PLACE", "words": [6, 7]},
       {"text": "達摩流支", "type": "PERSON", "words": [8, 9]},
@@ -3635,13 +3622,15 @@
     "analyzed": "寶 雲 經 七 卷 梁 扶 南 三 藏 曼 陀 羅 仙 共 僧 伽 婆 羅 等 譯 阿 維 越 致 遮 經 四 卷 西 晉 三 藏 竺 法 護 譯 上 二 經 十 一 卷 同 帙 計 二 百 一 十 三 紙   木   ",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T55n2155_p0727a20",
     "full_analysis": [
-      {"unsandhied": "寶雲", "lemma": "寶雲", "tag": "noun"},
+      {"unsandhied": "寶", "lemma": "寶", "tag": "noun"},
+      {"unsandhied": "雲", "lemma": "雲", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "七", "lemma": "七", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
       {"unsandhied": "梁", "lemma": "梁", "tag": "proper noun"},
       {"unsandhied": "扶南", "lemma": "扶南", "tag": "proper noun"},
-      {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
+      {"unsandhied": "三", "lemma": "三", "tag": "numeral"},
+      {"unsandhied": "藏", "lemma": "藏", "tag": "noun"},
       {"unsandhied": "曼陀羅仙", "lemma": "曼陀羅仙", "tag": "proper noun"},
       {"unsandhied": "共", "lemma": "共", "tag": "adposition"},
       {"unsandhied": "僧伽婆羅", "lemma": "僧伽婆羅", "tag": "proper noun"},
@@ -3660,7 +3649,7 @@
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "十一", "lemma": "十一", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
-      {"unsandhied": "同", "lemma": "同", "tag": "adjective"},
+      {"unsandhied": "同", "lemma": "同", "tag": "verb"},
       {"unsandhied": "帙", "lemma": "帙", "tag": "noun"},
       {"unsandhied": "計", "lemma": "計", "tag": "verb"},
       {"unsandhied": "二百一十三", "lemma": "二百一十三", "tag": "numeral"},
@@ -3668,15 +3657,13 @@
       {"unsandhied": "木", "lemma": "木", "tag": "noun"}
     ],
     "named_entities": [
-      {"text": "寶雲經", "type": "TEXT", "words": [0, 2]},
-      {"text": "梁", "type": "POLITY", "words": [4, 5]},
-      {"text": "扶南", "type": "PLACE", "words": [5, 6]},
-      {"text": "曼陀羅仙", "type": "PERSON", "words": [7, 8]},
-      {"text": "僧伽婆羅", "type": "PERSON", "words": [9, 10]},
-      {"text": "阿維越致遮經", "type": "TEXT", "words": [12, 14]},
-      {"text": "西晉", "type": "POLITY", "words": [16, 17]},
-      {"text": "竺法護", "type": "PERSON", "words": [18, 19]},
-      {"text": "木", "type": "TEXT", "words": [30, 31]}
+      {"text": "梁", "type": "POLITY", "words": [5, 6]},
+      {"text": "扶南", "type": "PLACE", "words": [6, 7]},
+      {"text": "曼陀羅仙", "type": "PERSON", "words": [9, 10]},
+      {"text": "僧伽婆羅", "type": "PERSON", "words": [11, 12]},
+      {"text": "阿維越致遮經", "type": "TEXT", "words": [14, 16]},
+      {"text": "西晉", "type": "POLITY", "words": [18, 19]},
+      {"text": "竺法護", "type": "PERSON", "words": [20, 21]}
     ]
   },
   {
@@ -3686,7 +3673,7 @@
     "analyzed": "不退轉法輪 經 四 卷 僧 祐 錄 云 安 公 涼 土 異 經 在 北 涼 錄 第 二 譯 廣 博 嚴 淨 不退轉輪 經 四 卷 宋 涼 州 沙 門 智 嚴 共 寶 雲 譯 不 必 定 入 定 印 經 一 卷 元 魏 婆 羅 門 瞿 曇 般 若 流 支 譯 入 定 不 定 印 經 一 卷 唐 三 藏 義 淨 譯 上 四 經 十 卷 同 帙 計 一 百 八 十 七 紙   賴   ",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T55n2155_p0727a28",
     "full_analysis": [
-      {"unsandhied": "不退轉", "lemma": "不退轉", "tag": "adjective"},
+      {"unsandhied": "不退轉", "lemma": "不退轉", "tag": "proper noun"},
       {"unsandhied": "法輪", "lemma": "法輪", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "四", "lemma": "四", "tag": "numeral"},
@@ -3694,8 +3681,7 @@
       {"unsandhied": "僧祐", "lemma": "僧祐", "tag": "proper noun"},
       {"unsandhied": "錄", "lemma": "錄", "tag": "noun"},
       {"unsandhied": "云", "lemma": "云", "tag": "verb"},
-      {"unsandhied": "安", "lemma": "安", "tag": "proper noun"},
-      {"unsandhied": "公", "lemma": "公", "tag": "noun"},
+      {"unsandhied": "安公", "lemma": "安公", "tag": "proper noun"},
       {"unsandhied": "涼", "lemma": "涼", "tag": "proper noun"},
       {"unsandhied": "土", "lemma": "土", "tag": "noun"},
       {"unsandhied": "異", "lemma": "異", "tag": "adjective"},
@@ -3706,7 +3692,7 @@
       {"unsandhied": "第二", "lemma": "第二", "tag": "numeral"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
       {"unsandhied": "廣博", "lemma": "廣博", "tag": "proper noun"},
-      {"unsandhied": "嚴淨", "lemma": "嚴淨", "tag": "noun"},
+      {"unsandhied": "嚴淨", "lemma": "嚴淨", "tag": "adjective"},
       {"unsandhied": "不退", "lemma": "不退", "tag": "adjective"},
       {"unsandhied": "轉輪", "lemma": "轉輪", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
@@ -3719,7 +3705,8 @@
       {"unsandhied": "共", "lemma": "共", "tag": "adposition"},
       {"unsandhied": "寶雲", "lemma": "寶雲", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
-      {"unsandhied": "不必定", "lemma": "不必定", "tag": "proper noun"},
+      {"unsandhied": "不", "lemma": "不", "tag": "proper noun"},
+      {"unsandhied": "必定", "lemma": "必定", "tag": "verb"},
       {"unsandhied": "入定", "lemma": "入定", "tag": "noun"},
       {"unsandhied": "印", "lemma": "印", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
@@ -3730,13 +3717,13 @@
       {"unsandhied": "瞿曇般若流支", "lemma": "瞿曇般若流支", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
       {"unsandhied": "入定", "lemma": "入定", "tag": "noun"},
-      {"unsandhied": "不定", "lemma": "不定", "tag": "adjective"},
+      {"unsandhied": "不定", "lemma": "不定", "tag": "noun"},
       {"unsandhied": "印", "lemma": "印", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "一", "lemma": "一", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
       {"unsandhied": "唐", "lemma": "唐", "tag": "proper noun"},
-      {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
+      {"unsandhied": "三藏", "lemma": "三藏", "tag": "numeral"},
       {"unsandhied": "義淨", "lemma": "義淨", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
       {"unsandhied": "上", "lemma": "上", "tag": "noun"},
@@ -3754,15 +3741,15 @@
     "named_entities": [
       {"text": "不退轉法輪經", "type": "TEXT", "words": [0, 3]},
       {"text": "僧祐錄", "type": "TEXT", "words": [5, 7]},
-      {"text": "安", "type": "PERSON", "words": [8, 9]},
-      {"text": "涼土", "type": "PLACE", "words": [10, 12]},
-      {"text": "北涼錄", "type": "TEXT", "words": [15, 17]},
-      {"text": "廣博嚴淨不退轉輪經", "type": "TEXT", "words": [19, 24]},
-      {"text": "宋", "type": "POLITY", "words": [26, 27]},
-      {"text": "涼州", "type": "PLACE", "words": [27, 28]},
-      {"text": "智嚴", "type": "PERSON", "words": [29, 30]},
-      {"text": "寶雲", "type": "PERSON", "words": [31, 32]},
-      {"text": "不必定入定印經", "type": "TEXT", "words": [33, 37]},
+      {"text": "安公", "type": "PERSON", "words": [8, 9]},
+      {"text": "涼土", "type": "TEXT", "words": [9, 11]},
+      {"text": "北涼錄", "type": "TEXT", "words": [14, 16]},
+      {"text": "廣博嚴淨不退轉輪經", "type": "TEXT", "words": [18, 23]},
+      {"text": "宋", "type": "POLITY", "words": [25, 26]},
+      {"text": "涼州", "type": "PLACE", "words": [26, 27]},
+      {"text": "智嚴", "type": "PERSON", "words": [28, 29]},
+      {"text": "寶雲", "type": "PERSON", "words": [30, 31]},
+      {"text": "不必定入定印經", "type": "TEXT", "words": [32, 37]},
       {"text": "元魏", "type": "POLITY", "words": [39, 40]},
       {"text": "瞿曇般若流支", "type": "PERSON", "words": [41, 42]},
       {"text": "入定不定印經", "type": "TEXT", "words": [43, 47]},
@@ -3809,7 +3796,7 @@
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "十", "lemma": "十", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
-      {"unsandhied": "同", "lemma": "同", "tag": "adjective"},
+      {"unsandhied": "同", "lemma": "同", "tag": "verb"},
       {"unsandhied": "帙", "lemma": "帙", "tag": "noun"},
       {"unsandhied": "計", "lemma": "計", "tag": "verb"},
       {"unsandhied": "一百九十八", "lemma": "一百九十八", "tag": "numeral"},
@@ -3836,8 +3823,8 @@
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T55n2155_p0727b09",
     "full_analysis": [
       {"unsandhied": "思益", "lemma": "思益", "tag": "noun"},
-      {"unsandhied": "梵天", "lemma": "梵天", "tag": "proper noun"},
-      {"unsandhied": "所問", "lemma": "所問", "tag": "particle"},
+      {"unsandhied": "梵天", "lemma": "梵天", "tag": "noun"},
+      {"unsandhied": "所問", "lemma": "所問", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "四", "lemma": "四", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
@@ -3845,10 +3832,9 @@
       {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
       {"unsandhied": "鳩摩羅什", "lemma": "鳩摩羅什", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
-      {"unsandhied": "勝", "lemma": "勝", "tag": "proper noun"},
-      {"unsandhied": "思惟", "lemma": "思惟", "tag": "noun"},
+      {"unsandhied": "勝思惟", "lemma": "勝思惟", "tag": "proper noun"},
       {"unsandhied": "梵天", "lemma": "梵天", "tag": "noun"},
-      {"unsandhied": "所問", "lemma": "所問", "tag": "particle"},
+      {"unsandhied": "所問", "lemma": "所問", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "六", "lemma": "六", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
@@ -3861,20 +3847,20 @@
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "十", "lemma": "十", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
-      {"unsandhied": "同", "lemma": "同", "tag": "adjective"},
+      {"unsandhied": "同", "lemma": "同", "tag": "verb"},
       {"unsandhied": "帙", "lemma": "帙", "tag": "noun"},
       {"unsandhied": "計", "lemma": "計", "tag": "verb"},
       {"unsandhied": "一百八十八", "lemma": "一百八十八", "tag": "numeral"},
       {"unsandhied": "紙", "lemma": "紙", "tag": "noun"},
-      {"unsandhied": "萬", "lemma": "萬", "tag": "noun"}
+      {"unsandhied": "萬", "lemma": "萬", "tag": "numeral"}
     ],
     "named_entities": [
       {"text": "思益梵天所問經", "type": "TEXT", "words": [0, 4]},
       {"text": "姚秦", "type": "POLITY", "words": [6, 7]},
       {"text": "鳩摩羅什", "type": "PERSON", "words": [8, 9]},
-      {"text": "勝思惟梵天所問經", "type": "TEXT", "words": [10, 15]},
-      {"text": "元魏", "type": "POLITY", "words": [17, 18]},
-      {"text": "菩提留支", "type": "PERSON", "words": [19, 20]}
+      {"text": "勝思惟梵天所問經", "type": "TEXT", "words": [10, 14]},
+      {"text": "元魏", "type": "POLITY", "words": [16, 17]},
+      {"text": "菩提留支", "type": "PERSON", "words": [18, 19]}
     ]
   },
   {
@@ -3884,7 +3870,7 @@
     "analyzed": "持 人 菩 薩 經 三 卷 或 四 卷 西 晉 三 藏 竺 法 護 譯 持 世 經 四 卷 姚 秦 三 藏 鳩 摩 羅 什 譯 濟 諸 方 等 學 經 一 卷 西 晉 三 藏 竺 法 護 譯 大 乘 方 廣 總 持 經 一 卷 隋 天 竺 三 藏 毘 尼 流 支 譯 上 四 經 十 卷 同 帙 計 一 百 六 十 二 紙   方   ",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T55n2155_p0727b15",
     "full_analysis": [
-      {"unsandhied": "持人", "lemma": "持人", "tag": "noun"},
+      {"unsandhied": "持人", "lemma": "持人", "tag": "proper noun"},
       {"unsandhied": "菩薩", "lemma": "菩薩", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "三", "lemma": "三", "tag": "numeral"},
@@ -3930,7 +3916,7 @@
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "十", "lemma": "十", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
-      {"unsandhied": "同", "lemma": "同", "tag": "adjective"},
+      {"unsandhied": "同", "lemma": "同", "tag": "verb"},
       {"unsandhied": "帙", "lemma": "帙", "tag": "noun"},
       {"unsandhied": "計", "lemma": "計", "tag": "verb"},
       {"unsandhied": "一百六十二", "lemma": "一百六十二", "tag": "numeral"},
@@ -4066,7 +4052,7 @@
       {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
       {"unsandhied": "菩提留支", "lemma": "菩提留支", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
-      {"unsandhied": "解深密", "lemma": "解深密", "tag": "noun"},
+      {"unsandhied": "解深密", "lemma": "解深密", "tag": "proper noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "五", "lemma": "五", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
@@ -4087,7 +4073,6 @@
       {"unsandhied": "此", "lemma": "此", "tag": "pronoun"}
     ],
     "named_entities": [
-      {"text": "深密解脫經", "type": "TEXT", "words": [0, 3]},
       {"text": "元魏", "type": "POLITY", "words": [5, 6]},
       {"text": "天竺", "type": "PLACE", "words": [6, 7]},
       {"text": "菩提留支", "type": "PERSON", "words": [8, 9]},
@@ -4103,8 +4088,7 @@
     "analyzed": "解 節 經 一 卷 陳 天 竺 三 藏 真 諦 譯 相 續 解 脫 地 波 羅 蜜 了 義 經 一 卷 宋 天 竺 三 藏 求 那 跋 陀 羅 譯 緣 生 初 勝 分 法 本 經 二 卷 隋 天 竺 三 藏 達 摩 笈 多 譯 分 別 緣 起 初 勝 法 門 經 二 卷 唐 三 藏 玄 奘 譯 楞 伽 阿 跋 多 羅 寶 經 四 卷 宋 天 竺 三 藏 求 那 跋 陀 羅 譯 上 五 經 十 卷 同 帙 計 一 百 六 十 七 紙   身   ",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T55n2155_p0727c06",
     "full_analysis": [
-      {"unsandhied": "解", "lemma": "解", "tag": "noun"},
-      {"unsandhied": "節", "lemma": "節", "tag": "noun"},
+      {"unsandhied": "解節", "lemma": "解節", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "一", "lemma": "一", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
@@ -4127,7 +4111,7 @@
       {"unsandhied": "求那跋陀羅", "lemma": "求那跋陀羅", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
       {"unsandhied": "緣生", "lemma": "緣生", "tag": "noun"},
-      {"unsandhied": "初", "lemma": "初", "tag": "noun"},
+      {"unsandhied": "初", "lemma": "初", "tag": "adjective"},
       {"unsandhied": "勝", "lemma": "勝", "tag": "noun"},
       {"unsandhied": "分", "lemma": "分", "tag": "noun"},
       {"unsandhied": "法", "lemma": "法", "tag": "noun"},
@@ -4137,7 +4121,8 @@
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
       {"unsandhied": "隋", "lemma": "隋", "tag": "proper noun"},
       {"unsandhied": "天竺", "lemma": "天竺", "tag": "proper noun"},
-      {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
+      {"unsandhied": "三", "lemma": "三", "tag": "noun"},
+      {"unsandhied": "藏", "lemma": "藏", "tag": "noun"},
       {"unsandhied": "達摩笈多", "lemma": "達摩笈多", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
       {"unsandhied": "分別", "lemma": "分別", "tag": "noun"},
@@ -4176,17 +4161,17 @@
       {"unsandhied": "身", "lemma": "身", "tag": "noun"}
     ],
     "named_entities": [
-      {"text": "解節經", "type": "TEXT", "words": [0, 3]},
-      {"text": "陳", "type": "POLITY", "words": [5, 6]},
-      {"text": "天竺", "type": "PLACE", "words": [6, 7]},
-      {"text": "真諦", "type": "PERSON", "words": [8, 9]},
-      {"text": "相續解脫地波羅蜜了義經", "type": "TEXT", "words": [10, 16]},
-      {"text": "宋", "type": "POLITY", "words": [18, 19]},
-      {"text": "天竺", "type": "PLACE", "words": [19, 20]},
-      {"text": "求那跋陀羅", "type": "PERSON", "words": [21, 22]},
-      {"text": "緣生初勝分法本經", "type": "TEXT", "words": [23, 30]},
-      {"text": "隋", "type": "POLITY", "words": [32, 33]},
-      {"text": "天竺", "type": "PLACE", "words": [33, 34]},
+      {"text": "解節經", "type": "TEXT", "words": [0, 2]},
+      {"text": "陳", "type": "POLITY", "words": [4, 5]},
+      {"text": "天竺", "type": "PLACE", "words": [5, 6]},
+      {"text": "真諦", "type": "PERSON", "words": [7, 8]},
+      {"text": "相續解脫地波羅蜜了義經", "type": "TEXT", "words": [9, 15]},
+      {"text": "宋", "type": "POLITY", "words": [17, 18]},
+      {"text": "天竺", "type": "PLACE", "words": [18, 19]},
+      {"text": "求那跋陀羅", "type": "PERSON", "words": [20, 21]},
+      {"text": "緣生初勝分法本經", "type": "TEXT", "words": [22, 29]},
+      {"text": "隋", "type": "POLITY", "words": [31, 32]},
+      {"text": "天竺", "type": "PLACE", "words": [32, 33]},
       {"text": "達摩笈多", "type": "PERSON", "words": [35, 36]},
       {"text": "分別緣起初勝法門經", "type": "TEXT", "words": [37, 43]},
       {"text": "唐", "type": "POLITY", "words": [45, 46]},
@@ -4210,7 +4195,8 @@
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
       {"unsandhied": "元魏", "lemma": "元魏", "tag": "proper noun"},
       {"unsandhied": "天竺", "lemma": "天竺", "tag": "proper noun"},
-      {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
+      {"unsandhied": "三", "lemma": "三", "tag": "noun"},
+      {"unsandhied": "藏", "lemma": "藏", "tag": "noun"},
       {"unsandhied": "菩提留支", "lemma": "菩提留支", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
       {"unsandhied": "自", "lemma": "自", "tag": "pronoun"},
@@ -4222,11 +4208,9 @@
       {"unsandhied": "髮", "lemma": "髮", "tag": "noun"}
     ],
     "named_entities": [
-      {"text": "入楞伽經", "type": "TEXT", "words": [0, 2]},
       {"text": "元魏", "type": "POLITY", "words": [4, 5]},
       {"text": "天竺", "type": "PLACE", "words": [5, 6]},
-      {"text": "菩提留支", "type": "PERSON", "words": [7, 8]},
-      {"text": "髮", "type": "TEXT", "words": [15, 16]}
+      {"text": "菩提留支", "type": "PERSON", "words": [8, 9]}
     ]
   },
   {
@@ -4236,14 +4220,16 @@
     "analyzed": "大 乘 入 楞 伽 經 七 卷 唐 于 闐 三 藏 實 叉 難 陀 譯 菩 薩 行 方 便 境 界 神通變化 經 三 卷 宋 天 竺 三 藏 求 那 跋 陀 羅 譯 上 二 經 十 卷 同 帙 計 一 百 七 十 九 紙   四   ",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T55n2155_p0727c13",
     "full_analysis": [
-      {"unsandhied": "大乘", "lemma": "大乘", "tag": "adjective"},
+      {"unsandhied": "大", "lemma": "大", "tag": "adjective"},
+      {"unsandhied": "乘", "lemma": "乘", "tag": "noun"},
       {"unsandhied": "入楞伽", "lemma": "入楞伽", "tag": "proper noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "七", "lemma": "七", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
       {"unsandhied": "唐", "lemma": "唐", "tag": "proper noun"},
       {"unsandhied": "于闐", "lemma": "于闐", "tag": "proper noun"},
-      {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
+      {"unsandhied": "三", "lemma": "三", "tag": "numeral"},
+      {"unsandhied": "藏", "lemma": "藏", "tag": "noun"},
       {"unsandhied": "實叉難陀", "lemma": "實叉難陀", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
       {"unsandhied": "菩薩", "lemma": "菩薩", "tag": "noun"},
@@ -4257,7 +4243,8 @@
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
       {"unsandhied": "宋", "lemma": "宋", "tag": "proper noun"},
       {"unsandhied": "天竺", "lemma": "天竺", "tag": "proper noun"},
-      {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
+      {"unsandhied": "三", "lemma": "三", "tag": "numeral"},
+      {"unsandhied": "藏", "lemma": "藏", "tag": "noun"},
       {"unsandhied": "求那跋陀羅", "lemma": "求那跋陀羅", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
       {"unsandhied": "上", "lemma": "上", "tag": "noun"},
@@ -4273,14 +4260,14 @@
       {"unsandhied": "四", "lemma": "四", "tag": "numeral"}
     ],
     "named_entities": [
-      {"text": "大乘入楞伽經", "type": "TEXT", "words": [0, 3]},
-      {"text": "唐", "type": "POLITY", "words": [5, 6]},
-      {"text": "于闐", "type": "PLACE", "words": [6, 7]},
-      {"text": "實叉難陀", "type": "PERSON", "words": [8, 9]},
-      {"text": "菩薩行方便境界神通變化經", "type": "TEXT", "words": [10, 17]},
-      {"text": "宋", "type": "POLITY", "words": [19, 20]},
-      {"text": "天竺", "type": "PLACE", "words": [20, 21]},
-      {"text": "求那跋陀羅", "type": "PERSON", "words": [22, 23]}
+      {"text": "大乘入楞伽經", "type": "TEXT", "words": [0, 4]},
+      {"text": "唐", "type": "POLITY", "words": [6, 7]},
+      {"text": "于闐", "type": "PLACE", "words": [7, 8]},
+      {"text": "實叉難陀", "type": "PERSON", "words": [10, 11]},
+      {"text": "菩薩行方便境界神通變化經", "type": "TEXT", "words": [12, 19]},
+      {"text": "宋", "type": "POLITY", "words": [21, 22]},
+      {"text": "天竺", "type": "PLACE", "words": [22, 23]},
+      {"text": "求那跋陀羅", "type": "PERSON", "words": [25, 26]}
     ]
   },
   {
@@ -4299,7 +4286,8 @@
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
       {"unsandhied": "元魏", "lemma": "元魏", "tag": "proper noun"},
       {"unsandhied": "天竺", "lemma": "天竺", "tag": "proper noun"},
-      {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
+      {"unsandhied": "三", "lemma": "三", "tag": "numeral"},
+      {"unsandhied": "藏", "lemma": "藏", "tag": "noun"},
       {"unsandhied": "菩提留支", "lemma": "菩提留支", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
       {"unsandhied": "自", "lemma": "自", "tag": "pronoun"},
@@ -4314,8 +4302,7 @@
       {"text": "大薩遮尼乾子所說經", "type": "TEXT", "words": [0, 5]},
       {"text": "元魏", "type": "POLITY", "words": [7, 8]},
       {"text": "天竺", "type": "PLACE", "words": [8, 9]},
-      {"text": "菩提留支", "type": "PERSON", "words": [10, 11]},
-      {"text": "大", "type": "TEXT", "words": [18, 19]}
+      {"text": "菩提留支", "type": "PERSON", "words": [11, 12]}
     ]
   },
   {
@@ -4325,16 +4312,14 @@
     "analyzed": "大 方 等 大 雲 經 四 卷 亦 名 大 方 等 無 相 經 北 涼 天 竺 三 藏 曇 無 讖 譯 大 雲 請 雨 經 一 卷 宇 文 氏 天 竺 三 藏 闍 那 耶 舍 等 譯 大 雲 輪 請 雨 經 二 卷 隋 天 竺 三 藏 那 連 提 耶 舍 譯 大 方 等 大 雲 請 雨 經 二 卷 隋 天 竺 三 藏 闍 那 崛 多 譯 上 四 經 八 卷 同 帙 計 一 百 五 十 八 紙   五   ",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T55n2155_p0727c24",
     "full_analysis": [
-      {"unsandhied": "大", "lemma": "大", "tag": "adjective"},
-      {"unsandhied": "方等", "lemma": "方等", "tag": "noun"},
-      {"unsandhied": "大雲", "lemma": "大雲", "tag": "noun"},
+      {"unsandhied": "大方等", "lemma": "大方等", "tag": "proper noun"},
+      {"unsandhied": "大雲", "lemma": "大雲", "tag": "adjective"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "四", "lemma": "四", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
       {"unsandhied": "亦", "lemma": "亦", "tag": "adverb"},
       {"unsandhied": "名", "lemma": "名", "tag": "verb"},
-      {"unsandhied": "大", "lemma": "大", "tag": "adjective"},
-      {"unsandhied": "方等", "lemma": "方等", "tag": "noun"},
+      {"unsandhied": "大方等", "lemma": "大方等", "tag": "proper noun"},
       {"unsandhied": "無相", "lemma": "無相", "tag": "verb"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "北涼", "lemma": "北涼", "tag": "proper noun"},
@@ -4365,9 +4350,8 @@
       {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
       {"unsandhied": "那連提耶舍", "lemma": "那連提耶舍", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
-      {"unsandhied": "大", "lemma": "大", "tag": "adjective"},
-      {"unsandhied": "方等", "lemma": "方等", "tag": "noun"},
-      {"unsandhied": "大雲", "lemma": "大雲", "tag": "proper noun"},
+      {"unsandhied": "大方等", "lemma": "大方等", "tag": "proper noun"},
+      {"unsandhied": "大雲", "lemma": "大雲", "tag": "adjective"},
       {"unsandhied": "請雨", "lemma": "請雨", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "二", "lemma": "二", "tag": "numeral"},
@@ -4382,7 +4366,7 @@
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "八", "lemma": "八", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
-      {"unsandhied": "同", "lemma": "同", "tag": "adjective"},
+      {"unsandhied": "同", "lemma": "同", "tag": "verb"},
       {"unsandhied": "帙", "lemma": "帙", "tag": "noun"},
       {"unsandhied": "計", "lemma": "計", "tag": "verb"},
       {"unsandhied": "一百五十八", "lemma": "一百五十八", "tag": "numeral"},
@@ -4390,23 +4374,23 @@
       {"unsandhied": "五", "lemma": "五", "tag": "numeral"}
     ],
     "named_entities": [
-      {"text": "大方等大雲經", "type": "TEXT", "words": [0, 4]},
-      {"text": "大方等無相經", "type": "TEXT", "words": [8, 12]},
-      {"text": "北涼", "type": "POLITY", "words": [12, 13]},
-      {"text": "天竺", "type": "PLACE", "words": [13, 14]},
-      {"text": "曇無讖", "type": "PERSON", "words": [15, 16]},
-      {"text": "大雲請雨經", "type": "TEXT", "words": [17, 20]},
-      {"text": "宇文氏", "type": "POLITY", "words": [22, 24]},
-      {"text": "天竺", "type": "PLACE", "words": [24, 25]},
-      {"text": "闍那耶舍", "type": "PERSON", "words": [26, 27]},
-      {"text": "大雲輪請雨經", "type": "TEXT", "words": [29, 33]},
-      {"text": "隋", "type": "POLITY", "words": [35, 36]},
-      {"text": "天竺", "type": "PLACE", "words": [36, 37]},
-      {"text": "那連提耶舍", "type": "PERSON", "words": [38, 39]},
-      {"text": "大方等大雲請雨經", "type": "TEXT", "words": [40, 45]},
-      {"text": "隋", "type": "POLITY", "words": [47, 48]},
-      {"text": "天竺", "type": "PLACE", "words": [48, 49]},
-      {"text": "闍那崛多", "type": "PERSON", "words": [50, 51]}
+      {"text": "大方等大雲經", "type": "TEXT", "words": [0, 3]},
+      {"text": "大方等無相經", "type": "TEXT", "words": [7, 10]},
+      {"text": "北涼", "type": "POLITY", "words": [10, 11]},
+      {"text": "天竺", "type": "PLACE", "words": [11, 12]},
+      {"text": "曇無讖", "type": "PERSON", "words": [13, 14]},
+      {"text": "大雲請雨經", "type": "TEXT", "words": [15, 18]},
+      {"text": "宇文", "type": "POLITY", "words": [20, 21]},
+      {"text": "天竺", "type": "PLACE", "words": [22, 23]},
+      {"text": "闍那耶舍", "type": "PERSON", "words": [24, 25]},
+      {"text": "大雲輪請雨經", "type": "TEXT", "words": [27, 31]},
+      {"text": "隋", "type": "POLITY", "words": [33, 34]},
+      {"text": "天竺", "type": "PLACE", "words": [34, 35]},
+      {"text": "那連提耶舍", "type": "PERSON", "words": [36, 37]},
+      {"text": "大方等大雲請雨經", "type": "TEXT", "words": [38, 42]},
+      {"text": "隋", "type": "POLITY", "words": [44, 45]},
+      {"text": "天竺", "type": "PLACE", "words": [45, 46]},
+      {"text": "闍那崛多", "type": "PERSON", "words": [47, 48]}
     ]
   },
   {
@@ -4541,7 +4525,6 @@
       {"unsandhied": "恭", "lemma": "恭", "tag": "noun"}
     ],
     "named_entities": [
-      {"text": "大灌頂經", "type": "TEXT", "words": [0, 3]},
       {"text": "東晉", "type": "POLITY", "words": [5, 6]},
       {"text": "西域", "type": "PLACE", "words": [6, 7]},
       {"text": "帛尸梨蜜多羅", "type": "PERSON", "words": [8, 9]}
@@ -4606,8 +4589,7 @@
       {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
       {"unsandhied": "支婁迦讖", "lemma": "支婁迦讖", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
-      {"unsandhied": "普超", "lemma": "普超", "tag": "proper noun"},
-      {"unsandhied": "三昧", "lemma": "三昧", "tag": "noun"},
+      {"unsandhied": "普超三昧", "lemma": "普超三昧", "tag": "proper noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "四", "lemma": "四", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
@@ -4631,7 +4613,7 @@
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "十一", "lemma": "十一", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
-      {"unsandhied": "同", "lemma": "同", "tag": "adjective"},
+      {"unsandhied": "同", "lemma": "同", "tag": "verb"},
       {"unsandhied": "帙", "lemma": "帙", "tag": "noun"},
       {"unsandhied": "計", "lemma": "計", "tag": "verb"},
       {"unsandhied": "一百八十三", "lemma": "一百八十三", "tag": "numeral"},
@@ -4655,12 +4637,12 @@
       {"text": "後漢", "type": "POLITY", "words": [47, 48]},
       {"text": "月支", "type": "PLACE", "words": [48, 49]},
       {"text": "支婁迦讖", "type": "PERSON", "words": [50, 51]},
-      {"text": "普超三昧經", "type": "TEXT", "words": [52, 55]},
-      {"text": "西晉", "type": "POLITY", "words": [57, 58]},
-      {"text": "竺法護", "type": "PERSON", "words": [59, 60]},
-      {"text": "放鉢經", "type": "TEXT", "words": [61, 63]},
-      {"text": "僧祐錄", "type": "TEXT", "words": [65, 67]},
-      {"text": "安公錄", "type": "TEXT", "words": [68, 70]}
+      {"text": "普超三昧經", "type": "TEXT", "words": [52, 54]},
+      {"text": "西晉", "type": "POLITY", "words": [56, 57]},
+      {"text": "竺法護", "type": "PERSON", "words": [58, 59]},
+      {"text": "放鉢經", "type": "TEXT", "words": [60, 62]},
+      {"text": "僧祐錄", "type": "TEXT", "words": [64, 66]},
+      {"text": "安公錄", "type": "TEXT", "words": [67, 69]}
     ]
   },
   {
@@ -4670,7 +4652,7 @@
     "analyzed": "月燈三昧 經 十 一 卷 高 齊 天 竺 三 藏 那 連 提 耶 舍 譯 自 一 帙 計 二 百 四 紙   鞠   ",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T55n2155_p0728a19",
     "full_analysis": [
-      {"unsandhied": "月燈", "lemma": "月燈", "tag": "noun"},
+      {"unsandhied": "月燈", "lemma": "月燈", "tag": "proper noun"},
       {"unsandhied": "三昧", "lemma": "三昧", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "十一", "lemma": "十一", "tag": "numeral"},
@@ -4692,8 +4674,7 @@
       {"text": "月燈三昧經", "type": "TEXT", "words": [0, 3]},
       {"text": "高齊", "type": "POLITY", "words": [5, 6]},
       {"text": "天竺", "type": "PLACE", "words": [6, 7]},
-      {"text": "那連提耶舍", "type": "PERSON", "words": [8, 9]},
-      {"text": "鞠", "type": "TEXT", "words": [16, 17]}
+      {"text": "那連提耶舍", "type": "PERSON", "words": [8, 9]}
     ]
   },
   {
@@ -4761,7 +4742,6 @@
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"}
     ],
     "named_entities": [
-      {"text": "腋經", "type": "TEXT", "words": [0, 2]},
       {"text": "宋", "type": "POLITY", "words": [4, 5]},
       {"text": "罽賓國", "type": "PLACE", "words": [5, 7]},
       {"text": "曇摩蜜多", "type": "PERSON", "words": [8, 9]},
@@ -4819,7 +4799,8 @@
       {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
       {"unsandhied": "曇摩流支", "lemma": "曇摩流支", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
-      {"unsandhied": "度一切諸", "lemma": "度一切諸", "tag": "noun"},
+      {"unsandhied": "度", "lemma": "度", "tag": "proper noun"},
+      {"unsandhied": "一切諸", "lemma": "一切諸", "tag": "proper noun"},
       {"unsandhied": "佛", "lemma": "佛", "tag": "noun"},
       {"unsandhied": "境界", "lemma": "境界", "tag": "noun"},
       {"unsandhied": "智嚴", "lemma": "智嚴", "tag": "noun"},
@@ -4829,12 +4810,11 @@
       {"unsandhied": "梁", "lemma": "梁", "tag": "proper noun"}
     ],
     "named_entities": [
-      {"text": "佛境界經", "type": "TEXT", "words": [0, 3]},
       {"text": "元魏", "type": "POLITY", "words": [5, 6]},
       {"text": "天竺", "type": "PLACE", "words": [6, 7]},
       {"text": "曇摩流支", "type": "PERSON", "words": [8, 9]},
-      {"text": "度一切諸佛境界智嚴經", "type": "TEXT", "words": [10, 15]},
-      {"text": "梁", "type": "POLITY", "words": [17, 18]}
+      {"text": "度一切諸佛境界智嚴經", "type": "TEXT", "words": [10, 16]},
+      {"text": "梁", "type": "POLITY", "words": [18, 19]}
     ]
   },
   {
@@ -4851,13 +4831,14 @@
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
       {"unsandhied": "後", "lemma": "後", "tag": "noun"},
       {"unsandhied": "出", "lemma": "出", "tag": "verb"},
-      {"unsandhied": "阿彌陀佛", "lemma": "阿彌陀佛", "tag": "proper noun"},
+      {"unsandhied": "阿彌陀", "lemma": "阿彌陀", "tag": "proper noun"},
+      {"unsandhied": "佛", "lemma": "佛", "tag": "noun"},
       {"unsandhied": "偈", "lemma": "偈", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "一", "lemma": "一", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
       {"unsandhied": "後漢", "lemma": "後漢", "tag": "proper noun"},
-      {"unsandhied": "失", "lemma": "失", "tag": "adverb"},
+      {"unsandhied": "失", "lemma": "失", "tag": "verb"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
       {"unsandhied": "觀", "lemma": "觀", "tag": "verb"},
       {"unsandhied": "無量壽", "lemma": "無量壽", "tag": "proper noun"},
@@ -4867,9 +4848,9 @@
     "named_entities": [
       {"text": "扶南", "type": "PLACE", "words": [0, 1]},
       {"text": "僧伽婆羅", "type": "PERSON", "words": [2, 3]},
-      {"text": "後出阿彌陀佛偈經", "type": "TEXT", "words": [5, 10]},
-      {"text": "後漢", "type": "POLITY", "words": [12, 13]},
-      {"text": "觀無量壽佛經", "type": "TEXT", "words": [15, 19]}
+      {"text": "後出阿彌陀佛偈經", "type": "TEXT", "words": [5, 11]},
+      {"text": "後漢", "type": "POLITY", "words": [13, 14]},
+      {"text": "觀無量壽佛經", "type": "TEXT", "words": [16, 20]}
     ]
   },
   {
@@ -4896,7 +4877,7 @@
       {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
       {"unsandhied": "鳩摩羅什", "lemma": "鳩摩羅什", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
-      {"unsandhied": "稱", "lemma": "稱", "tag": "noun"}
+      {"unsandhied": "稱", "lemma": "稱", "tag": "proper noun"}
     ],
     "named_entities": [
       {"text": "宋", "type": "POLITY", "words": [2, 3]},
@@ -4931,14 +4912,13 @@
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "十三", "lemma": "十三", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
-      {"unsandhied": "同", "lemma": "同", "tag": "adjective"},
+      {"unsandhied": "同", "lemma": "同", "tag": "verb"},
       {"unsandhied": "帙", "lemma": "帙", "tag": "noun"},
       {"unsandhied": "計", "lemma": "計", "tag": "verb"},
       {"unsandhied": "一百九十", "lemma": "一百九十", "tag": "numeral"},
       {"unsandhied": "紙", "lemma": "紙", "tag": "noun"}
     ],
     "named_entities": [
-      {"text": "讚淨土佛攝受經", "type": "TEXT", "words": [0, 5]},
       {"text": "唐", "type": "POLITY", "words": [7, 8]},
       {"text": "玄奘", "type": "PERSON", "words": [9, 10]}
     ]
@@ -4984,7 +4964,6 @@
       {"unsandhied": "姚秦", "lemma": "姚秦", "tag": "proper noun"}
     ],
     "named_entities": [
-      {"text": "觀彌勒菩薩上生兜率天經", "type": "TEXT", "words": [0, 7]},
       {"text": "宋", "type": "POLITY", "words": [9, 10]},
       {"text": "沮渠京聲", "type": "PERSON", "words": [11, 12]},
       {"text": "彌勒成佛經", "type": "TEXT", "words": [13, 16]},
@@ -5002,12 +4981,13 @@
       {"unsandhied": "鳩摩羅什", "lemma": "鳩摩羅什", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
       {"unsandhied": "彌勒", "lemma": "彌勒", "tag": "proper noun"},
-      {"unsandhied": "來時", "lemma": "來時", "tag": "noun"},
+      {"unsandhied": "來", "lemma": "來", "tag": "noun"},
+      {"unsandhied": "時", "lemma": "時", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "一", "lemma": "一", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
       {"unsandhied": "失", "lemma": "失", "tag": "verb"},
-      {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
+      {"unsandhied": "譯", "lemma": "譯", "tag": "noun"},
       {"unsandhied": "彌勒", "lemma": "彌勒", "tag": "proper noun"},
       {"unsandhied": "下生", "lemma": "下生", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
@@ -5019,10 +4999,10 @@
     ],
     "named_entities": [
       {"text": "鳩摩羅什", "type": "PERSON", "words": [1, 2]},
-      {"text": "彌勒來時經", "type": "TEXT", "words": [3, 6]},
-      {"text": "彌勒下生經", "type": "TEXT", "words": [10, 13]},
-      {"text": "姚秦", "type": "POLITY", "words": [15, 16]},
-      {"text": "鳩摩羅", "type": "PERSON", "words": [17, 18]}
+      {"text": "彌勒來時經", "type": "TEXT", "words": [3, 7]},
+      {"text": "彌勒下生經", "type": "TEXT", "words": [11, 14]},
+      {"text": "姚秦", "type": "POLITY", "words": [16, 17]},
+      {"text": "鳩摩羅", "type": "PERSON", "words": [18, 19]}
     ]
   },
   {
@@ -5045,24 +5025,24 @@
       {"unsandhied": "義淨", "lemma": "義淨", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
       {"unsandhied": "諸法", "lemma": "諸法", "tag": "proper noun"},
-      {"unsandhied": "勇王", "lemma": "勇王", "tag": "noun"},
+      {"unsandhied": "勇", "lemma": "勇", "tag": "noun"},
+      {"unsandhied": "王", "lemma": "王", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "一", "lemma": "一", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
       {"unsandhied": "宋", "lemma": "宋", "tag": "proper noun"},
       {"unsandhied": "罽賓", "lemma": "罽賓", "tag": "proper noun"},
-      {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
+      {"unsandhied": "三藏", "lemma": "三藏", "tag": "numeral"},
       {"unsandhied": "曇", "lemma": "曇", "tag": "proper noun"}
     ],
     "named_entities": [
-      {"text": "什", "type": "PERSON", "words": [0, 1]},
       {"text": "彌勒下生成佛經", "type": "TEXT", "words": [2, 6]},
       {"text": "唐", "type": "POLITY", "words": [8, 9]},
       {"text": "義淨", "type": "PERSON", "words": [10, 11]},
-      {"text": "諸法勇王經", "type": "TEXT", "words": [12, 15]},
-      {"text": "宋", "type": "POLITY", "words": [17, 18]},
-      {"text": "罽賓", "type": "PLACE", "words": [18, 19]},
-      {"text": "曇", "type": "PERSON", "words": [20, 21]}
+      {"text": "諸法勇王經", "type": "TEXT", "words": [12, 16]},
+      {"text": "宋", "type": "POLITY", "words": [18, 19]},
+      {"text": "罽賓", "type": "PLACE", "words": [19, 20]},
+      {"text": "曇", "type": "PERSON", "words": [21, 22]}
     ]
   },
   {
@@ -5072,9 +5052,10 @@
     "analyzed": "摩蜜多譯一切法高王經一卷元魏婆羅門瞿曇般若流支譯第一義法勝經",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T55n2155_p0728b23",
     "full_analysis": [
-      {"unsandhied": "摩蜜多", "lemma": "摩蜜多", "tag": "pronoun"},
+      {"unsandhied": "摩蜜多", "lemma": "摩蜜多", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
-      {"unsandhied": "一切法", "lemma": "一切法", "tag": "proper noun"},
+      {"unsandhied": "一切", "lemma": "一切", "tag": "proper noun"},
+      {"unsandhied": "法", "lemma": "法", "tag": "noun"},
       {"unsandhied": "高", "lemma": "高", "tag": "noun"},
       {"unsandhied": "王", "lemma": "王", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
@@ -5092,10 +5073,10 @@
     ],
     "named_entities": [
       {"text": "摩蜜多", "type": "PERSON", "words": [0, 1]},
-      {"text": "一切法高王經", "type": "TEXT", "words": [2, 6]},
-      {"text": "元魏", "type": "POLITY", "words": [8, 9]},
-      {"text": "瞿曇般若流支", "type": "PERSON", "words": [10, 11]},
-      {"text": "第一義法勝經", "type": "TEXT", "words": [12, 17]}
+      {"text": "一切法高王經", "type": "TEXT", "words": [2, 7]},
+      {"text": "元魏", "type": "POLITY", "words": [9, 10]},
+      {"text": "瞿曇般若流支", "type": "PERSON", "words": [11, 12]},
+      {"text": "第一義法勝經", "type": "TEXT", "words": [13, 18]}
     ]
   },
   {
@@ -5141,7 +5122,7 @@
       {"unsandhied": "崛多", "lemma": "崛多", "tag": "pronoun"},
       {"unsandhied": "等", "lemma": "等", "tag": "particle"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
-      {"unsandhied": "順權", "lemma": "順權", "tag": "noun"},
+      {"unsandhied": "順權", "lemma": "順權", "tag": "proper noun"},
       {"unsandhied": "方便", "lemma": "方便", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "二", "lemma": "二", "tag": "numeral"},
@@ -5160,7 +5141,6 @@
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"}
     ],
     "named_entities": [
-      {"text": "崛多", "type": "PERSON", "words": [0, 1]},
       {"text": "順權方便經", "type": "TEXT", "words": [3, 6]},
       {"text": "西晉", "type": "POLITY", "words": [8, 9]},
       {"text": "竺法護", "type": "PERSON", "words": [10, 11]},
@@ -5176,7 +5156,8 @@
     "full_analysis": [
       {"unsandhied": "姚秦", "lemma": "姚秦", "tag": "proper noun"},
       {"unsandhied": "罽賓", "lemma": "罽賓", "tag": "proper noun"},
-      {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
+      {"unsandhied": "三", "lemma": "三", "tag": "numeral"},
+      {"unsandhied": "藏", "lemma": "藏", "tag": "noun"},
       {"unsandhied": "曇摩耶舍", "lemma": "曇摩耶舍", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
       {"unsandhied": "上", "lemma": "上", "tag": "noun"},
@@ -5193,7 +5174,7 @@
     "named_entities": [
       {"text": "姚秦", "type": "POLITY", "words": [0, 1]},
       {"text": "罽賓", "type": "PLACE", "words": [1, 2]},
-      {"text": "曇摩耶舍", "type": "PERSON", "words": [3, 4]}
+      {"text": "曇摩耶舍", "type": "PERSON", "words": [4, 5]}
     ]
   },
   {
@@ -5205,9 +5186,7 @@
     "full_analysis": [
       {"unsandhied": "豈", "lemma": "豈", "tag": "noun"}
     ],
-    "named_entities": [
-      {"text": "豈", "type": "TEXT", "words": [0, 1]}
-    ]
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T55_2155_001:0728c02_18",
@@ -5216,7 +5195,7 @@
     "analyzed": "六 度 集 經 八 卷 吳 天 竺 三 藏 康 僧 會 譯 太 子 須 大 拏 經 一 卷 乞 伏 秦 沙 門 釋 聖 堅 譯 菩 薩 睒 子 經 一 卷 僧 祐 錄 云 安 公 錄 中 失 譯 睒 子 經 一 卷 乞 伏 秦 沙 門 聖 堅 譯 太 子 慕 魄 經 一 卷 後 漢 安 息 三 藏 安 世 高 譯 太 子 沐 魄 經 一 卷 西 晉 三 藏 竺 法 護 譯 九 色 鹿 經 一 卷 吳 月 支 優 婆 塞 支 謙 譯 上 七 經 十 四 卷 同 帙 計 一 百 九 十 二 紙   敢   ",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T55n2155_p0728c02",
     "full_analysis": [
-      {"unsandhied": "六", "lemma": "六", "tag": "adjective"},
+      {"unsandhied": "六", "lemma": "六", "tag": "noun"},
       {"unsandhied": "度", "lemma": "度", "tag": "noun"},
       {"unsandhied": "集", "lemma": "集", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
@@ -5248,7 +5227,7 @@
       {"unsandhied": "錄", "lemma": "錄", "tag": "noun"},
       {"unsandhied": "中", "lemma": "中", "tag": "noun"},
       {"unsandhied": "失", "lemma": "失", "tag": "verb"},
-      {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
+      {"unsandhied": "譯", "lemma": "譯", "tag": "noun"},
       {"unsandhied": "睒子", "lemma": "睒子", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "一", "lemma": "一", "tag": "numeral"},
@@ -5276,7 +5255,8 @@
       {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
       {"unsandhied": "竺法護", "lemma": "竺法護", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
-      {"unsandhied": "九色", "lemma": "九色", "tag": "proper noun"},
+      {"unsandhied": "九", "lemma": "九", "tag": "numeral"},
+      {"unsandhied": "色", "lemma": "色", "tag": "noun"},
       {"unsandhied": "鹿", "lemma": "鹿", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "一", "lemma": "一", "tag": "numeral"},
@@ -5291,7 +5271,7 @@
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "十四", "lemma": "十四", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
-      {"unsandhied": "同", "lemma": "同", "tag": "adjective"},
+      {"unsandhied": "同", "lemma": "同", "tag": "verb"},
       {"unsandhied": "帙", "lemma": "帙", "tag": "noun"},
       {"unsandhied": "計", "lemma": "計", "tag": "verb"},
       {"unsandhied": "一百九十二", "lemma": "一百九十二", "tag": "numeral"},
@@ -5319,11 +5299,11 @@
       {"text": "太子沐魄經", "type": "TEXT", "words": [51, 54]},
       {"text": "西晉", "type": "POLITY", "words": [56, 57]},
       {"text": "竺法護", "type": "PERSON", "words": [58, 59]},
-      {"text": "九色鹿經", "type": "TEXT", "words": [60, 63]},
-      {"text": "吳", "type": "POLITY", "words": [65, 66]},
-      {"text": "月支", "type": "PLACE", "words": [66, 67]},
-      {"text": "支謙", "type": "PERSON", "words": [68, 69]},
-      {"text": "敢", "type": "TEXT", "words": [80, 81]}
+      {"text": "九色鹿經", "type": "TEXT", "words": [60, 64]},
+      {"text": "吳", "type": "POLITY", "words": [66, 67]},
+      {"text": "月支", "type": "PLACE", "words": [67, 68]},
+      {"text": "支謙", "type": "PERSON", "words": [69, 70]},
+      {"text": "敢", "type": "TEXT", "words": [81, 82]}
     ]
   },
   {
@@ -5333,7 +5313,8 @@
     "analyzed": "無字寶篋經一卷元魏天竺三藏菩提留支譯大乘離文字普光明藏經一卷",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T55n2155_p0729a04",
     "full_analysis": [
-      {"unsandhied": "無字", "lemma": "無字", "tag": "verb"},
+      {"unsandhied": "無", "lemma": "無", "tag": "verb"},
+      {"unsandhied": "字", "lemma": "字", "tag": "noun"},
       {"unsandhied": "寶", "lemma": "寶", "tag": "noun"},
       {"unsandhied": "篋", "lemma": "篋", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
@@ -5354,11 +5335,10 @@
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"}
     ],
     "named_entities": [
-      {"text": "無字寶篋經", "type": "TEXT", "words": [0, 4]},
-      {"text": "元魏", "type": "POLITY", "words": [6, 7]},
-      {"text": "天竺", "type": "PLACE", "words": [7, 8]},
-      {"text": "菩提留支", "type": "PERSON", "words": [9, 10]},
-      {"text": "大乘離文字普光明藏經", "type": "TEXT", "words": [11, 17]}
+      {"text": "元魏", "type": "POLITY", "words": [7, 8]},
+      {"text": "天竺", "type": "PLACE", "words": [8, 9]},
+      {"text": "菩提留支", "type": "PERSON", "words": [10, 11]},
+      {"text": "大乘離文字普光明藏經", "type": "TEXT", "words": [12, 18]}
     ]
   },
   {
@@ -5373,9 +5353,11 @@
       {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
       {"unsandhied": "地婆訶羅", "lemma": "地婆訶羅", "tag": "proper noun"},
       {"unsandhied": "於", "lemma": "於", "tag": "adposition"},
-      {"unsandhied": "西太原寺", "lemma": "西太原寺", "tag": "proper noun"},
+      {"unsandhied": "西太原", "lemma": "西太原", "tag": "proper noun"},
+      {"unsandhied": "寺", "lemma": "寺", "tag": "noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
-      {"unsandhied": "大乘", "lemma": "大乘", "tag": "adjective"},
+      {"unsandhied": "大", "lemma": "大", "tag": "adjective"},
+      {"unsandhied": "乘", "lemma": "乘", "tag": "noun"},
       {"unsandhied": "遍照", "lemma": "遍照", "tag": "adjective"},
       {"unsandhied": "光明", "lemma": "光明", "tag": "noun"},
       {"unsandhied": "藏", "lemma": "藏", "tag": "noun"},
@@ -5389,8 +5371,8 @@
       {"text": "唐", "type": "POLITY", "words": [0, 1]},
       {"text": "中天竺", "type": "PLACE", "words": [1, 2]},
       {"text": "地婆訶羅", "type": "PERSON", "words": [3, 4]},
-      {"text": "西太原寺", "type": "INSTITUTION", "words": [5, 6]},
-      {"text": "大乘遍照光明藏無字法門經", "type": "TEXT", "words": [7, 14]}
+      {"text": "西太原寺", "type": "INSTITUTION", "words": [5, 7]},
+      {"text": "大乘遍照光明藏無字法門經", "type": "TEXT", "words": [8, 16]}
     ]
   },
   {
@@ -5404,7 +5386,8 @@
       {"unsandhied": "地婆訶羅", "lemma": "地婆訶羅", "tag": "proper noun"},
       {"unsandhied": "重", "lemma": "重", "tag": "adverb"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
-      {"unsandhied": "老女人", "lemma": "老女人", "tag": "noun"},
+      {"unsandhied": "老", "lemma": "老", "tag": "noun"},
+      {"unsandhied": "女人", "lemma": "女人", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "一", "lemma": "一", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
@@ -5413,7 +5396,8 @@
       {"unsandhied": "優婆塞", "lemma": "優婆塞", "tag": "noun"},
       {"unsandhied": "支謙", "lemma": "支謙", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
-      {"unsandhied": "老母人", "lemma": "老母人", "tag": "noun"},
+      {"unsandhied": "老母", "lemma": "老母", "tag": "noun"},
+      {"unsandhied": "人", "lemma": "人", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "一", "lemma": "一", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
@@ -5421,12 +5405,12 @@
     ],
     "named_entities": [
       {"text": "地婆訶羅", "type": "PERSON", "words": [1, 2]},
-      {"text": "老女人經", "type": "TEXT", "words": [4, 6]},
-      {"text": "吳", "type": "POLITY", "words": [8, 9]},
-      {"text": "月支", "type": "PLACE", "words": [9, 10]},
-      {"text": "支謙", "type": "PERSON", "words": [11, 12]},
-      {"text": "老母人經", "type": "TEXT", "words": [13, 15]},
-      {"text": "僧", "type": "TEXT", "words": [17, 18]}
+      {"text": "老女人經", "type": "TEXT", "words": [4, 7]},
+      {"text": "吳", "type": "POLITY", "words": [9, 10]},
+      {"text": "月支", "type": "PLACE", "words": [10, 11]},
+      {"text": "支謙", "type": "PERSON", "words": [12, 13]},
+      {"text": "老母人經", "type": "TEXT", "words": [14, 17]},
+      {"text": "僧", "type": "TEXT", "words": [19, 20]}
     ]
   },
   {
@@ -5439,11 +5423,11 @@
       {"unsandhied": "祐", "lemma": "祐", "tag": "noun"},
       {"unsandhied": "錄", "lemma": "錄", "tag": "noun"},
       {"unsandhied": "中", "lemma": "中", "tag": "noun"},
-      {"unsandhied": "失", "lemma": "失", "tag": "adverb"},
+      {"unsandhied": "失", "lemma": "失", "tag": "verb"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
       {"unsandhied": "老母", "lemma": "老母", "tag": "noun"},
       {"unsandhied": "女", "lemma": "女", "tag": "noun"},
-      {"unsandhied": "六", "lemma": "六", "tag": "proper noun"},
+      {"unsandhied": "六", "lemma": "六", "tag": "noun"},
       {"unsandhied": "英", "lemma": "英", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "一", "lemma": "一", "tag": "numeral"},
@@ -5453,13 +5437,12 @@
       {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
       {"unsandhied": "求那跋陀羅", "lemma": "求那跋陀羅", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
-      {"unsandhied": "月光", "lemma": "月光", "tag": "noun"},
+      {"unsandhied": "月光", "lemma": "月光", "tag": "proper noun"},
       {"unsandhied": "童子", "lemma": "童子", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "一", "lemma": "一", "tag": "numeral"}
     ],
     "named_entities": [
-      {"text": "祐錄", "type": "TEXT", "words": [0, 2]},
       {"text": "老母女六英經", "type": "TEXT", "words": [5, 10]},
       {"text": "宋", "type": "POLITY", "words": [12, 13]},
       {"text": "天竺", "type": "PLACE", "words": [13, 14]},
@@ -5530,9 +5513,7 @@
       {"unsandhied": "鳩摩", "lemma": "鳩摩", "tag": "proper noun"}
     ],
     "named_entities": [
-      {"text": "者經", "type": "TEXT", "words": [0, 2]},
       {"text": "隨", "type": "POLITY", "words": [4, 5]},
-      {"text": "天竺", "type": "PLACE", "words": [5, 6]},
       {"text": "那連耶舍", "type": "PERSON", "words": [7, 8]},
       {"text": "文殊師利問菩提經", "type": "TEXT", "words": [9, 13]},
       {"text": "姚秦", "type": "POLITY", "words": [15, 16]},
@@ -5546,7 +5527,7 @@
     "analyzed": "羅什譯伽耶山頂經一卷元魏天竺三藏菩提留支譯象頭精舍經一卷隋天",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T55n2155_p0729a04",
     "full_analysis": [
-      {"unsandhied": "羅什", "lemma": "羅什", "tag": "pronoun"},
+      {"unsandhied": "羅什", "lemma": "羅什", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
       {"unsandhied": "伽耶", "lemma": "伽耶", "tag": "noun"},
       {"unsandhied": "山", "lemma": "山", "tag": "noun"},
@@ -5556,7 +5537,8 @@
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
       {"unsandhied": "元魏", "lemma": "元魏", "tag": "proper noun"},
       {"unsandhied": "天竺", "lemma": "天竺", "tag": "proper noun"},
-      {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
+      {"unsandhied": "三", "lemma": "三", "tag": "numeral"},
+      {"unsandhied": "藏", "lemma": "藏", "tag": "noun"},
       {"unsandhied": "菩提留支", "lemma": "菩提留支", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
       {"unsandhied": "象頭", "lemma": "象頭", "tag": "noun"},
@@ -5572,10 +5554,10 @@
       {"text": "伽耶山頂經", "type": "TEXT", "words": [2, 6]},
       {"text": "元魏", "type": "POLITY", "words": [8, 9]},
       {"text": "天竺", "type": "PLACE", "words": [9, 10]},
-      {"text": "菩提留支", "type": "PERSON", "words": [11, 12]},
-      {"text": "象頭精舍經", "type": "TEXT", "words": [13, 16]},
-      {"text": "隋", "type": "POLITY", "words": [18, 19]},
-      {"text": "天", "type": "PLACE", "words": [19, 20]}
+      {"text": "菩提留支", "type": "PERSON", "words": [12, 13]},
+      {"text": "象頭精舍經", "type": "TEXT", "words": [14, 17]},
+      {"text": "隋", "type": "POLITY", "words": [19, 20]},
+      {"text": "天", "type": "PLACE", "words": [20, 21]}
     ]
   },
   {
@@ -5585,11 +5567,12 @@
     "analyzed": "竺沙門毘尼多流支譯大乘伽耶山頂經一卷唐三藏菩提流支",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T55n2155_p0729a04",
     "full_analysis": [
-      {"unsandhied": "竺", "lemma": "竺", "tag": "coordinating conjunction"},
+      {"unsandhied": "竺", "lemma": "竺", "tag": "adjective"},
       {"unsandhied": "沙門", "lemma": "沙門", "tag": "noun"},
       {"unsandhied": "毘尼多流支", "lemma": "毘尼多流支", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
-      {"unsandhied": "大乘", "lemma": "大乘", "tag": "adjective"},
+      {"unsandhied": "大", "lemma": "大", "tag": "adjective"},
+      {"unsandhied": "乘", "lemma": "乘", "tag": "noun"},
       {"unsandhied": "伽耶", "lemma": "伽耶", "tag": "noun"},
       {"unsandhied": "山", "lemma": "山", "tag": "noun"},
       {"unsandhied": "頂", "lemma": "頂", "tag": "noun"},
@@ -5597,16 +5580,15 @@
       {"unsandhied": "一", "lemma": "一", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
       {"unsandhied": "唐", "lemma": "唐", "tag": "proper noun"},
-      {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
+      {"unsandhied": "三", "lemma": "三", "tag": "numeral"},
+      {"unsandhied": "藏", "lemma": "藏", "tag": "noun"},
       {"unsandhied": "菩提流支", "lemma": "菩提流支", "tag": "proper noun"}
     ],
     "named_entities": [
-      {"text": "竺", "type": "PLACE", "words": [0, 1]},
       {"text": "毘尼多流支", "type": "PERSON", "words": [2, 3]},
-      {"text": "大乘", "type": "TEXT", "words": [4, 5]},
-      {"text": "伽耶山頂經", "type": "TEXT", "words": [5, 9]},
-      {"text": "唐", "type": "POLITY", "words": [11, 12]},
-      {"text": "菩提流支", "type": "PERSON", "words": [13, 14]}
+      {"text": "大乘伽耶山頂經", "type": "TEXT", "words": [4, 10]},
+      {"text": "唐", "type": "POLITY", "words": [12, 13]},
+      {"text": "菩提流支", "type": "PERSON", "words": [15, 16]}
     ]
   },
   {
@@ -5668,7 +5650,8 @@
       {"unsandhied": "竺法護", "lemma": "竺法護", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
       {"unsandhied": "無垢", "lemma": "無垢", "tag": "proper noun"},
-      {"unsandhied": "賢女", "lemma": "賢女", "tag": "noun"},
+      {"unsandhied": "賢", "lemma": "賢", "tag": "noun"},
+      {"unsandhied": "女", "lemma": "女", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "一", "lemma": "一", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
@@ -5687,7 +5670,7 @@
       {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
       {"unsandhied": "曇無讖", "lemma": "曇無讖", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
-      {"unsandhied": "轉", "lemma": "轉", "tag": "verb"},
+      {"unsandhied": "轉", "lemma": "轉", "tag": "noun"},
       {"unsandhied": "女", "lemma": "女", "tag": "noun"},
       {"unsandhied": "身", "lemma": "身", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
@@ -5695,7 +5678,7 @@
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
       {"unsandhied": "宋", "lemma": "宋", "tag": "proper noun"},
       {"unsandhied": "罽賓", "lemma": "罽賓", "tag": "proper noun"},
-      {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
+      {"unsandhied": "三藏", "lemma": "三藏", "tag": "numeral"},
       {"unsandhied": "曇摩蜜多", "lemma": "曇摩蜜多", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
       {"unsandhied": "上", "lemma": "上", "tag": "noun"},
@@ -5710,7 +5693,8 @@
       {"unsandhied": "紙", "lemma": "紙", "tag": "noun"}
     ],
     "named_entities": [
-      {"text": "南作志", "type": "PERSON", "words": [0, 3]},
+      {"text": "南", "type": "PERSON", "words": [0, 1]},
+      {"text": "作志", "type": "PERSON", "words": [1, 3]},
       {"text": "長者子制經", "type": "TEXT", "words": [4, 8]},
       {"text": "漢", "type": "POLITY", "words": [10, 11]},
       {"text": "安息", "type": "PLACE", "words": [11, 12]},
@@ -5728,17 +5712,17 @@
       {"text": "乳光佛經", "type": "TEXT", "words": [42, 45]},
       {"text": "西晉", "type": "POLITY", "words": [47, 48]},
       {"text": "竺法護", "type": "PERSON", "words": [49, 50]},
-      {"text": "無垢賢女經", "type": "TEXT", "words": [51, 54]},
-      {"text": "西晉", "type": "POLITY", "words": [56, 57]},
-      {"text": "竺法護", "type": "PERSON", "words": [58, 59]},
-      {"text": "腹中女聽經", "type": "TEXT", "words": [60, 64]},
-      {"text": "北涼", "type": "POLITY", "words": [66, 67]},
-      {"text": "天竺", "type": "PLACE", "words": [67, 68]},
-      {"text": "曇無讖", "type": "PERSON", "words": [69, 70]},
-      {"text": "轉女身經", "type": "TEXT", "words": [71, 75]},
-      {"text": "宋", "type": "POLITY", "words": [77, 78]},
-      {"text": "罽賓", "type": "PLACE", "words": [78, 79]},
-      {"text": "曇摩蜜多", "type": "PERSON", "words": [80, 81]}
+      {"text": "無垢賢女經", "type": "TEXT", "words": [51, 55]},
+      {"text": "西晉", "type": "POLITY", "words": [57, 58]},
+      {"text": "竺法護", "type": "PERSON", "words": [59, 60]},
+      {"text": "腹中女聽經", "type": "TEXT", "words": [61, 65]},
+      {"text": "北涼", "type": "POLITY", "words": [67, 68]},
+      {"text": "天竺", "type": "PLACE", "words": [68, 69]},
+      {"text": "曇無讖", "type": "PERSON", "words": [70, 71]},
+      {"text": "轉女身經", "type": "TEXT", "words": [72, 76]},
+      {"text": "宋", "type": "POLITY", "words": [78, 79]},
+      {"text": "罽賓", "type": "PLACE", "words": [79, 80]},
+      {"text": "曇摩蜜多", "type": "PERSON", "words": [81, 82]}
     ]
   },
   {
@@ -5748,11 +5732,9 @@
     "analyzed": "【毀】。",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T55n2155_p0729a04",
     "full_analysis": [
-      {"unsandhied": "毀", "lemma": "毀", "tag": "noun"}
+      {"unsandhied": "毀", "lemma": "毀", "tag": "verb"}
     ],
-    "named_entities": [
-      {"text": "毀", "type": "TEXT", "words": [0, 1]}
-    ]
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T55_2155_001:0729b07_9_0",
@@ -5761,7 +5743,7 @@
     "analyzed": "無上依經二卷梁天竺三藏真諦譯未曾有經一卷漢失譯甚希有經一卷唐",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T55n2155_p0729b07",
     "full_analysis": [
-      {"unsandhied": "無上", "lemma": "無上", "tag": "verb"},
+      {"unsandhied": "無上", "lemma": "無上", "tag": "proper noun"},
       {"unsandhied": "依", "lemma": "依", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "二", "lemma": "二", "tag": "numeral"},
@@ -5845,7 +5827,7 @@
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
       {"unsandhied": "寶積", "lemma": "寶積", "tag": "noun"},
       {"unsandhied": "三昧", "lemma": "三昧", "tag": "noun"},
-      {"unsandhied": "文殊", "lemma": "文殊", "tag": "proper noun"},
+      {"unsandhied": "文殊", "lemma": "文殊", "tag": "noun"},
       {"unsandhied": "問", "lemma": "問", "tag": "noun"},
       {"unsandhied": "法身", "lemma": "法身", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
@@ -5896,7 +5878,6 @@
       {"unsandhied": "三", "lemma": "三", "tag": "noun"}
     ],
     "named_entities": [
-      {"text": "界體性經", "type": "TEXT", "words": [0, 3]},
       {"text": "隋", "type": "POLITY", "words": [5, 6]},
       {"text": "天竺", "type": "PLACE", "words": [6, 7]},
       {"text": "闍那崛多", "type": "PERSON", "words": [8, 9]},
@@ -5925,8 +5906,9 @@
       {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
       {"unsandhied": "地婆訶羅", "lemma": "地婆訶羅", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
-      {"unsandhied": "大乘", "lemma": "大乘", "tag": "adjective"},
-      {"unsandhied": "百", "lemma": "百", "tag": "adjective"},
+      {"unsandhied": "大", "lemma": "大", "tag": "adjective"},
+      {"unsandhied": "乘", "lemma": "乘", "tag": "noun"},
+      {"unsandhied": "百", "lemma": "百", "tag": "numeral"},
       {"unsandhied": "福", "lemma": "福", "tag": "noun"}
     ],
     "named_entities": [
@@ -5935,7 +5917,7 @@
       {"text": "唐", "type": "POLITY", "words": [8, 9]},
       {"text": "中天竺", "type": "PLACE", "words": [9, 10]},
       {"text": "地婆訶羅", "type": "PERSON", "words": [11, 12]},
-      {"text": "大乘百福", "type": "TEXT", "words": [13, 16]}
+      {"text": "大乘", "type": "TEXT", "words": [13, 15]}
     ]
   },
   {
@@ -5998,7 +5980,8 @@
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
       {"unsandhied": "地婆訶羅", "lemma": "地婆訶羅", "tag": "proper noun"},
       {"unsandhied": "於", "lemma": "於", "tag": "adposition"},
-      {"unsandhied": "弘福寺", "lemma": "弘福寺", "tag": "proper noun"},
+      {"unsandhied": "弘福", "lemma": "弘福", "tag": "proper noun"},
+      {"unsandhied": "寺", "lemma": "寺", "tag": "noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"}
     ],
     "named_entities": [
@@ -6006,7 +5989,7 @@
       {"text": "東太原寺", "type": "INSTITUTION", "words": [4, 6]},
       {"text": "菩薩修行四法經", "type": "TEXT", "words": [7, 12]},
       {"text": "地婆訶羅", "type": "PERSON", "words": [14, 15]},
-      {"text": "弘福寺", "type": "INSTITUTION", "words": [16, 17]}
+      {"text": "弘福寺", "type": "INSTITUTION", "words": [16, 18]}
     ]
   },
   {
@@ -6016,7 +5999,7 @@
     "analyzed": "希有校量功德經一卷隋三藏闍那崛多等譯最無比經一卷唐三藏玄奘譯",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T55n2155_p0729b07",
     "full_analysis": [
-      {"unsandhied": "希有", "lemma": "希有", "tag": "noun"},
+      {"unsandhied": "希有", "lemma": "希有", "tag": "proper noun"},
       {"unsandhied": "校量", "lemma": "校量", "tag": "noun"},
       {"unsandhied": "功德", "lemma": "功德", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
@@ -6053,7 +6036,7 @@
     "analyzed": "前世三轉經一卷西晉沙門釋法炬譯銀色女經一卷元魏天竺三藏佛陀扇",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T55n2155_p0729b07",
     "full_analysis": [
-      {"unsandhied": "前世", "lemma": "前世", "tag": "noun"},
+      {"unsandhied": "前世", "lemma": "前世", "tag": "adjective"},
       {"unsandhied": "三", "lemma": "三", "tag": "noun"},
       {"unsandhied": "轉", "lemma": "轉", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
@@ -6090,7 +6073,7 @@
     "analyzed": "多譯阿闍世王受決經一卷西晉沙門釋法炬譯採蓮違王上佛授決號妙華",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T55n2155_p0729b07",
     "full_analysis": [
-      {"unsandhied": "多", "lemma": "多", "tag": "adverb"},
+      {"unsandhied": "多", "lemma": "多", "tag": "pronoun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
       {"unsandhied": "阿闍世", "lemma": "阿闍世", "tag": "proper noun"},
       {"unsandhied": "王", "lemma": "王", "tag": "noun"},
@@ -6103,21 +6086,22 @@
       {"unsandhied": "沙門", "lemma": "沙門", "tag": "noun"},
       {"unsandhied": "釋法炬", "lemma": "釋法炬", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
-      {"unsandhied": "採蓮違", "lemma": "採蓮違", "tag": "noun"},
+      {"unsandhied": "採", "lemma": "採", "tag": "verb"},
+      {"unsandhied": "蓮違", "lemma": "蓮違", "tag": "noun"},
       {"unsandhied": "王", "lemma": "王", "tag": "noun"},
       {"unsandhied": "上", "lemma": "上", "tag": "noun"},
       {"unsandhied": "佛", "lemma": "佛", "tag": "noun"},
-      {"unsandhied": "授", "lemma": "授", "tag": "noun"},
+      {"unsandhied": "授", "lemma": "授", "tag": "verb"},
       {"unsandhied": "決", "lemma": "決", "tag": "noun"},
       {"unsandhied": "號", "lemma": "號", "tag": "verb"},
-      {"unsandhied": "妙華", "lemma": "妙華", "tag": "adjective"}
+      {"unsandhied": "妙", "lemma": "妙", "tag": "adjective"},
+      {"unsandhied": "華", "lemma": "華", "tag": "noun"}
     ],
     "named_entities": [
-      {"text": "多", "type": "PERSON", "words": [0, 1]},
       {"text": "阿闍世王受決經", "type": "TEXT", "words": [2, 7]},
       {"text": "西晉", "type": "POLITY", "words": [9, 10]},
       {"text": "釋法炬", "type": "PERSON", "words": [11, 12]},
-      {"text": "採蓮違王上佛授決號妙華", "type": "TEXT", "words": [13, 21]}
+      {"text": "採蓮違王上佛", "type": "TEXT", "words": [13, 18]}
     ]
   },
   {
@@ -6140,7 +6124,7 @@
       {"unsandhied": "沙門", "lemma": "沙門", "tag": "noun"},
       {"unsandhied": "竺曇無蘭", "lemma": "竺曇無蘭", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
-      {"unsandhied": "正", "lemma": "正", "tag": "adjective"},
+      {"unsandhied": "正", "lemma": "正", "tag": "proper noun"},
       {"unsandhied": "恭敬", "lemma": "恭敬", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "一", "lemma": "一", "tag": "numeral"},
@@ -6149,7 +6133,6 @@
       {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"}
     ],
     "named_entities": [
-      {"text": "經", "type": "TEXT", "words": [0, 1]},
       {"text": "採蓮違王經", "type": "TEXT", "words": [6, 9]},
       {"text": "西晉", "type": "POLITY", "words": [9, 10]},
       {"text": "竺曇無蘭", "type": "PERSON", "words": [11, 12]},
@@ -6288,13 +6271,11 @@
       {"unsandhied": "佛", "lemma": "佛", "tag": "noun"}
     ],
     "named_entities": [
-      {"text": "諫王經", "type": "TEXT", "words": [0, 3]},
       {"text": "宋", "type": "POLITY", "words": [5, 6]},
       {"text": "沮渠京聲", "type": "PERSON", "words": [7, 8]},
       {"text": "如來示教勝軍王經", "type": "TEXT", "words": [9, 14]},
       {"text": "唐", "type": "POLITY", "words": [16, 17]},
-      {"text": "玄奘", "type": "PERSON", "words": [18, 19]},
-      {"text": "佛", "type": "TEXT", "words": [20, 21]}
+      {"text": "玄奘", "type": "PERSON", "words": [18, 19]}
     ]
   },
   {
@@ -6317,10 +6298,8 @@
       {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
       {"unsandhied": "義淨", "lemma": "義淨", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
-      {"unsandhied": "大", "lemma": "大", "tag": "proper noun"},
-      {"unsandhied": "方等", "lemma": "方等", "tag": "noun"},
-      {"unsandhied": "修多羅", "lemma": "修多羅", "tag": "noun"},
-      {"unsandhied": "王", "lemma": "王", "tag": "noun"},
+      {"unsandhied": "大方等", "lemma": "大方等", "tag": "proper noun"},
+      {"unsandhied": "修多羅王", "lemma": "修多羅王", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "一", "lemma": "一", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
@@ -6331,8 +6310,8 @@
       {"text": "為勝光天子說王法經", "type": "TEXT", "words": [0, 7]},
       {"text": "唐", "type": "POLITY", "words": [9, 10]},
       {"text": "義淨", "type": "PERSON", "words": [11, 12]},
-      {"text": "大方等修多羅王經", "type": "TEXT", "words": [13, 18]},
-      {"text": "元魏", "type": "POLITY", "words": [20, 21]}
+      {"text": "大方等修多羅王經", "type": "TEXT", "words": [13, 16]},
+      {"text": "元魏", "type": "POLITY", "words": [18, 19]}
     ]
   },
   {
@@ -6343,7 +6322,8 @@
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T55n2155_p0729c17",
     "full_analysis": [
       {"unsandhied": "藏", "lemma": "藏", "tag": "noun"},
-      {"unsandhied": "菩提留南作", "lemma": "菩提留南作", "tag": "proper noun"},
+      {"unsandhied": "菩提留南", "lemma": "菩提留南", "tag": "proper noun"},
+      {"unsandhied": "作", "lemma": "作", "tag": "verb"},
       {"unsandhied": "流支", "lemma": "流支", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
       {"unsandhied": "轉有", "lemma": "轉有", "tag": "noun"},
@@ -6359,13 +6339,13 @@
       {"unsandhied": "巡", "lemma": "巡", "tag": "noun"}
     ],
     "named_entities": [
-      {"text": "菩提留南作", "type": "PERSON", "words": [1, 2]},
-      {"text": "流支", "type": "PERSON", "words": [2, 3]},
-      {"text": "轉有經", "type": "TEXT", "words": [4, 6]},
-      {"text": "元魏", "type": "POLITY", "words": [8, 9]},
-      {"text": "大竺", "type": "PLACE", "words": [9, 10]},
-      {"text": "佛陀扇多", "type": "PERSON", "words": [11, 12]},
-      {"text": "文殊師利巡", "type": "TEXT", "words": [13, 15]}
+      {"text": "菩提留南", "type": "PERSON", "words": [1, 2]},
+      {"text": "流支", "type": "PERSON", "words": [3, 4]},
+      {"text": "轉有經", "type": "TEXT", "words": [5, 7]},
+      {"text": "元魏", "type": "POLITY", "words": [9, 10]},
+      {"text": "大竺", "type": "PLACE", "words": [10, 11]},
+      {"text": "佛陀扇多", "type": "PERSON", "words": [12, 13]},
+      {"text": "文殊師利巡", "type": "TEXT", "words": [14, 16]}
     ]
   },
   {
@@ -6394,7 +6374,6 @@
       {"unsandhied": "闍那崛多", "lemma": "闍那崛多", "tag": "proper noun"}
     ],
     "named_entities": [
-      {"text": "行經", "type": "TEXT", "words": [0, 2]},
       {"text": "元魏", "type": "POLITY", "words": [4, 5]},
       {"text": "菩提留支", "type": "PERSON", "words": [6, 7]},
       {"text": "文殊尸利行經", "type": "TEXT", "words": [8, 11]},
@@ -6456,7 +6435,7 @@
       {"unsandhied": "一", "lemma": "一", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
       {"unsandhied": "失", "lemma": "失", "tag": "verb"},
-      {"unsandhied": "譯", "lemma": "譯", "tag": "noun"},
+      {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
       {"unsandhied": "人名", "lemma": "人名", "tag": "noun"},
       {"unsandhied": "了本", "lemma": "了本", "tag": "noun"},
       {"unsandhied": "生死", "lemma": "生死", "tag": "noun"},
@@ -6497,7 +6476,7 @@
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
       {"unsandhied": "如來", "lemma": "如來", "tag": "noun"},
       {"unsandhied": "獨證", "lemma": "獨證", "tag": "adjective"},
-      {"unsandhied": "自誓", "lemma": "自誓", "tag": "proper noun"},
+      {"unsandhied": "自誓", "lemma": "自誓", "tag": "noun"},
       {"unsandhied": "三昧", "lemma": "三昧", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "一", "lemma": "一", "tag": "numeral"},
@@ -6592,7 +6571,7 @@
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
       {"unsandhied": "失", "lemma": "失", "tag": "verb"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "noun"},
-      {"unsandhied": "龍施", "lemma": "龍施", "tag": "noun"},
+      {"unsandhied": "龍施", "lemma": "龍施", "tag": "proper noun"},
       {"unsandhied": "女", "lemma": "女", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "一", "lemma": "一", "tag": "numeral"},
@@ -6611,7 +6590,6 @@
       {"unsandhied": "西", "lemma": "西", "tag": "proper noun"}
     ],
     "named_entities": [
-      {"text": "經", "type": "TEXT", "words": [0, 1]},
       {"text": "龍施女經", "type": "TEXT", "words": [5, 8]},
       {"text": "吳", "type": "POLITY", "words": [10, 11]},
       {"text": "月支", "type": "PLACE", "words": [11, 12]},
@@ -6649,7 +6627,6 @@
       {"unsandhied": "一", "lemma": "一", "tag": "numeral"}
     ],
     "named_entities": [
-      {"text": "晉", "type": "POLITY", "words": [0, 1]},
       {"text": "竺法護", "type": "PERSON", "words": [2, 3]},
       {"text": "八吉祥神呪經", "type": "TEXT", "words": [4, 8]},
       {"text": "吳", "type": "POLITY", "words": [10, 11]},
@@ -6743,7 +6720,7 @@
       {"unsandhied": "一", "lemma": "一", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
       {"unsandhied": "失", "lemma": "失", "tag": "verb"},
-      {"unsandhied": "譯", "lemma": "譯", "tag": "noun"},
+      {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
       {"unsandhied": "浴像", "lemma": "浴像", "tag": "noun"},
       {"unsandhied": "功德", "lemma": "功德", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
@@ -6762,7 +6739,6 @@
       {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"}
     ],
     "named_entities": [
-      {"text": "盆經", "type": "TEXT", "words": [0, 2]},
       {"text": "浴像功德經", "type": "TEXT", "words": [6, 9]},
       {"text": "唐", "type": "POLITY", "words": [11, 12]},
       {"text": "天竺", "type": "PLACE", "words": [12, 13]},
@@ -6780,7 +6756,7 @@
     "full_analysis": [
       {"unsandhied": "義淨", "lemma": "義淨", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
-      {"unsandhied": "校量", "lemma": "校量", "tag": "proper noun"},
+      {"unsandhied": "校量", "lemma": "校量", "tag": "noun"},
       {"unsandhied": "數珠", "lemma": "數珠", "tag": "noun"},
       {"unsandhied": "功德", "lemma": "功德", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
@@ -6824,7 +6800,7 @@
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
       {"unsandhied": "二十九", "lemma": "二十九", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
-      {"unsandhied": "同", "lemma": "同", "tag": "adjective"},
+      {"unsandhied": "同", "lemma": "同", "tag": "verb"},
       {"unsandhied": "帙", "lemma": "帙", "tag": "noun"},
       {"unsandhied": "計", "lemma": "計", "tag": "verb"},
       {"unsandhied": "一百三十", "lemma": "一百三十", "tag": "numeral"},
@@ -6869,7 +6845,7 @@
       {"unsandhied": "計", "lemma": "計", "tag": "verb"},
       {"unsandhied": "五百一十六", "lemma": "五百一十六", "tag": "numeral"},
       {"unsandhied": "紙", "lemma": "紙", "tag": "noun"},
-      {"unsandhied": "慕", "lemma": "慕", "tag": "verb"},
+      {"unsandhied": "慕", "lemma": "慕", "tag": "proper noun"},
       {"unsandhied": "貞", "lemma": "貞", "tag": "noun"},
       {"unsandhied": "絜", "lemma": "絜", "tag": "noun"}
     ],
@@ -6877,7 +6853,8 @@
       {"text": "不空羂索神變真言經", "type": "TEXT", "words": [0, 4]},
       {"text": "唐", "type": "POLITY", "words": [6, 7]},
       {"text": "天竺", "type": "PLACE", "words": [7, 8]},
-      {"text": "菩提流志", "type": "PERSON", "words": [9, 10]}
+      {"text": "菩提流志", "type": "PERSON", "words": [9, 10]},
+      {"text": "慕貞絜", "type": "PERSON", "words": [17, 20]}
     ]
   },
   {
@@ -6969,16 +6946,16 @@
       {"unsandhied": "李無諂", "lemma": "李無諂", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
       {"unsandhied": "千眼", "lemma": "千眼", "tag": "proper noun"},
-      {"unsandhied": "千臂", "lemma": "千臂", "tag": "proper noun"},
+      {"unsandhied": "千", "lemma": "千", "tag": "proper noun"},
+      {"unsandhied": "臂", "lemma": "臂", "tag": "noun"},
       {"unsandhied": "觀世音", "lemma": "觀世音", "tag": "noun"},
       {"unsandhied": "菩薩", "lemma": "菩薩", "tag": "noun"}
     ],
     "named_entities": [
-      {"text": "羂索陀羅尼經", "type": "TEXT", "words": [0, 3]},
       {"text": "唐", "type": "POLITY", "words": [8, 9]},
       {"text": "天竺", "type": "PLACE", "words": [9, 10]},
       {"text": "李無諂", "type": "PERSON", "words": [11, 12]},
-      {"text": "千眼千臂觀世音菩薩", "type": "TEXT", "words": [13, 17]}
+      {"text": "千眼千臂觀世音菩薩", "type": "TEXT", "words": [13, 18]}
     ]
   },
   {
@@ -6994,23 +6971,23 @@
       {"unsandhied": "二", "lemma": "二", "tag": "numeral"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
       {"unsandhied": "唐", "lemma": "唐", "tag": "proper noun"},
-      {"unsandhied": "總持寺", "lemma": "總持寺", "tag": "proper noun"},
+      {"unsandhied": "總持", "lemma": "總持", "tag": "proper noun"},
+      {"unsandhied": "寺", "lemma": "寺", "tag": "noun"},
       {"unsandhied": "沙門", "lemma": "沙門", "tag": "noun"},
       {"unsandhied": "釋智通", "lemma": "釋智通", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
       {"unsandhied": "千手", "lemma": "千手", "tag": "proper noun"},
-      {"unsandhied": "千眼", "lemma": "千眼", "tag": "proper noun"},
+      {"unsandhied": "千", "lemma": "千", "tag": "proper noun"},
+      {"unsandhied": "眼", "lemma": "眼", "tag": "noun"},
       {"unsandhied": "觀世音", "lemma": "觀世音", "tag": "noun"},
       {"unsandhied": "菩薩", "lemma": "菩薩", "tag": "noun"},
-      {"unsandhied": "姥", "lemma": "姥", "tag": "noun"},
-      {"unsandhied": "陀羅", "lemma": "陀羅", "tag": "noun"}
+      {"unsandhied": "姥陀羅", "lemma": "姥陀羅", "tag": "noun"}
     ],
     "named_entities": [
-      {"text": "陀羅尼神呪經", "type": "TEXT", "words": [0, 3]},
       {"text": "唐", "type": "POLITY", "words": [5, 6]},
-      {"text": "總持寺", "type": "INSTITUTION", "words": [6, 7]},
-      {"text": "釋智通", "type": "PERSON", "words": [8, 9]},
-      {"text": "千手千眼觀世音菩薩姥陀羅", "type": "TEXT", "words": [10, 16]}
+      {"text": "總持寺", "type": "INSTITUTION", "words": [6, 8]},
+      {"text": "釋智通", "type": "PERSON", "words": [9, 10]},
+      {"text": "千手千眼觀世音菩薩姥陀羅", "type": "TEXT", "words": [11, 17]}
     ]
   },
   {
@@ -7030,23 +7007,22 @@
       {"unsandhied": "三藏", "lemma": "三藏", "tag": "noun"},
       {"unsandhied": "菩提留志", "lemma": "菩提留志", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
-      {"unsandhied": "千手", "lemma": "千手", "tag": "proper noun"},
-      {"unsandhied": "千眼", "lemma": "千眼", "tag": "proper noun"},
-      {"unsandhied": "觀世音", "lemma": "觀世音", "tag": "noun"},
+      {"unsandhied": "千", "lemma": "千", "tag": "proper noun"},
+      {"unsandhied": "手", "lemma": "手", "tag": "noun"},
+      {"unsandhied": "千", "lemma": "千", "tag": "adjective"},
+      {"unsandhied": "眼", "lemma": "眼", "tag": "noun"},
+      {"unsandhied": "觀世音", "lemma": "觀世音", "tag": "proper noun"},
       {"unsandhied": "菩薩", "lemma": "菩薩", "tag": "noun"},
-      {"unsandhied": "廣", "lemma": "廣", "tag": "adjective"},
-      {"unsandhied": "大", "lemma": "大", "tag": "adjective"},
-      {"unsandhied": "圓", "lemma": "圓", "tag": "adjective"},
-      {"unsandhied": "滿", "lemma": "滿", "tag": "adjective"},
-      {"unsandhied": "無", "lemma": "無", "tag": "verb"}
+      {"unsandhied": "廣大", "lemma": "廣大", "tag": "adjective"},
+      {"unsandhied": "圓滿", "lemma": "圓滿", "tag": "adjective"},
+      {"unsandhied": "無", "lemma": "無", "tag": "adjective"}
     ],
     "named_entities": [
       {"text": "尼身經", "type": "TEXT", "words": [0, 3]},
       {"text": "唐", "type": "POLITY", "words": [5, 6]},
       {"text": "南天竺", "type": "PLACE", "words": [6, 7]},
       {"text": "菩提留志", "type": "PERSON", "words": [8, 9]},
-      {"text": "千手千眼觀世音菩薩廣", "type": "TEXT", "words": [10, 15]},
-      {"text": "圓", "type": "TEXT", "words": [16, 17]}
+      {"text": "千手千眼觀世音菩薩廣大圓滿無", "type": "TEXT", "words": [10, 19]}
     ]
   },
   {
@@ -7075,7 +7051,6 @@
       {"unsandhied": "祕", "lemma": "祕", "tag": "noun"}
     ],
     "named_entities": [
-      {"text": "礙大悲心陀羅心陀羅尼經", "type": "TEXT", "words": [0, 7]},
       {"text": "唐", "type": "POLITY", "words": [9, 10]},
       {"text": "西天竺", "type": "PLACE", "words": [10, 11]},
       {"text": "伽梵達摩", "type": "PERSON", "words": [12, 13]},
@@ -7089,7 +7064,7 @@
     "analyzed": "密藏神呪經一卷唐于闐三藏實叉難陀譯觀世音菩薩如意摩尼陀尼經一",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T55n2155_p0730a10",
     "full_analysis": [
-      {"unsandhied": "密", "lemma": "密", "tag": "adjective"},
+      {"unsandhied": "密", "lemma": "密", "tag": "noun"},
       {"unsandhied": "藏", "lemma": "藏", "tag": "noun"},
       {"unsandhied": "神呪", "lemma": "神呪", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"},
@@ -7097,7 +7072,7 @@
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
       {"unsandhied": "唐", "lemma": "唐", "tag": "proper noun"},
       {"unsandhied": "于闐", "lemma": "于闐", "tag": "proper noun"},
-      {"unsandhied": "三", "lemma": "三", "tag": "numeral"},
+      {"unsandhied": "三", "lemma": "三", "tag": "noun"},
       {"unsandhied": "藏", "lemma": "藏", "tag": "noun"},
       {"unsandhied": "實叉難陀", "lemma": "實叉難陀", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
@@ -7110,7 +7085,6 @@
       {"unsandhied": "一", "lemma": "一", "tag": "numeral"}
     ],
     "named_entities": [
-      {"text": "密藏神呪經", "type": "TEXT", "words": [0, 4]},
       {"text": "唐", "type": "POLITY", "words": [6, 7]},
       {"text": "于闐", "type": "PLACE", "words": [7, 8]},
       {"text": "實叉難陀", "type": "PERSON", "words": [10, 11]},
@@ -7132,7 +7106,7 @@
       {"unsandhied": "寶思惟", "lemma": "寶思惟", "tag": "proper noun"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "verb"},
       {"unsandhied": "有", "lemma": "有", "tag": "verb"},
-      {"unsandhied": "通", "lemma": "通", "tag": "noun"},
+      {"unsandhied": "通", "lemma": "通", "tag": "adjective"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
       {"unsandhied": "同", "lemma": "同", "tag": "verb"},
       {"unsandhied": "上", "lemma": "上", "tag": "noun"},
@@ -7187,13 +7161,13 @@
       {"unsandhied": "開元", "lemma": "開元", "tag": "proper noun"},
       {"unsandhied": "釋教", "lemma": "釋教", "tag": "proper noun"},
       {"unsandhied": "錄", "lemma": "錄", "tag": "noun"},
-      {"unsandhied": "略", "lemma": "略", "tag": "noun"},
+      {"unsandhied": "略", "lemma": "略", "tag": "adverb"},
       {"unsandhied": "出", "lemma": "出", "tag": "verb"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
       {"unsandhied": "第一", "lemma": "第一", "tag": "numeral"}
     ],
     "named_entities": [
-      {"text": "開元釋教錄略出", "type": "TEXT", "words": [0, 5]}
+      {"text": "開元釋教錄", "type": "TEXT", "words": [0, 3]}
     ]
   }
 ]
