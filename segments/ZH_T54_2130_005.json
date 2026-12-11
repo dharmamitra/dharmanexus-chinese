@@ -6,10 +6,13 @@
     "analyzed": "翻 梵 語 卷 第 五 ",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T54n2130_p1012b02",
     "full_analysis": [
-      {"unsandhied": "翻梵", "lemma": "翻梵", "tag": "noun"},
-      {"unsandhied": "語", "lemma": "語", "tag": "noun"},
+      {"unsandhied": "翻", "lemma": "翻", "tag": "noun"},
+      {"unsandhied": "梵語", "lemma": "梵語", "tag": "adjective"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
-      {"unsandhied": "第五", "lemma": "第五", "tag": "particle"}
+      {"unsandhied": "第五", "lemma": "第五", "tag": "numeral"}
+    ],
+    "named_entities": [
+      {"text": "翻梵語", "type": "TEXT", "words": [0, 2]}
     ]
   },
   {
@@ -21,8 +24,10 @@
     "full_analysis": [
       {"unsandhied": "優婆塞", "lemma": "優婆塞", "tag": "noun"},
       {"unsandhied": "名", "lemma": "名", "tag": "noun"},
-      {"unsandhied": "第二十一", "lemma": "第二十一", "tag": "particle"}
-    ]
+      {"unsandhied": "第", "lemma": "第", "tag": "particle"},
+      {"unsandhied": "二十一", "lemma": "二十一", "tag": "numeral"}
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T54_2130_005:1012b05_0",
@@ -33,8 +38,10 @@
     "full_analysis": [
       {"unsandhied": "優婆夷", "lemma": "優婆夷", "tag": "noun"},
       {"unsandhied": "名", "lemma": "名", "tag": "noun"},
-      {"unsandhied": "第二十二", "lemma": "第二十二", "tag": "particle"}
-    ]
+      {"unsandhied": "第", "lemma": "第", "tag": "particle"},
+      {"unsandhied": "二十二", "lemma": "二十二", "tag": "numeral"}
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T54_2130_005:1018c17_0",
@@ -44,14 +51,16 @@
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T54n2130_p1018c17",
     "full_analysis": [
       {"unsandhied": "於", "lemma": "於", "tag": "adposition"},
-      {"unsandhied": "醍醐", "lemma": "醍醐", "tag": "proper noun"},
-      {"unsandhied": "寺", "lemma": "寺", "tag": "noun"},
-      {"unsandhied": "地藏", "lemma": "地藏", "tag": "noun"},
-      {"unsandhied": "院", "lemma": "院", "tag": "noun"},
+      {"unsandhied": "醍醐寺", "lemma": "醍醐寺", "tag": "proper noun"},
+      {"unsandhied": "地藏院", "lemma": "地藏院", "tag": "proper noun"},
       {"unsandhied": "書寫", "lemma": "書寫", "tag": "verb"},
       {"unsandhied": "了", "lemma": "了", "tag": "verb"},
-      {"unsandhied": "道", "lemma": "道", "tag": "noun"},
-      {"unsandhied": "成", "lemma": "成", "tag": "verb"}
+      {"unsandhied": "道成", "lemma": "道成", "tag": "proper noun"}
+    ],
+    "named_entities": [
+      {"text": "醍醐寺", "type": "INSTITUTION", "words": [1, 2]},
+      {"text": "地藏院", "type": "INSTITUTION", "words": [2, 3]},
+      {"text": "道成", "type": "PERSON", "words": [5, 6]}
     ]
   },
   {
@@ -63,21 +72,27 @@
     "full_analysis": [
       {"unsandhied": "寬", "lemma": "寬", "tag": "noun"},
       {"unsandhied": "保元", "lemma": "保元", "tag": "proper noun"},
-      {"unsandhied": "辛酉", "lemma": "辛酉", "tag": "noun"},
+      {"unsandhied": "辛酉", "lemma": "辛酉", "tag": "numeral"},
       {"unsandhied": "年", "lemma": "年", "tag": "noun"},
       {"unsandhied": "八", "lemma": "八", "tag": "numeral"},
       {"unsandhied": "月", "lemma": "月", "tag": "noun"},
       {"unsandhied": "二十五", "lemma": "二十五", "tag": "numeral"},
       {"unsandhied": "日", "lemma": "日", "tag": "noun"},
       {"unsandhied": "以", "lemma": "以", "tag": "adposition"},
-      {"unsandhied": "地藏", "lemma": "地藏", "tag": "noun"},
-      {"unsandhied": "院", "lemma": "院", "tag": "noun"},
-      {"unsandhied": "書寫", "lemma": "書寫", "tag": "verb"},
+      {"unsandhied": "地藏院", "lemma": "地藏院", "tag": "noun"},
+      {"unsandhied": "書寫", "lemma": "書寫", "tag": "noun"},
       {"unsandhied": "校合", "lemma": "校合", "tag": "verb"},
-      {"unsandhied": "等", "lemma": "等", "tag": "particle"},
+      {"unsandhied": "等", "lemma": "等", "tag": "verb"},
       {"unsandhied": "了", "lemma": "了", "tag": "verb"},
-      {"unsandhied": "僧正賢", "lemma": "僧正賢", "tag": "noun"},
+      {"unsandhied": "僧", "lemma": "僧", "tag": "noun"},
+      {"unsandhied": "正賢", "lemma": "正賢", "tag": "proper noun"},
       {"unsandhied": "賀", "lemma": "賀", "tag": "verb"}
+    ],
+    "named_entities": [
+      {"text": "寬", "type": "PERSON", "words": [0, 1]},
+      {"text": "保元辛酉年八月二十五日", "type": "DATE", "words": [1, 8]},
+      {"text": "地藏院", "type": "INSTITUTION", "words": [9, 10]},
+      {"text": "正賢", "type": "PERSON", "words": [15, 16]}
     ]
   }
 ]

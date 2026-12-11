@@ -8,9 +8,12 @@
     "full_analysis": [
       {"unsandhied": "佛", "lemma": "佛", "tag": "noun"},
       {"unsandhied": "說", "lemma": "說", "tag": "verb"},
-      {"unsandhied": "安宅", "lemma": "安宅", "tag": "noun"},
+      {"unsandhied": "安宅", "lemma": "安宅", "tag": "adjective"},
       {"unsandhied": "神呪", "lemma": "神呪", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"}
+    ],
+    "named_entities": [
+      {"text": "佛說安宅神呪經", "type": "TEXT", "words": [0, 5]}
     ]
   },
   {
@@ -23,8 +26,10 @@
       {"unsandhied": "後漢", "lemma": "後漢", "tag": "proper noun"},
       {"unsandhied": "失", "lemma": "失", "tag": "verb"},
       {"unsandhied": "譯", "lemma": "譯", "tag": "noun"},
-      {"unsandhied": "人", "lemma": "人", "tag": "noun"},
-      {"unsandhied": "名", "lemma": "名", "tag": "noun"}
+      {"unsandhied": "人名", "lemma": "人名", "tag": "noun"}
+    ],
+    "named_entities": [
+      {"text": "後漢", "type": "POLITY", "words": [0, 1]}
     ]
   },
   {
@@ -44,9 +49,14 @@
       {"unsandhied": "住", "lemma": "住", "tag": "verb"},
       {"unsandhied": "舍衛", "lemma": "舍衛", "tag": "proper noun"},
       {"unsandhied": "國", "lemma": "國", "tag": "noun"},
-      {"unsandhied": "祇樹", "lemma": "祇樹", "tag": "proper noun"},
+      {"unsandhied": "祇", "lemma": "祇", "tag": "proper noun"},
+      {"unsandhied": "樹", "lemma": "樹", "tag": "noun"},
       {"unsandhied": "給孤獨", "lemma": "給孤獨", "tag": "proper noun"},
       {"unsandhied": "園", "lemma": "園", "tag": "noun"}
+    ],
+    "named_entities": [
+      {"text": "舍衛國", "type": "PLACE", "words": [8, 10]},
+      {"text": "祇樹給孤獨園", "type": "INSTITUTION", "words": [10, 14]}
     ]
   },
   {
@@ -59,7 +69,8 @@
       {"unsandhied": "與", "lemma": "與", "tag": "adposition"},
       {"unsandhied": "千二百五十", "lemma": "千二百五十", "tag": "numeral"},
       {"unsandhied": "比丘", "lemma": "比丘", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911a21_17",
@@ -74,7 +85,8 @@
       {"unsandhied": "漏", "lemma": "漏", "tag": "noun"},
       {"unsandhied": "已", "lemma": "已", "tag": "adverb"},
       {"unsandhied": "盡", "lemma": "盡", "tag": "verb"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911a22_7",
@@ -90,7 +102,8 @@
       {"unsandhied": "通", "lemma": "通", "tag": "noun"},
       {"unsandhied": "無", "lemma": "無", "tag": "verb"},
       {"unsandhied": "礙", "lemma": "礙", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911a23_3",
@@ -102,10 +115,14 @@
       {"unsandhied": "其", "lemma": "其", "tag": "pronoun"},
       {"unsandhied": "名", "lemma": "名", "tag": "noun"},
       {"unsandhied": "曰", "lemma": "曰", "tag": "verb"},
-      {"unsandhied": "大", "lemma": "大", "tag": "proper noun"},
-      {"unsandhied": "智", "lemma": "智", "tag": "noun"},
+      {"unsandhied": "大智", "lemma": "大智", "tag": "proper noun"},
       {"unsandhied": "舍利弗", "lemma": "舍利弗", "tag": "proper noun"},
       {"unsandhied": "摩訶目揵連", "lemma": "摩訶目揵連", "tag": "proper noun"}
+    ],
+    "named_entities": [
+      {"text": "大智", "type": "PERSON", "words": [3, 4]},
+      {"text": "舍利弗", "type": "PERSON", "words": [4, 5]},
+      {"text": "摩訶目揵連", "type": "PERSON", "words": [5, 6]}
     ]
   },
   {
@@ -119,6 +136,11 @@
       {"unsandhied": "摩訶迦旃延", "lemma": "摩訶迦旃延", "tag": "proper noun"},
       {"unsandhied": "須菩提", "lemma": "須菩提", "tag": "proper noun"},
       {"unsandhied": "等", "lemma": "等", "tag": "particle"}
+    ],
+    "named_entities": [
+      {"text": "摩訶迦葉", "type": "PERSON", "words": [0, 1]},
+      {"text": "摩訶迦旃延", "type": "PERSON", "words": [1, 2]},
+      {"text": "須菩提", "type": "PERSON", "words": [2, 3]}
     ]
   },
   {
@@ -134,8 +156,9 @@
       {"unsandhied": "摩訶薩", "lemma": "摩訶薩", "tag": "noun"},
       {"unsandhied": "八千", "lemma": "八千", "tag": "numeral"},
       {"unsandhied": "人", "lemma": "人", "tag": "noun"},
-      {"unsandhied": "俱", "lemma": "俱", "tag": "noun"}
-    ]
+      {"unsandhied": "俱", "lemma": "俱", "tag": "adverb"}
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911a25_3",
@@ -146,8 +169,13 @@
     "full_analysis": [
       {"unsandhied": "文殊師利", "lemma": "文殊師利", "tag": "proper noun"},
       {"unsandhied": "菩薩", "lemma": "菩薩", "tag": "noun"},
-      {"unsandhied": "導師", "lemma": "導師", "tag": "noun"},
+      {"unsandhied": "導", "lemma": "導", "tag": "noun"},
+      {"unsandhied": "師", "lemma": "師", "tag": "noun"},
       {"unsandhied": "菩薩", "lemma": "菩薩", "tag": "noun"}
+    ],
+    "named_entities": [
+      {"text": "文殊師利菩薩", "type": "DEITY", "words": [0, 2]},
+      {"text": "師菩薩", "type": "DEITY", "words": [3, 5]}
     ]
   },
   {
@@ -159,10 +187,15 @@
     "full_analysis": [
       {"unsandhied": "虛空藏", "lemma": "虛空藏", "tag": "proper noun"},
       {"unsandhied": "菩薩", "lemma": "菩薩", "tag": "noun"},
-      {"unsandhied": "觀世音", "lemma": "觀世音", "tag": "noun"},
+      {"unsandhied": "觀世音", "lemma": "觀世音", "tag": "proper noun"},
       {"unsandhied": "菩薩", "lemma": "菩薩", "tag": "noun"},
-      {"unsandhied": "救脫", "lemma": "救脫", "tag": "noun"},
+      {"unsandhied": "救脫", "lemma": "救脫", "tag": "proper noun"},
       {"unsandhied": "菩薩", "lemma": "菩薩", "tag": "noun"}
+    ],
+    "named_entities": [
+      {"text": "虛空藏菩薩", "type": "DEITY", "words": [0, 2]},
+      {"text": "觀世音菩薩", "type": "DEITY", "words": [2, 4]},
+      {"text": "救脫菩薩", "type": "DEITY", "words": [4, 6]}
     ]
   },
   {
@@ -172,14 +205,15 @@
     "analyzed": "如 是 等 菩薩摩訶薩 威德自在  ",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T21n1394_p0911a26",
     "full_analysis": [
-      {"unsandhied": "如", "lemma": "如", "tag": "verb"},
+      {"unsandhied": "如", "lemma": "如", "tag": "subordinating conjunction"},
       {"unsandhied": "是", "lemma": "是", "tag": "pronoun"},
       {"unsandhied": "等", "lemma": "等", "tag": "particle"},
       {"unsandhied": "菩薩", "lemma": "菩薩", "tag": "noun"},
       {"unsandhied": "摩訶薩", "lemma": "摩訶薩", "tag": "noun"},
       {"unsandhied": "威德", "lemma": "威德", "tag": "noun"},
       {"unsandhied": "自在", "lemma": "自在", "tag": "adjective"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911a27_8",
@@ -194,7 +228,8 @@
       {"unsandhied": "比丘尼", "lemma": "比丘尼", "tag": "noun"},
       {"unsandhied": "優婆塞", "lemma": "優婆塞", "tag": "noun"},
       {"unsandhied": "優婆夷", "lemma": "優婆夷", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911a28_7",
@@ -215,7 +250,8 @@
       {"unsandhied": "說", "lemma": "說", "tag": "verb"},
       {"unsandhied": "微妙", "lemma": "微妙", "tag": "adjective"},
       {"unsandhied": "法", "lemma": "法", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911a29_1",
@@ -232,6 +268,9 @@
       {"unsandhied": "五十", "lemma": "五十", "tag": "numeral"},
       {"unsandhied": "人", "lemma": "人", "tag": "noun"},
       {"unsandhied": "俱", "lemma": "俱", "tag": "adverb"}
+    ],
+    "named_entities": [
+      {"text": "離車", "type": "PERSON", "words": [2, 3]}
     ]
   },
   {
@@ -243,12 +282,14 @@
     "full_analysis": [
       {"unsandhied": "身", "lemma": "身", "tag": "noun"},
       {"unsandhied": "坌", "lemma": "坌", "tag": "verb"},
-      {"unsandhied": "塵土", "lemma": "塵土", "tag": "noun"},
+      {"unsandhied": "塵", "lemma": "塵", "tag": "noun"},
+      {"unsandhied": "土", "lemma": "土", "tag": "noun"},
       {"unsandhied": "懷", "lemma": "懷", "tag": "verb"},
       {"unsandhied": "憂", "lemma": "憂", "tag": "noun"},
       {"unsandhied": "愁", "lemma": "愁", "tag": "verb"},
       {"unsandhied": "慼", "lemma": "慼", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b01_4",
@@ -261,14 +302,15 @@
       {"unsandhied": "如", "lemma": "如", "tag": "subordinating conjunction"},
       {"unsandhied": "有", "lemma": "有", "tag": "verb"},
       {"unsandhied": "人", "lemma": "人", "tag": "noun"},
-      {"unsandhied": "生", "lemma": "生", "tag": "verb"},
-      {"unsandhied": "失", "lemma": "失", "tag": "verb"},
+      {"unsandhied": "生失", "lemma": "生失", "tag": "verb"},
       {"unsandhied": "父", "lemma": "父", "tag": "noun"},
       {"unsandhied": "母", "lemma": "母", "tag": "noun"},
       {"unsandhied": "所", "lemma": "所", "tag": "particle"},
       {"unsandhied": "愛", "lemma": "愛", "tag": "verb"},
-      {"unsandhied": "妻子", "lemma": "妻子", "tag": "noun"}
-    ]
+      {"unsandhied": "妻", "lemma": "妻", "tag": "noun"},
+      {"unsandhied": "子", "lemma": "子", "tag": "noun"}
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b01_17",
@@ -279,15 +321,17 @@
     "full_analysis": [
       {"unsandhied": "來至", "lemma": "來至", "tag": "verb"},
       {"unsandhied": "佛", "lemma": "佛", "tag": "noun"},
-      {"unsandhied": "所", "lemma": "所", "tag": "noun"},
-      {"unsandhied": "頭面", "lemma": "頭面", "tag": "noun"},
+      {"unsandhied": "所", "lemma": "所", "tag": "particle"},
+      {"unsandhied": "頭", "lemma": "頭", "tag": "noun"},
+      {"unsandhied": "面", "lemma": "面", "tag": "noun"},
       {"unsandhied": "作", "lemma": "作", "tag": "verb"},
       {"unsandhied": "禮", "lemma": "禮", "tag": "noun"},
       {"unsandhied": "却", "lemma": "却", "tag": "verb"},
       {"unsandhied": "住", "lemma": "住", "tag": "verb"},
       {"unsandhied": "一", "lemma": "一", "tag": "numeral"},
       {"unsandhied": "面", "lemma": "面", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b02_8",
@@ -303,7 +347,8 @@
       {"unsandhied": "而", "lemma": "而", "tag": "coordinating conjunction"},
       {"unsandhied": "故", "lemma": "故", "tag": "adverb"},
       {"unsandhied": "問", "lemma": "問", "tag": "verb"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b03_3",
@@ -317,12 +362,14 @@
       {"unsandhied": "子", "lemma": "子", "tag": "noun"},
       {"unsandhied": "以", "lemma": "以", "tag": "adposition"},
       {"unsandhied": "何", "lemma": "何", "tag": "pronoun"},
-      {"unsandhied": "因緣", "lemma": "因緣", "tag": "noun"},
+      {"unsandhied": "因", "lemma": "因", "tag": "noun"},
+      {"unsandhied": "緣", "lemma": "緣", "tag": "noun"},
       {"unsandhied": "而", "lemma": "而", "tag": "coordinating conjunction"},
       {"unsandhied": "有", "lemma": "有", "tag": "verb"},
       {"unsandhied": "惱", "lemma": "惱", "tag": "noun"},
       {"unsandhied": "色", "lemma": "色", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b03_12",
@@ -331,14 +378,15 @@
     "analyzed": "憂 愁 不 樂 失 於 常 容  ",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T21n1394_p0911b03",
     "full_analysis": [
-      {"unsandhied": "憂愁", "lemma": "憂愁", "tag": "verb"},
+      {"unsandhied": "憂愁", "lemma": "憂愁", "tag": "adjective"},
       {"unsandhied": "不", "lemma": "不", "tag": "adverb"},
       {"unsandhied": "樂", "lemma": "樂", "tag": "adjective"},
       {"unsandhied": "失", "lemma": "失", "tag": "verb"},
       {"unsandhied": "於", "lemma": "於", "tag": "adposition"},
       {"unsandhied": "常", "lemma": "常", "tag": "adjective"},
       {"unsandhied": "容", "lemma": "容", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b04_5",
@@ -357,7 +405,8 @@
       {"unsandhied": "白", "lemma": "白", "tag": "verb"},
       {"unsandhied": "佛", "lemma": "佛", "tag": "noun"},
       {"unsandhied": "言", "lemma": "言", "tag": "verb"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b04_14",
@@ -372,7 +421,8 @@
       {"unsandhied": "人", "lemma": "人", "tag": "noun"},
       {"unsandhied": "居", "lemma": "居", "tag": "verb"},
       {"unsandhied": "世間", "lemma": "世間", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b05_5",
@@ -384,10 +434,12 @@
       {"unsandhied": "頗", "lemma": "頗", "tag": "adverb"},
       {"unsandhied": "有", "lemma": "有", "tag": "verb"},
       {"unsandhied": "家宅", "lemma": "家宅", "tag": "noun"},
-      {"unsandhied": "吉凶", "lemma": "吉凶", "tag": "noun"},
+      {"unsandhied": "吉", "lemma": "吉", "tag": "noun"},
+      {"unsandhied": "凶", "lemma": "凶", "tag": "noun"},
       {"unsandhied": "以", "lemma": "以", "tag": "adposition"},
       {"unsandhied": "不", "lemma": "不", "tag": "adverb"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b05_12",
@@ -402,7 +454,8 @@
       {"unsandhied": "言", "lemma": "言", "tag": "verb"},
       {"unsandhied": "如", "lemma": "如", "tag": "verb"},
       {"unsandhied": "是", "lemma": "是", "tag": "pronoun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b06_2",
@@ -418,7 +471,8 @@
       {"unsandhied": "眾生", "lemma": "眾生", "tag": "noun"},
       {"unsandhied": "心", "lemma": "心", "tag": "noun"},
       {"unsandhied": "行", "lemma": "行", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b06_11",
@@ -434,7 +488,8 @@
       {"unsandhied": "得", "lemma": "得", "tag": "auxiliary"},
       {"unsandhied": "都", "lemma": "都", "tag": "adverb"},
       {"unsandhied": "無", "lemma": "無", "tag": "verb"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b06_19",
@@ -444,12 +499,13 @@
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T21n1394_p0911b06",
     "full_analysis": [
       {"unsandhied": "諸", "lemma": "諸", "tag": "particle"},
-      {"unsandhied": "離車", "lemma": "離車", "tag": "proper noun"},
+      {"unsandhied": "離車", "lemma": "離車", "tag": "noun"},
       {"unsandhied": "等", "lemma": "等", "tag": "particle"},
       {"unsandhied": "白", "lemma": "白", "tag": "verb"},
       {"unsandhied": "佛", "lemma": "佛", "tag": "noun"},
       {"unsandhied": "言", "lemma": "言", "tag": "verb"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b07_12",
@@ -468,7 +524,8 @@
       {"unsandhied": "毫", "lemma": "毫", "tag": "noun"},
       {"unsandhied": "之", "lemma": "之", "tag": "particle"},
       {"unsandhied": "福", "lemma": "福", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b08_3",
@@ -484,7 +541,8 @@
       {"unsandhied": "化", "lemma": "化", "tag": "noun"},
       {"unsandhied": "無", "lemma": "無", "tag": "verb"},
       {"unsandhied": "遺", "lemma": "遺", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b08_12",
@@ -500,7 +558,8 @@
       {"unsandhied": "以", "lemma": "以", "tag": "adposition"},
       {"unsandhied": "法", "lemma": "法", "tag": "noun"},
       {"unsandhied": "雨", "lemma": "雨", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b09_6",
@@ -517,11 +576,12 @@
       {"unsandhied": "此", "lemma": "此", "tag": "pronoun"},
       {"unsandhied": "五", "lemma": "五", "tag": "numeral"},
       {"unsandhied": "濁", "lemma": "濁", "tag": "noun"},
-      {"unsandhied": "極", "lemma": "極", "tag": "adjective"},
+      {"unsandhied": "極", "lemma": "極", "tag": "adverb"},
       {"unsandhied": "惡", "lemma": "惡", "tag": "adjective"},
       {"unsandhied": "之", "lemma": "之", "tag": "particle"},
       {"unsandhied": "世", "lemma": "世", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b10_1",
@@ -540,7 +600,8 @@
       {"unsandhied": "不", "lemma": "不", "tag": "adverb"},
       {"unsandhied": "捨", "lemma": "捨", "tag": "verb"},
       {"unsandhied": "須臾", "lemma": "須臾", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b10_14",
@@ -560,7 +621,8 @@
       {"unsandhied": "淺", "lemma": "淺", "tag": "adjective"},
       {"unsandhied": "福", "lemma": "福", "tag": "noun"},
       {"unsandhied": "薄", "lemma": "薄", "tag": "adjective"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b11_5",
@@ -573,8 +635,9 @@
       {"unsandhied": "居", "lemma": "居", "tag": "verb"},
       {"unsandhied": "舍宅", "lemma": "舍宅", "tag": "noun"},
       {"unsandhied": "災怪", "lemma": "災怪", "tag": "noun"},
-      {"unsandhied": "頻疊", "lemma": "頻疊", "tag": "adjective"}
-    ]
+      {"unsandhied": "頻疊", "lemma": "頻疊", "tag": "adverb"}
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b11_14",
@@ -589,7 +652,8 @@
       {"unsandhied": "競", "lemma": "競", "tag": "adverb"},
       {"unsandhied": "共", "lemma": "共", "tag": "adverb"},
       {"unsandhied": "侵陵", "lemma": "侵陵", "tag": "verb"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b12_4",
@@ -598,14 +662,16 @@
     "analyzed": "坐 臥 不 安 如 懷 湯 火  ",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T21n1394_p0911b12",
     "full_analysis": [
-      {"unsandhied": "坐臥", "lemma": "坐臥", "tag": "verb"},
+      {"unsandhied": "坐", "lemma": "坐", "tag": "verb"},
+      {"unsandhied": "臥", "lemma": "臥", "tag": "verb"},
       {"unsandhied": "不", "lemma": "不", "tag": "adverb"},
       {"unsandhied": "安", "lemma": "安", "tag": "adjective"},
       {"unsandhied": "如", "lemma": "如", "tag": "subordinating conjunction"},
       {"unsandhied": "懷", "lemma": "懷", "tag": "verb"},
       {"unsandhied": "湯", "lemma": "湯", "tag": "noun"},
       {"unsandhied": "火", "lemma": "火", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b12_17",
@@ -616,14 +682,15 @@
     "full_analysis": [
       {"unsandhied": "自", "lemma": "自", "tag": "adposition"},
       {"unsandhied": "頃", "lemma": "頃", "tag": "noun"},
-      {"unsandhied": "已來", "lemma": "已來", "tag": "adposition"},
+      {"unsandhied": "已來", "lemma": "已來", "tag": "adverb"},
       {"unsandhied": "失去", "lemma": "失去", "tag": "verb"},
       {"unsandhied": "善", "lemma": "善", "tag": "adjective"},
       {"unsandhied": "心", "lemma": "心", "tag": "noun"},
       {"unsandhied": "無", "lemma": "無", "tag": "verb"},
       {"unsandhied": "所", "lemma": "所", "tag": "particle"},
       {"unsandhied": "恃怙", "lemma": "恃怙", "tag": "verb"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b13_15",
@@ -644,7 +711,8 @@
       {"unsandhied": "賜", "lemma": "賜", "tag": "verb"},
       {"unsandhied": "為", "lemma": "為", "tag": "verb"},
       {"unsandhied": "安宅", "lemma": "安宅", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b14_9",
@@ -663,7 +731,8 @@
       {"unsandhied": "四", "lemma": "四", "tag": "numeral"},
       {"unsandhied": "時", "lemma": "時", "tag": "noun"},
       {"unsandhied": "禁忌", "lemma": "禁忌", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b15_5",
@@ -676,11 +745,14 @@
       {"unsandhied": "來", "lemma": "來", "tag": "verb"},
       {"unsandhied": "榮衛", "lemma": "榮衛", "tag": "verb"},
       {"unsandhied": "使", "lemma": "使", "tag": "auxiliary"},
-      {"unsandhied": "日夜", "lemma": "日夜", "tag": "noun"},
+      {"unsandhied": "日", "lemma": "日", "tag": "noun"},
+      {"unsandhied": "夜", "lemma": "夜", "tag": "noun"},
       {"unsandhied": "安吉", "lemma": "安吉", "tag": "adjective"},
-      {"unsandhied": "災禍", "lemma": "災禍", "tag": "noun"},
+      {"unsandhied": "災", "lemma": "災", "tag": "noun"},
+      {"unsandhied": "禍", "lemma": "禍", "tag": "noun"},
       {"unsandhied": "消滅", "lemma": "消滅", "tag": "verb"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b15_12",
@@ -691,9 +763,10 @@
     "full_analysis": [
       {"unsandhied": "佛", "lemma": "佛", "tag": "noun"},
       {"unsandhied": "言", "lemma": "言", "tag": "verb"},
-      {"unsandhied": "善哉", "lemma": "善哉", "tag": "verb"},
-      {"unsandhied": "善哉", "lemma": "善哉", "tag": "verb"}
-    ]
+      {"unsandhied": "善哉", "lemma": "善哉", "tag": "interjection"},
+      {"unsandhied": "善哉", "lemma": "善哉", "tag": "interjection"}
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b16_2",
@@ -710,7 +783,8 @@
       {"unsandhied": "自", "lemma": "自", "tag": "adverb"},
       {"unsandhied": "知", "lemma": "知", "tag": "verb"},
       {"unsandhied": "時", "lemma": "時", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b17_10",
@@ -726,7 +800,8 @@
       {"unsandhied": "勅", "lemma": "勅", "tag": "verb"},
       {"unsandhied": "諸", "lemma": "諸", "tag": "particle"},
       {"unsandhied": "弟子", "lemma": "弟子", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b18_2",
@@ -742,7 +817,8 @@
       {"unsandhied": "當", "lemma": "當", "tag": "auxiliary"},
       {"unsandhied": "入", "lemma": "入", "tag": "verb"},
       {"unsandhied": "聚落", "lemma": "聚落", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b18_13",
@@ -759,7 +835,8 @@
       {"unsandhied": "長者", "lemma": "長者", "tag": "noun"},
       {"unsandhied": "子", "lemma": "子", "tag": "noun"},
       {"unsandhied": "舍", "lemma": "舍", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b19_3",
@@ -774,7 +851,8 @@
       {"unsandhied": "敷", "lemma": "敷", "tag": "verb"},
       {"unsandhied": "轉輪", "lemma": "轉輪", "tag": "noun"},
       {"unsandhied": "座", "lemma": "座", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b19_12",
@@ -789,7 +867,8 @@
       {"unsandhied": "說", "lemma": "說", "tag": "verb"},
       {"unsandhied": "微妙", "lemma": "微妙", "tag": "adjective"},
       {"unsandhied": "法", "lemma": "法", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b20_2",
@@ -804,7 +883,8 @@
       {"unsandhied": "身", "lemma": "身", "tag": "noun"},
       {"unsandhied": "心", "lemma": "心", "tag": "noun"},
       {"unsandhied": "悅樂", "lemma": "悅樂", "tag": "verb"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b20_11",
@@ -815,11 +895,12 @@
     "full_analysis": [
       {"unsandhied": "時", "lemma": "時", "tag": "noun"},
       {"unsandhied": "諸", "lemma": "諸", "tag": "particle"},
-      {"unsandhied": "離車", "lemma": "離車", "tag": "proper noun"},
+      {"unsandhied": "離車", "lemma": "離車", "tag": "noun"},
       {"unsandhied": "各", "lemma": "各", "tag": "adverb"},
       {"unsandhied": "生", "lemma": "生", "tag": "verb"},
       {"unsandhied": "歡喜", "lemma": "歡喜", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b21_1",
@@ -834,7 +915,8 @@
       {"unsandhied": "入", "lemma": "入", "tag": "verb"},
       {"unsandhied": "第三", "lemma": "第三", "tag": "numeral"},
       {"unsandhied": "禪", "lemma": "禪", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b21_12",
@@ -852,7 +934,8 @@
       {"unsandhied": "宅", "lemma": "宅", "tag": "noun"},
       {"unsandhied": "諸", "lemma": "諸", "tag": "particle"},
       {"unsandhied": "神", "lemma": "神", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b22_2",
@@ -869,7 +952,8 @@
       {"unsandhied": "告", "lemma": "告", "tag": "verb"},
       {"unsandhied": "之", "lemma": "之", "tag": "pronoun"},
       {"unsandhied": "言", "lemma": "言", "tag": "verb"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b22_11",
@@ -884,7 +968,8 @@
       {"unsandhied": "是", "lemma": "是", "tag": "pronoun"},
       {"unsandhied": "諸", "lemma": "諸", "tag": "particle"},
       {"unsandhied": "神鬼", "lemma": "神鬼", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b22_18",
@@ -898,7 +983,8 @@
       {"unsandhied": "妄", "lemma": "妄", "tag": "adverb"},
       {"unsandhied": "作", "lemma": "作", "tag": "verb"},
       {"unsandhied": "恐動", "lemma": "恐動", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b23_8",
@@ -908,13 +994,15 @@
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T21n1394_p0911b23",
     "full_analysis": [
       {"unsandhied": "令", "lemma": "令", "tag": "auxiliary"},
-      {"unsandhied": "某等", "lemma": "某等", "tag": "pronoun"},
+      {"unsandhied": "某", "lemma": "某", "tag": "pronoun"},
+      {"unsandhied": "等", "lemma": "等", "tag": "particle"},
       {"unsandhied": "不", "lemma": "不", "tag": "adverb"},
-      {"unsandhied": "安", "lemma": "安", "tag": "verb"},
+      {"unsandhied": "安", "lemma": "安", "tag": "adjective"},
       {"unsandhied": "恒", "lemma": "恒", "tag": "adverb"},
       {"unsandhied": "懷", "lemma": "懷", "tag": "verb"},
       {"unsandhied": "憂怖", "lemma": "憂怖", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b23_16",
@@ -929,7 +1017,8 @@
       {"unsandhied": "大", "lemma": "大", "tag": "adjective"},
       {"unsandhied": "力", "lemma": "力", "tag": "noun"},
       {"unsandhied": "鬼神", "lemma": "鬼神", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b24_7",
@@ -944,7 +1033,8 @@
       {"unsandhied": "令", "lemma": "令", "tag": "auxiliary"},
       {"unsandhied": "如", "lemma": "如", "tag": "verb"},
       {"unsandhied": "微塵", "lemma": "微塵", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b25_8",
@@ -958,8 +1048,10 @@
       {"unsandhied": "世尊", "lemma": "世尊", "tag": "noun"},
       {"unsandhied": "復", "lemma": "復", "tag": "adverb"},
       {"unsandhied": "告", "lemma": "告", "tag": "verb"},
-      {"unsandhied": "大眾", "lemma": "大眾", "tag": "adjective"}
-    ]
+      {"unsandhied": "大", "lemma": "大", "tag": "adjective"},
+      {"unsandhied": "眾", "lemma": "眾", "tag": "noun"}
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b25_17",
@@ -974,7 +1066,8 @@
       {"unsandhied": "善", "lemma": "善", "tag": "adjective"},
       {"unsandhied": "女人", "lemma": "女人", "tag": "noun"},
       {"unsandhied": "等", "lemma": "等", "tag": "particle"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b26_7",
@@ -984,12 +1077,13 @@
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T21n1394_p0911b26",
     "full_analysis": [
       {"unsandhied": "吾", "lemma": "吾", "tag": "pronoun"},
-      {"unsandhied": "涅槃", "lemma": "涅槃", "tag": "noun"},
+      {"unsandhied": "涅槃", "lemma": "涅槃", "tag": "verb"},
       {"unsandhied": "後", "lemma": "後", "tag": "noun"},
       {"unsandhied": "五百", "lemma": "五百", "tag": "numeral"},
       {"unsandhied": "歲", "lemma": "歲", "tag": "noun"},
       {"unsandhied": "中", "lemma": "中", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b27_6",
@@ -1001,7 +1095,7 @@
       {"unsandhied": "眾生", "lemma": "眾生", "tag": "noun"},
       {"unsandhied": "垢", "lemma": "垢", "tag": "noun"},
       {"unsandhied": "重", "lemma": "重", "tag": "adjective"},
-      {"unsandhied": "邪", "lemma": "邪", "tag": "noun"},
+      {"unsandhied": "邪", "lemma": "邪", "tag": "adjective"},
       {"unsandhied": "見", "lemma": "見", "tag": "noun"},
       {"unsandhied": "轉", "lemma": "轉", "tag": "adverb"},
       {"unsandhied": "熾", "lemma": "熾", "tag": "adjective"},
@@ -1012,7 +1106,8 @@
       {"unsandhied": "妖魅", "lemma": "妖魅", "tag": "noun"},
       {"unsandhied": "妄", "lemma": "妄", "tag": "adverb"},
       {"unsandhied": "作", "lemma": "作", "tag": "verb"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b27_15",
@@ -1028,7 +1123,8 @@
       {"unsandhied": "伺", "lemma": "伺", "tag": "verb"},
       {"unsandhied": "人", "lemma": "人", "tag": "noun"},
       {"unsandhied": "便", "lemma": "便", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b28_9",
@@ -1047,7 +1143,8 @@
       {"unsandhied": "祥", "lemma": "祥", "tag": "adjective"},
       {"unsandhied": "種種", "lemma": "種種", "tag": "adjective"},
       {"unsandhied": "留難", "lemma": "留難", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b28_18",
@@ -1056,14 +1153,15 @@
     "analyzed": "當 爾 之 時 是 諸 弟 子  ",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T21n1394_p0911b28",
     "full_analysis": [
-      {"unsandhied": "當", "lemma": "當", "tag": "auxiliary"},
+      {"unsandhied": "當", "lemma": "當", "tag": "verb"},
       {"unsandhied": "爾", "lemma": "爾", "tag": "pronoun"},
       {"unsandhied": "之", "lemma": "之", "tag": "particle"},
       {"unsandhied": "時", "lemma": "時", "tag": "noun"},
       {"unsandhied": "是", "lemma": "是", "tag": "pronoun"},
       {"unsandhied": "諸", "lemma": "諸", "tag": "particle"},
       {"unsandhied": "弟子", "lemma": "弟子", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911b29_12",
@@ -1083,7 +1181,8 @@
       {"unsandhied": "念", "lemma": "念", "tag": "verb"},
       {"unsandhied": "比丘", "lemma": "比丘", "tag": "noun"},
       {"unsandhied": "僧", "lemma": "僧", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911c01_11",
@@ -1104,7 +1203,8 @@
       {"unsandhied": "八", "lemma": "八", "tag": "numeral"},
       {"unsandhied": "關", "lemma": "關", "tag": "noun"},
       {"unsandhied": "齋戒", "lemma": "齋戒", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911c02_6",
@@ -1122,7 +1222,8 @@
       {"unsandhied": "勤", "lemma": "勤", "tag": "verb"},
       {"unsandhied": "心", "lemma": "心", "tag": "noun"},
       {"unsandhied": "精進", "lemma": "精進", "tag": "verb"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911c02_15",
@@ -1138,7 +1239,8 @@
       {"unsandhied": "安", "lemma": "安", "tag": "noun"},
       {"unsandhied": "宅", "lemma": "宅", "tag": "noun"},
       {"unsandhied": "齋", "lemma": "齋", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911c03_5",
@@ -1149,13 +1251,14 @@
     "full_analysis": [
       {"unsandhied": "燒", "lemma": "燒", "tag": "verb"},
       {"unsandhied": "眾", "lemma": "眾", "tag": "adjective"},
-      {"unsandhied": "名", "lemma": "名", "tag": "noun"},
+      {"unsandhied": "名", "lemma": "名", "tag": "adjective"},
       {"unsandhied": "香", "lemma": "香", "tag": "noun"},
       {"unsandhied": "然", "lemma": "然", "tag": "verb"},
       {"unsandhied": "燈", "lemma": "燈", "tag": "noun"},
       {"unsandhied": "續", "lemma": "續", "tag": "verb"},
       {"unsandhied": "明", "lemma": "明", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911c03_14",
@@ -1170,7 +1273,8 @@
       {"unsandhied": "讀", "lemma": "讀", "tag": "verb"},
       {"unsandhied": "是", "lemma": "是", "tag": "pronoun"},
       {"unsandhied": "經典", "lemma": "經典", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911c04_4",
@@ -1184,8 +1288,10 @@
       {"unsandhied": "安居", "lemma": "安居", "tag": "verb"},
       {"unsandhied": "立", "lemma": "立", "tag": "verb"},
       {"unsandhied": "宅", "lemma": "宅", "tag": "noun"},
-      {"unsandhied": "已來", "lemma": "已來", "tag": "adposition"}
-    ]
+      {"unsandhied": "已", "lemma": "已", "tag": "adposition"},
+      {"unsandhied": "來", "lemma": "來", "tag": "verb"}
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911c04_15",
@@ -1203,7 +1309,8 @@
       {"unsandhied": "西", "lemma": "西", "tag": "noun"},
       {"unsandhied": "之", "lemma": "之", "tag": "particle"},
       {"unsandhied": "廂", "lemma": "廂", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911c05_5",
@@ -1214,9 +1321,12 @@
     "full_analysis": [
       {"unsandhied": "碓磨", "lemma": "碓磨", "tag": "noun"},
       {"unsandhied": "倉庫", "lemma": "倉庫", "tag": "noun"},
-      {"unsandhied": "井竈", "lemma": "井竈", "tag": "noun"},
-      {"unsandhied": "門牆", "lemma": "門牆", "tag": "noun"}
-    ]
+      {"unsandhied": "井", "lemma": "井", "tag": "noun"},
+      {"unsandhied": "竈", "lemma": "竈", "tag": "noun"},
+      {"unsandhied": "門", "lemma": "門", "tag": "noun"},
+      {"unsandhied": "牆", "lemma": "牆", "tag": "noun"}
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911c05_14",
@@ -1226,12 +1336,14 @@
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T21n1394_p0911c05",
     "full_analysis": [
       {"unsandhied": "園林", "lemma": "園林", "tag": "noun"},
-      {"unsandhied": "池沼", "lemma": "池沼", "tag": "noun"},
+      {"unsandhied": "池", "lemma": "池", "tag": "noun"},
+      {"unsandhied": "沼", "lemma": "沼", "tag": "noun"},
       {"unsandhied": "六", "lemma": "六", "tag": "numeral"},
       {"unsandhied": "畜", "lemma": "畜", "tag": "noun"},
       {"unsandhied": "之", "lemma": "之", "tag": "particle"},
       {"unsandhied": "欄", "lemma": "欄", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911c06_6",
@@ -1249,7 +1361,8 @@
       {"unsandhied": "穿鑿", "lemma": "穿鑿", "tag": "verb"},
       {"unsandhied": "非", "lemma": "非", "tag": "adverb"},
       {"unsandhied": "時", "lemma": "時", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911c07_4",
@@ -1262,14 +1375,20 @@
       {"unsandhied": "犯觸", "lemma": "犯觸", "tag": "verb"},
       {"unsandhied": "伏", "lemma": "伏", "tag": "verb"},
       {"unsandhied": "龍", "lemma": "龍", "tag": "noun"},
-      {"unsandhied": "騰", "lemma": "騰", "tag": "noun"},
+      {"unsandhied": "騰", "lemma": "騰", "tag": "verb"},
       {"unsandhied": "蛇", "lemma": "蛇", "tag": "noun"},
-      {"unsandhied": "青", "lemma": "青", "tag": "noun"},
+      {"unsandhied": "青", "lemma": "青", "tag": "adjective"},
       {"unsandhied": "龍", "lemma": "龍", "tag": "noun"},
-      {"unsandhied": "白", "lemma": "白", "tag": "noun"},
+      {"unsandhied": "白", "lemma": "白", "tag": "adjective"},
       {"unsandhied": "虎", "lemma": "虎", "tag": "noun"},
-      {"unsandhied": "朱雀", "lemma": "朱雀", "tag": "noun"},
+      {"unsandhied": "朱", "lemma": "朱", "tag": "noun"},
+      {"unsandhied": "雀", "lemma": "雀", "tag": "noun"},
       {"unsandhied": "玄武", "lemma": "玄武", "tag": "noun"}
+    ],
+    "named_entities": [
+      {"text": "虎", "type": "DEITY", "words": [9, 10]},
+      {"text": "朱雀", "type": "DEITY", "words": [10, 12]},
+      {"text": "玄武", "type": "DEITY", "words": [12, 13]}
     ]
   },
   {
@@ -1291,8 +1410,10 @@
       {"unsandhied": "陌", "lemma": "陌", "tag": "noun"},
       {"unsandhied": "井", "lemma": "井", "tag": "noun"},
       {"unsandhied": "竈", "lemma": "竈", "tag": "noun"},
-      {"unsandhied": "精露", "lemma": "精露", "tag": "noun"}
-    ]
+      {"unsandhied": "精", "lemma": "精", "tag": "noun"},
+      {"unsandhied": "露", "lemma": "露", "tag": "noun"}
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911c08_12",
@@ -1309,7 +1430,8 @@
       {"unsandhied": "邊", "lemma": "邊", "tag": "noun"},
       {"unsandhied": "之", "lemma": "之", "tag": "particle"},
       {"unsandhied": "神", "lemma": "神", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911c09_11",
@@ -1328,7 +1450,8 @@
       {"unsandhied": "威光", "lemma": "威光", "tag": "noun"},
       {"unsandhied": "般若波羅蜜", "lemma": "般若波羅蜜", "tag": "noun"},
       {"unsandhied": "力", "lemma": "力", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911c10_11",
@@ -1354,7 +1477,8 @@
       {"unsandhied": "子", "lemma": "子", "tag": "noun"},
       {"unsandhied": "神", "lemma": "神", "tag": "noun"},
       {"unsandhied": "母", "lemma": "母", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911c11_2",
@@ -1370,7 +1494,8 @@
       {"unsandhied": "六", "lemma": "六", "tag": "numeral"},
       {"unsandhied": "甲", "lemma": "甲", "tag": "noun"},
       {"unsandhied": "禁忌", "lemma": "禁忌", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911c11_15",
@@ -1386,7 +1511,8 @@
       {"unsandhied": "邪忤", "lemma": "邪忤", "tag": "noun"},
       {"unsandhied": "魍魎", "lemma": "魍魎", "tag": "noun"},
       {"unsandhied": "鬼神", "lemma": "鬼神", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911c12_5",
@@ -1395,13 +1521,14 @@
     "analyzed": "因 託 形 聲 寄 名 附 著  ",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T21n1394_p0911c12",
     "full_analysis": [
-      {"unsandhied": "因", "lemma": "因", "tag": "adverb"},
+      {"unsandhied": "因", "lemma": "因", "tag": "verb"},
       {"unsandhied": "託", "lemma": "託", "tag": "verb"},
       {"unsandhied": "形聲", "lemma": "形聲", "tag": "noun"},
       {"unsandhied": "寄", "lemma": "寄", "tag": "verb"},
       {"unsandhied": "名", "lemma": "名", "tag": "noun"},
       {"unsandhied": "附著", "lemma": "附著", "tag": "verb"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911c12_18",
@@ -1412,7 +1539,7 @@
     "full_analysis": [
       {"unsandhied": "自", "lemma": "自", "tag": "adposition"},
       {"unsandhied": "今", "lemma": "今", "tag": "noun"},
-      {"unsandhied": "已後", "lemma": "已後", "tag": "adposition"},
+      {"unsandhied": "已後", "lemma": "已後", "tag": "noun"},
       {"unsandhied": "不", "lemma": "不", "tag": "adverb"},
       {"unsandhied": "得", "lemma": "得", "tag": "auxiliary"},
       {"unsandhied": "妄", "lemma": "妄", "tag": "adverb"},
@@ -1420,7 +1547,8 @@
       {"unsandhied": "我", "lemma": "我", "tag": "pronoun"},
       {"unsandhied": "弟子", "lemma": "弟子", "tag": "noun"},
       {"unsandhied": "等", "lemma": "等", "tag": "particle"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911c14_14",
@@ -1440,7 +1568,8 @@
       {"unsandhied": "邪魅", "lemma": "邪魅", "tag": "noun"},
       {"unsandhied": "蠱道", "lemma": "蠱道", "tag": "noun"},
       {"unsandhied": "魍魎", "lemma": "魍魎", "tag": "noun"},
-      {"unsandhied": "弊魔", "lemma": "弊魔", "tag": "adjective"},
+      {"unsandhied": "弊", "lemma": "弊", "tag": "adjective"},
+      {"unsandhied": "魔", "lemma": "魔", "tag": "noun"},
       {"unsandhied": "各", "lemma": "各", "tag": "adverb"},
       {"unsandhied": "安", "lemma": "安", "tag": "verb"},
       {"unsandhied": "所", "lemma": "所", "tag": "particle"},
@@ -1453,7 +1582,8 @@
       {"unsandhied": "為", "lemma": "為", "tag": "adposition"},
       {"unsandhied": "作", "lemma": "作", "tag": "verb"},
       {"unsandhied": "衰惱", "lemma": "衰惱", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911c15_5",
@@ -1467,7 +1597,8 @@
       {"unsandhied": "等", "lemma": "等", "tag": "particle"},
       {"unsandhied": "驚動", "lemma": "驚動", "tag": "verb"},
       {"unsandhied": "怖畏", "lemma": "怖畏", "tag": "verb"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911c15_10",
@@ -1477,10 +1608,11 @@
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T21n1394_p0911c15",
     "full_analysis": [
       {"unsandhied": "當", "lemma": "當", "tag": "auxiliary"},
-      {"unsandhied": "如", "lemma": "如", "tag": "verb"},
+      {"unsandhied": "如", "lemma": "如", "tag": "subordinating conjunction"},
       {"unsandhied": "我", "lemma": "我", "tag": "pronoun"},
       {"unsandhied": "教", "lemma": "教", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911c16_1",
@@ -1498,7 +1630,8 @@
       {"unsandhied": "汝", "lemma": "汝", "tag": "pronoun"},
       {"unsandhied": "等", "lemma": "等", "tag": "particle"},
       {"unsandhied": "頭", "lemma": "頭", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911c16_11",
@@ -1513,9 +1646,9 @@
       {"unsandhied": "分", "lemma": "分", "tag": "noun"},
       {"unsandhied": "如", "lemma": "如", "tag": "subordinating conjunction"},
       {"unsandhied": "多羅", "lemma": "多羅", "tag": "noun"},
-      {"unsandhied": "樹", "lemma": "樹", "tag": "noun"},
-      {"unsandhied": "枝", "lemma": "枝", "tag": "noun"}
-    ]
+      {"unsandhied": "樹枝", "lemma": "樹枝", "tag": "noun"}
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911c17_8",
@@ -1531,7 +1664,8 @@
       {"unsandhied": "說", "lemma": "說", "tag": "verb"},
       {"unsandhied": "呪", "lemma": "呪", "tag": "noun"},
       {"unsandhied": "曰", "lemma": "曰", "tag": "verb"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911c18_0",
@@ -1540,14 +1674,18 @@
     "analyzed": "南 無 佛 陀 四 野   南 無 達 摩 四 野 ",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T21n1394_p0911c18",
     "full_analysis": [
-      {"unsandhied": "南無", "lemma": "南無", "tag": "proper noun"},
+      {"unsandhied": "南無", "lemma": "南無", "tag": "interjection"},
       {"unsandhied": "佛陀", "lemma": "佛陀", "tag": "noun"},
       {"unsandhied": "四", "lemma": "四", "tag": "numeral"},
       {"unsandhied": "野", "lemma": "野", "tag": "noun"},
-      {"unsandhied": "南無", "lemma": "南無", "tag": "proper noun"},
-      {"unsandhied": "達摩", "lemma": "達摩", "tag": "proper noun"},
+      {"unsandhied": "南無", "lemma": "南無", "tag": "adverb"},
+      {"unsandhied": "達摩", "lemma": "達摩", "tag": "noun"},
       {"unsandhied": "四", "lemma": "四", "tag": "numeral"},
       {"unsandhied": "野", "lemma": "野", "tag": "noun"}
+    ],
+    "named_entities": [
+      {"text": "野", "type": "PLACE", "words": [3, 4]},
+      {"text": "野", "type": "PLACE", "words": [7, 8]}
     ]
   },
   {
@@ -1557,10 +1695,9 @@
     "analyzed": "南 無 僧 伽 四 野 今 為 弟 子 某 甲 承 佛 威 力 而 說 神 呪  ",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T21n1394_p0911c20",
     "full_analysis": [
-      {"unsandhied": "南無", "lemma": "南無", "tag": "proper noun"},
+      {"unsandhied": "南無", "lemma": "南無", "tag": "interjection"},
       {"unsandhied": "僧伽", "lemma": "僧伽", "tag": "noun"},
-      {"unsandhied": "四", "lemma": "四", "tag": "numeral"},
-      {"unsandhied": "野", "lemma": "野", "tag": "noun"},
+      {"unsandhied": "四野", "lemma": "四野", "tag": "numeral"},
       {"unsandhied": "今", "lemma": "今", "tag": "adverb"},
       {"unsandhied": "為", "lemma": "為", "tag": "adposition"},
       {"unsandhied": "弟子", "lemma": "弟子", "tag": "noun"},
@@ -1571,7 +1708,8 @@
       {"unsandhied": "而", "lemma": "而", "tag": "coordinating conjunction"},
       {"unsandhied": "說", "lemma": "說", "tag": "verb"},
       {"unsandhied": "神呪", "lemma": "神呪", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911c21_0",
@@ -1592,7 +1730,8 @@
       {"unsandhied": "莫", "lemma": "莫", "tag": "adverb"},
       {"unsandhied": "惱", "lemma": "惱", "tag": "verb"},
       {"unsandhied": "我", "lemma": "我", "tag": "pronoun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911c22_0",
@@ -1613,7 +1752,8 @@
       {"unsandhied": "莫", "lemma": "莫", "tag": "adverb"},
       {"unsandhied": "惱", "lemma": "惱", "tag": "verb"},
       {"unsandhied": "我", "lemma": "我", "tag": "pronoun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911c23_14",
@@ -1624,7 +1764,7 @@
     "full_analysis": [
       {"unsandhied": "我", "lemma": "我", "tag": "pronoun"},
       {"unsandhied": "有", "lemma": "有", "tag": "verb"},
-      {"unsandhied": "一切", "lemma": "一切", "tag": "noun"},
+      {"unsandhied": "一切", "lemma": "一切", "tag": "adjective"},
       {"unsandhied": "大", "lemma": "大", "tag": "adjective"},
       {"unsandhied": "慈", "lemma": "慈", "tag": "noun"},
       {"unsandhied": "大", "lemma": "大", "tag": "adjective"},
@@ -1632,7 +1772,8 @@
       {"unsandhied": "愍念", "lemma": "愍念", "tag": "verb"},
       {"unsandhied": "一切", "lemma": "一切", "tag": "noun"},
       {"unsandhied": "眾生", "lemma": "眾生", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911c24_5",
@@ -1649,7 +1790,8 @@
       {"unsandhied": "還", "lemma": "還", "tag": "verb"},
       {"unsandhied": "所", "lemma": "所", "tag": "particle"},
       {"unsandhied": "屬", "lemma": "屬", "tag": "verb"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911c24_16",
@@ -1666,7 +1808,8 @@
       {"unsandhied": "我", "lemma": "我", "tag": "pronoun"},
       {"unsandhied": "弟子", "lemma": "弟子", "tag": "noun"},
       {"unsandhied": "等", "lemma": "等", "tag": "particle"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0911c25_2",
@@ -1679,7 +1822,8 @@
       {"unsandhied": "說", "lemma": "說", "tag": "verb"},
       {"unsandhied": "呪", "lemma": "呪", "tag": "noun"},
       {"unsandhied": "曰", "lemma": "曰", "tag": "verb"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0912a10_8_0",
@@ -1688,9 +1832,11 @@
     "analyzed": "白黑龍王",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T21n1394_p0912a10",
     "full_analysis": [
-      {"unsandhied": "白黑", "lemma": "白黑", "tag": "proper noun"},
-      {"unsandhied": "龍", "lemma": "龍", "tag": "noun"},
-      {"unsandhied": "王", "lemma": "王", "tag": "noun"}
+      {"unsandhied": "白黑", "lemma": "白黑", "tag": "adjective"},
+      {"unsandhied": "龍王", "lemma": "龍王", "tag": "noun"}
+    ],
+    "named_entities": [
+      {"text": "白黑龍王", "type": "DEITY", "words": [0, 2]}
     ]
   },
   {
@@ -1701,8 +1847,10 @@
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T21n1394_p0912a10",
     "full_analysis": [
       {"unsandhied": "善子", "lemma": "善子", "tag": "proper noun"},
-      {"unsandhied": "龍", "lemma": "龍", "tag": "noun"},
-      {"unsandhied": "王", "lemma": "王", "tag": "noun"}
+      {"unsandhied": "龍王", "lemma": "龍王", "tag": "noun"}
+    ],
+    "named_entities": [
+      {"text": "善子龍王", "type": "DEITY", "words": [0, 2]}
     ]
   },
   {
@@ -1713,8 +1861,10 @@
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T21n1394_p0912a10",
     "full_analysis": [
       {"unsandhied": "漚鉢羅", "lemma": "漚鉢羅", "tag": "proper noun"},
-      {"unsandhied": "龍", "lemma": "龍", "tag": "noun"},
-      {"unsandhied": "王", "lemma": "王", "tag": "noun"}
+      {"unsandhied": "龍王", "lemma": "龍王", "tag": "noun"}
+    ],
+    "named_entities": [
+      {"text": "漚鉢羅龍王", "type": "DEITY", "words": [0, 2]}
     ]
   },
   {
@@ -1725,12 +1875,13 @@
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T21n1394_p0912a10",
     "full_analysis": [
       {"unsandhied": "阿耨大", "lemma": "阿耨大", "tag": "proper noun"},
-      {"unsandhied": "龍", "lemma": "龍", "tag": "noun"},
-      {"unsandhied": "王", "lemma": "王", "tag": "noun"},
+      {"unsandhied": "龍王", "lemma": "龍王", "tag": "noun"},
       {"unsandhied": "結界", "lemma": "結界", "tag": "verb"},
       {"unsandhied": "呪", "lemma": "呪", "tag": "noun"},
-      {"unsandhied": "文", "lemma": "文", "tag": "noun"},
-      {"unsandhied": "伽婆致", "lemma": "伽婆致", "tag": "proper noun"}
+      {"unsandhied": "文伽婆致", "lemma": "文伽婆致", "tag": "noun"}
+    ],
+    "named_entities": [
+      {"text": "阿耨大龍王", "type": "DEITY", "words": [0, 2]}
     ]
   },
   {
@@ -1740,8 +1891,9 @@
     "analyzed": "伽婆致",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T21n1394_p0912a10",
     "full_analysis": [
-      {"unsandhied": "伽婆致", "lemma": "伽婆致", "tag": "proper noun"}
-    ]
+      {"unsandhied": "伽婆致", "lemma": "伽婆致", "tag": "noun"}
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0912a10_8_5",
@@ -1750,8 +1902,9 @@
     "analyzed": "悉波呵",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T21n1394_p0912a10",
     "full_analysis": [
-      {"unsandhied": "悉波呵", "lemma": "悉波呵", "tag": "proper noun"}
-    ]
+      {"unsandhied": "悉波呵", "lemma": "悉波呵", "tag": "noun"}
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0912a10_8_6",
@@ -1766,7 +1919,8 @@
       {"unsandhied": "神", "lemma": "神", "tag": "noun"},
       {"unsandhied": "龍", "lemma": "龍", "tag": "noun"},
       {"unsandhied": "王", "lemma": "王", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0912a10_8_7",
@@ -1778,7 +1932,8 @@
       {"unsandhied": "七", "lemma": "七", "tag": "numeral"},
       {"unsandhied": "里", "lemma": "里", "tag": "noun"},
       {"unsandhied": "結界", "lemma": "結界", "tag": "verb"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0912a10_8_8",
@@ -1789,6 +1944,9 @@
     "full_analysis": [
       {"unsandhied": "金剛", "lemma": "金剛", "tag": "noun"},
       {"unsandhied": "宅", "lemma": "宅", "tag": "noun"}
+    ],
+    "named_entities": [
+      {"text": "宅", "type": "PLACE", "words": [1, 2]}
     ]
   },
   {
@@ -1803,7 +1961,8 @@
       {"unsandhied": "大", "lemma": "大", "tag": "adjective"},
       {"unsandhied": "神", "lemma": "神", "tag": "noun"},
       {"unsandhied": "龍王", "lemma": "龍王", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0912a10_8_10",
@@ -1815,7 +1974,8 @@
       {"unsandhied": "七", "lemma": "七", "tag": "numeral"},
       {"unsandhied": "里", "lemma": "里", "tag": "noun"},
       {"unsandhied": "結界", "lemma": "結界", "tag": "verb"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0912a10_8_11",
@@ -1826,6 +1986,9 @@
     "full_analysis": [
       {"unsandhied": "金剛", "lemma": "金剛", "tag": "noun"},
       {"unsandhied": "宅", "lemma": "宅", "tag": "noun"}
+    ],
+    "named_entities": [
+      {"text": "宅", "type": "PLACE", "words": [1, 2]}
     ]
   },
   {
@@ -1838,9 +2001,9 @@
       {"unsandhied": "西", "lemma": "西", "tag": "noun"},
       {"unsandhied": "方", "lemma": "方", "tag": "noun"},
       {"unsandhied": "大", "lemma": "大", "tag": "adjective"},
-      {"unsandhied": "神", "lemma": "神", "tag": "noun"},
-      {"unsandhied": "龍王", "lemma": "龍王", "tag": "noun"}
-    ]
+      {"unsandhied": "神龍王", "lemma": "神龍王", "tag": "noun"}
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0912a10_8_13",
@@ -1852,7 +2015,8 @@
       {"unsandhied": "七", "lemma": "七", "tag": "numeral"},
       {"unsandhied": "里", "lemma": "里", "tag": "noun"},
       {"unsandhied": "結界", "lemma": "結界", "tag": "verb"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0912a10_8_14",
@@ -1863,6 +2027,9 @@
     "full_analysis": [
       {"unsandhied": "金剛", "lemma": "金剛", "tag": "noun"},
       {"unsandhied": "宅", "lemma": "宅", "tag": "noun"}
+    ],
+    "named_entities": [
+      {"text": "宅", "type": "PLACE", "words": [1, 2]}
     ]
   },
   {
@@ -1877,7 +2044,8 @@
       {"unsandhied": "大", "lemma": "大", "tag": "adjective"},
       {"unsandhied": "神", "lemma": "神", "tag": "noun"},
       {"unsandhied": "龍王", "lemma": "龍王", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0912a10_8_16",
@@ -1889,7 +2057,8 @@
       {"unsandhied": "七", "lemma": "七", "tag": "numeral"},
       {"unsandhied": "里", "lemma": "里", "tag": "noun"},
       {"unsandhied": "結界", "lemma": "結界", "tag": "verb"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0912a10_8_17",
@@ -1900,6 +2069,9 @@
     "full_analysis": [
       {"unsandhied": "金剛", "lemma": "金剛", "tag": "noun"},
       {"unsandhied": "宅", "lemma": "宅", "tag": "noun"}
+    ],
+    "named_entities": [
+      {"text": "宅", "type": "PLACE", "words": [1, 2]}
     ]
   },
   {
@@ -1909,16 +2081,15 @@
     "analyzed": "如是三說東方婆鳩深山娑羅伽扠汝百鬼頸著枷",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T21n1394_p0912a10",
     "full_analysis": [
-      {"unsandhied": "如", "lemma": "如", "tag": "subordinating conjunction"},
+      {"unsandhied": "如", "lemma": "如", "tag": "adverb"},
       {"unsandhied": "是", "lemma": "是", "tag": "pronoun"},
       {"unsandhied": "三", "lemma": "三", "tag": "numeral"},
       {"unsandhied": "說", "lemma": "說", "tag": "verb"},
-      {"unsandhied": "東", "lemma": "東", "tag": "noun"},
-      {"unsandhied": "方", "lemma": "方", "tag": "noun"},
-      {"unsandhied": "婆鳩", "lemma": "婆鳩", "tag": "proper noun"},
-      {"unsandhied": "深", "lemma": "深", "tag": "adjective"},
-      {"unsandhied": "山", "lemma": "山", "tag": "noun"},
-      {"unsandhied": "娑羅伽", "lemma": "娑羅伽", "tag": "proper noun"},
+      {"unsandhied": "東方", "lemma": "東方", "tag": "noun"},
+      {"unsandhied": "婆", "lemma": "婆", "tag": "proper noun"},
+      {"unsandhied": "鳩", "lemma": "鳩", "tag": "adjective"},
+      {"unsandhied": "深山", "lemma": "深山", "tag": "adjective"},
+      {"unsandhied": "娑羅伽", "lemma": "娑羅伽", "tag": "noun"},
       {"unsandhied": "扠", "lemma": "扠", "tag": "verb"},
       {"unsandhied": "汝", "lemma": "汝", "tag": "pronoun"},
       {"unsandhied": "百", "lemma": "百", "tag": "numeral"},
@@ -1926,6 +2097,9 @@
       {"unsandhied": "頸", "lemma": "頸", "tag": "noun"},
       {"unsandhied": "著", "lemma": "著", "tag": "verb"},
       {"unsandhied": "枷", "lemma": "枷", "tag": "noun"}
+    ],
+    "named_entities": [
+      {"text": "婆", "type": "DEITY", "words": [5, 6]}
     ]
   },
   {
@@ -1937,10 +2111,10 @@
     "full_analysis": [
       {"unsandhied": "南", "lemma": "南", "tag": "noun"},
       {"unsandhied": "方", "lemma": "方", "tag": "noun"},
-      {"unsandhied": "婆鳩", "lemma": "婆鳩", "tag": "proper noun"},
-      {"unsandhied": "深", "lemma": "深", "tag": "adjective"},
-      {"unsandhied": "山", "lemma": "山", "tag": "noun"},
-      {"unsandhied": "娑羅伽", "lemma": "娑羅伽", "tag": "proper noun"},
+      {"unsandhied": "婆", "lemma": "婆", "tag": "proper noun"},
+      {"unsandhied": "鳩", "lemma": "鳩", "tag": "adjective"},
+      {"unsandhied": "深山", "lemma": "深山", "tag": "adjective"},
+      {"unsandhied": "娑羅伽", "lemma": "娑羅伽", "tag": "noun"},
       {"unsandhied": "扠", "lemma": "扠", "tag": "verb"},
       {"unsandhied": "汝", "lemma": "汝", "tag": "pronoun"},
       {"unsandhied": "百", "lemma": "百", "tag": "numeral"},
@@ -1948,6 +2122,9 @@
       {"unsandhied": "頸", "lemma": "頸", "tag": "noun"},
       {"unsandhied": "著", "lemma": "著", "tag": "verb"},
       {"unsandhied": "枷", "lemma": "枷", "tag": "noun"}
+    ],
+    "named_entities": [
+      {"text": "婆", "type": "DEITY", "words": [2, 3]}
     ]
   },
   {
@@ -1957,12 +2134,10 @@
     "analyzed": "西方婆鳩深山娑羅伽扠汝百鬼頸著枷",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T21n1394_p0912a10",
     "full_analysis": [
-      {"unsandhied": "西", "lemma": "西", "tag": "noun"},
-      {"unsandhied": "方", "lemma": "方", "tag": "noun"},
+      {"unsandhied": "西方", "lemma": "西方", "tag": "noun"},
       {"unsandhied": "婆鳩", "lemma": "婆鳩", "tag": "proper noun"},
-      {"unsandhied": "深", "lemma": "深", "tag": "adjective"},
-      {"unsandhied": "山", "lemma": "山", "tag": "noun"},
-      {"unsandhied": "娑羅伽", "lemma": "娑羅伽", "tag": "proper noun"},
+      {"unsandhied": "深山", "lemma": "深山", "tag": "adjective"},
+      {"unsandhied": "娑羅伽", "lemma": "娑羅伽", "tag": "noun"},
       {"unsandhied": "扠", "lemma": "扠", "tag": "verb"},
       {"unsandhied": "汝", "lemma": "汝", "tag": "pronoun"},
       {"unsandhied": "百", "lemma": "百", "tag": "numeral"},
@@ -1970,6 +2145,9 @@
       {"unsandhied": "頸", "lemma": "頸", "tag": "noun"},
       {"unsandhied": "著", "lemma": "著", "tag": "verb"},
       {"unsandhied": "枷", "lemma": "枷", "tag": "noun"}
+    ],
+    "named_entities": [
+      {"text": "婆鳩", "type": "DEITY", "words": [1, 2]}
     ]
   },
   {
@@ -1982,9 +2160,8 @@
       {"unsandhied": "北", "lemma": "北", "tag": "noun"},
       {"unsandhied": "方", "lemma": "方", "tag": "noun"},
       {"unsandhied": "婆鳩", "lemma": "婆鳩", "tag": "proper noun"},
-      {"unsandhied": "深", "lemma": "深", "tag": "adjective"},
-      {"unsandhied": "山", "lemma": "山", "tag": "noun"},
-      {"unsandhied": "娑羅伽", "lemma": "娑羅伽", "tag": "proper noun"},
+      {"unsandhied": "深山", "lemma": "深山", "tag": "adjective"},
+      {"unsandhied": "娑羅伽", "lemma": "娑羅伽", "tag": "noun"},
       {"unsandhied": "扠", "lemma": "扠", "tag": "verb"},
       {"unsandhied": "汝", "lemma": "汝", "tag": "pronoun"},
       {"unsandhied": "百", "lemma": "百", "tag": "numeral"},
@@ -1992,6 +2169,9 @@
       {"unsandhied": "頸", "lemma": "頸", "tag": "noun"},
       {"unsandhied": "著", "lemma": "著", "tag": "verb"},
       {"unsandhied": "枷", "lemma": "枷", "tag": "noun"}
+    ],
+    "named_entities": [
+      {"text": "婆鳩", "type": "DEITY", "words": [2, 3]}
     ]
   },
   {
@@ -2001,7 +2181,7 @@
     "analyzed": "如是三說主疾病者主頭痛者。",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T21n1394_p0912a10",
     "full_analysis": [
-      {"unsandhied": "如", "lemma": "如", "tag": "subordinating conjunction"},
+      {"unsandhied": "如", "lemma": "如", "tag": "adverb"},
       {"unsandhied": "是", "lemma": "是", "tag": "pronoun"},
       {"unsandhied": "三", "lemma": "三", "tag": "numeral"},
       {"unsandhied": "說", "lemma": "說", "tag": "verb"},
@@ -2011,7 +2191,8 @@
       {"unsandhied": "主", "lemma": "主", "tag": "verb"},
       {"unsandhied": "頭痛", "lemma": "頭痛", "tag": "noun"},
       {"unsandhied": "者", "lemma": "者", "tag": "particle"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0912a10_16",
@@ -2025,7 +2206,8 @@
       {"unsandhied": "舍宅", "lemma": "舍宅", "tag": "noun"},
       {"unsandhied": "門戶", "lemma": "門戶", "tag": "noun"},
       {"unsandhied": "者", "lemma": "者", "tag": "particle"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0912a11_9",
@@ -2044,7 +2226,8 @@
       {"unsandhied": "我", "lemma": "我", "tag": "pronoun"},
       {"unsandhied": "諸", "lemma": "諸", "tag": "particle"},
       {"unsandhied": "弟子", "lemma": "弟子", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0912a12_2",
@@ -2063,7 +2246,8 @@
       {"unsandhied": "作", "lemma": "作", "tag": "verb"},
       {"unsandhied": "七", "lemma": "七", "tag": "numeral"},
       {"unsandhied": "分", "lemma": "分", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0912a12_11",
@@ -2079,7 +2263,8 @@
       {"unsandhied": "說", "lemma": "說", "tag": "verb"},
       {"unsandhied": "偈", "lemma": "偈", "tag": "noun"},
       {"unsandhied": "言", "lemma": "言", "tag": "verb"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0912a13_0",
@@ -2095,7 +2280,8 @@
       {"unsandhied": "安育", "lemma": "安育", "tag": "verb"},
       {"unsandhied": "諸", "lemma": "諸", "tag": "particle"},
       {"unsandhied": "群生", "lemma": "群生", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0912a14_0",
@@ -2111,7 +2297,8 @@
       {"unsandhied": "及", "lemma": "及", "tag": "coordinating conjunction"},
       {"unsandhied": "與", "lemma": "與", "tag": "coordinating conjunction"},
       {"unsandhied": "圊", "lemma": "圊", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0912a15_0",
@@ -2123,12 +2310,14 @@
       {"unsandhied": "起", "lemma": "起", "tag": "verb"},
       {"unsandhied": "心", "lemma": "心", "tag": "noun"},
       {"unsandhied": "興", "lemma": "興", "tag": "verb"},
-      {"unsandhied": "舍室", "lemma": "舍室", "tag": "noun"},
+      {"unsandhied": "舍", "lemma": "舍", "tag": "noun"},
+      {"unsandhied": "室", "lemma": "室", "tag": "noun"},
       {"unsandhied": "動靜", "lemma": "動靜", "tag": "noun"},
       {"unsandhied": "應", "lemma": "應", "tag": "verb"},
       {"unsandhied": "聖", "lemma": "聖", "tag": "adjective"},
       {"unsandhied": "靈", "lemma": "靈", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0912a16_0",
@@ -2145,7 +2334,8 @@
       {"unsandhied": "莫", "lemma": "莫", "tag": "adverb"},
       {"unsandhied": "能", "lemma": "能", "tag": "auxiliary"},
       {"unsandhied": "傾", "lemma": "傾", "tag": "verb"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0912a17_0",
@@ -2164,7 +2354,8 @@
       {"unsandhied": "因", "lemma": "因", "tag": "adposition"},
       {"unsandhied": "之", "lemma": "之", "tag": "pronoun"},
       {"unsandhied": "生", "lemma": "生", "tag": "verb"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0912a18_0",
@@ -2182,7 +2373,8 @@
       {"unsandhied": "破", "lemma": "破", "tag": "verb"},
       {"unsandhied": "魔", "lemma": "魔", "tag": "noun"},
       {"unsandhied": "億千", "lemma": "億千", "tag": "numeral"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0912a19_0",
@@ -2195,11 +2387,13 @@
       {"unsandhied": "慈", "lemma": "慈", "tag": "noun"},
       {"unsandhied": "普", "lemma": "普", "tag": "adverb"},
       {"unsandhied": "潤", "lemma": "潤", "tag": "adjective"},
-      {"unsandhied": "威光", "lemma": "威光", "tag": "noun"},
+      {"unsandhied": "威", "lemma": "威", "tag": "noun"},
+      {"unsandhied": "光", "lemma": "光", "tag": "noun"},
       {"unsandhied": "徹", "lemma": "徹", "tag": "verb"},
       {"unsandhied": "無", "lemma": "無", "tag": "adjective"},
       {"unsandhied": "邊", "lemma": "邊", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0912a20_0",
@@ -2209,15 +2403,15 @@
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T21n1394_p0912a20",
     "full_analysis": [
       {"unsandhied": "莫", "lemma": "莫", "tag": "adverb"},
-      {"unsandhied": "等", "lemma": "等", "tag": "particle"},
+      {"unsandhied": "等", "lemma": "等", "tag": "adjective"},
       {"unsandhied": "咸", "lemma": "咸", "tag": "adverb"},
       {"unsandhied": "歸命", "lemma": "歸命", "tag": "verb"},
       {"unsandhied": "眾", "lemma": "眾", "tag": "adjective"},
       {"unsandhied": "邪", "lemma": "邪", "tag": "noun"},
-      {"unsandhied": "各", "lemma": "各", "tag": "adverb"},
-      {"unsandhied": "自", "lemma": "自", "tag": "adverb"},
+      {"unsandhied": "各自", "lemma": "各自", "tag": "adverb"},
       {"unsandhied": "遷", "lemma": "遷", "tag": "verb"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0912a21_14",
@@ -2238,7 +2432,8 @@
       {"unsandhied": "神", "lemma": "神", "tag": "noun"},
       {"unsandhied": "龍", "lemma": "龍", "tag": "noun"},
       {"unsandhied": "鬼", "lemma": "鬼", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0912a22_7",
@@ -2256,7 +2451,8 @@
       {"unsandhied": "佛", "lemma": "佛", "tag": "noun"},
       {"unsandhied": "告", "lemma": "告", "tag": "verb"},
       {"unsandhied": "言", "lemma": "言", "tag": "verb"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0912a22_16",
@@ -2271,7 +2467,8 @@
       {"unsandhied": "某甲", "lemma": "某甲", "tag": "pronoun"},
       {"unsandhied": "之", "lemma": "之", "tag": "particle"},
       {"unsandhied": "家", "lemma": "家", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0912a23_8",
@@ -2290,7 +2487,8 @@
       {"unsandhied": "𭓟", "lemma": "𭓟", "tag": "noun"},
       {"unsandhied": "北", "lemma": "北", "tag": "noun"},
       {"unsandhied": "堂", "lemma": "堂", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0912a23_18",
@@ -2301,13 +2499,14 @@
     "full_analysis": [
       {"unsandhied": "勅", "lemma": "勅", "tag": "verb"},
       {"unsandhied": "日", "lemma": "日", "tag": "noun"},
-      {"unsandhied": "遊", "lemma": "遊", "tag": "verb"},
+      {"unsandhied": "遊", "lemma": "遊", "tag": "noun"},
       {"unsandhied": "月", "lemma": "月", "tag": "noun"},
       {"unsandhied": "殺", "lemma": "殺", "tag": "verb"},
       {"unsandhied": "土", "lemma": "土", "tag": "noun"},
       {"unsandhied": "府", "lemma": "府", "tag": "noun"},
       {"unsandhied": "將軍", "lemma": "將軍", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0912a24_8",
@@ -2316,12 +2515,16 @@
     "analyzed": "青 龍 白 虎 朱 雀 玄 武  ",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T21n1394_p0912a24",
     "full_analysis": [
-      {"unsandhied": "青", "lemma": "青", "tag": "noun"},
-      {"unsandhied": "龍", "lemma": "龍", "tag": "noun"},
+      {"unsandhied": "青龍", "lemma": "青龍", "tag": "noun"},
       {"unsandhied": "白", "lemma": "白", "tag": "noun"},
       {"unsandhied": "虎", "lemma": "虎", "tag": "noun"},
       {"unsandhied": "朱雀", "lemma": "朱雀", "tag": "noun"},
-      {"unsandhied": "玄武", "lemma": "玄武", "tag": "noun"}
+      {"unsandhied": "玄武", "lemma": "玄武", "tag": "proper noun"}
+    ],
+    "named_entities": [
+      {"text": "虎", "type": "DEITY", "words": [2, 3]},
+      {"text": "朱雀", "type": "DEITY", "words": [3, 4]},
+      {"text": "玄武", "type": "DEITY", "words": [4, 5]}
     ]
   },
   {
@@ -2337,7 +2540,8 @@
       {"unsandhied": "六", "lemma": "六", "tag": "numeral"},
       {"unsandhied": "甲", "lemma": "甲", "tag": "noun"},
       {"unsandhied": "禁忌", "lemma": "禁忌", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0912a25_7",
@@ -2354,7 +2558,8 @@
       {"unsandhied": "妄", "lemma": "妄", "tag": "adverb"},
       {"unsandhied": "東", "lemma": "東", "tag": "noun"},
       {"unsandhied": "西", "lemma": "西", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0912a25_16",
@@ -2370,7 +2575,8 @@
       {"unsandhied": "燒", "lemma": "燒", "tag": "verb"},
       {"unsandhied": "香", "lemma": "香", "tag": "noun"},
       {"unsandhied": "啟聞", "lemma": "啟聞", "tag": "verb"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0912a26_8",
@@ -2386,7 +2592,8 @@
       {"unsandhied": "金剛", "lemma": "金剛", "tag": "noun"},
       {"unsandhied": "之", "lemma": "之", "tag": "particle"},
       {"unsandhied": "地", "lemma": "地", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0912a26_17",
@@ -2402,7 +2609,8 @@
       {"unsandhied": "有", "lemma": "有", "tag": "verb"},
       {"unsandhied": "約", "lemma": "約", "tag": "noun"},
       {"unsandhied": "言", "lemma": "言", "tag": "verb"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0912a27_6",
@@ -2417,7 +2625,8 @@
       {"unsandhied": "不", "lemma": "不", "tag": "adverb"},
       {"unsandhied": "得", "lemma": "得", "tag": "auxiliary"},
       {"unsandhied": "妄", "lemma": "妄", "tag": "adverb"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0912a27_15",
@@ -2434,7 +2643,8 @@
       {"unsandhied": "作", "lemma": "作", "tag": "verb"},
       {"unsandhied": "七", "lemma": "七", "tag": "numeral"},
       {"unsandhied": "分", "lemma": "分", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0912a28_6",
@@ -2446,12 +2656,13 @@
       {"unsandhied": "身", "lemma": "身", "tag": "noun"},
       {"unsandhied": "不", "lemma": "不", "tag": "adverb"},
       {"unsandhied": "得", "lemma": "得", "tag": "auxiliary"},
-      {"unsandhied": "全", "lemma": "全", "tag": "adjective"},
+      {"unsandhied": "全", "lemma": "全", "tag": "verb"},
       {"unsandhied": "不", "lemma": "不", "tag": "adverb"},
       {"unsandhied": "得", "lemma": "得", "tag": "verb"},
       {"unsandhied": "水", "lemma": "水", "tag": "noun"},
       {"unsandhied": "漿", "lemma": "漿", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0912a28_13",
@@ -2460,11 +2671,13 @@
     "analyzed": "去 離 本 宮 宅 舍  ",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T21n1394_p0912a28",
     "full_analysis": [
-      {"unsandhied": "去離", "lemma": "去離", "tag": "verb"},
+      {"unsandhied": "去", "lemma": "去", "tag": "verb"},
+      {"unsandhied": "離", "lemma": "離", "tag": "verb"},
       {"unsandhied": "本", "lemma": "本", "tag": "adjective"},
       {"unsandhied": "宮", "lemma": "宮", "tag": "noun"},
       {"unsandhied": "宅舍", "lemma": "宅舍", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0912a29_7",
@@ -2476,15 +2689,16 @@
       {"unsandhied": "已", "lemma": "已", "tag": "adverb"},
       {"unsandhied": "成", "lemma": "成", "tag": "verb"},
       {"unsandhied": "富貴", "lemma": "富貴", "tag": "noun"},
-      {"unsandhied": "吉", "lemma": "吉", "tag": "adverb"},
+      {"unsandhied": "吉", "lemma": "吉", "tag": "noun"},
       {"unsandhied": "遷", "lemma": "遷", "tag": "verb"},
       {"unsandhied": "田", "lemma": "田", "tag": "noun"},
-      {"unsandhied": "作", "lemma": "作", "tag": "noun"},
+      {"unsandhied": "作", "lemma": "作", "tag": "verb"},
       {"unsandhied": "大", "lemma": "大", "tag": "adverb"},
       {"unsandhied": "得", "lemma": "得", "tag": "verb"},
       {"unsandhied": "所", "lemma": "所", "tag": "particle"},
       {"unsandhied": "願", "lemma": "願", "tag": "verb"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0912a29_14",
@@ -2493,11 +2707,13 @@
     "analyzed": "光 榮 行 來 在 軍  ",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T21n1394_p0912a29",
     "full_analysis": [
-      {"unsandhied": "光榮", "lemma": "光榮", "tag": "adjective"},
-      {"unsandhied": "行來", "lemma": "行來", "tag": "verb"},
+      {"unsandhied": "光榮", "lemma": "光榮", "tag": "noun"},
+      {"unsandhied": "行", "lemma": "行", "tag": "verb"},
+      {"unsandhied": "來", "lemma": "來", "tag": "verb"},
       {"unsandhied": "在", "lemma": "在", "tag": "verb"},
       {"unsandhied": "軍", "lemma": "軍", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0912b01_4",
@@ -2506,13 +2722,15 @@
     "analyzed": "仕 宦 宜 官 門 戶 昌 熾  ",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T21n1394_p0912b01",
     "full_analysis": [
-      {"unsandhied": "仕宦", "lemma": "仕宦", "tag": "verb"},
+      {"unsandhied": "仕", "lemma": "仕", "tag": "verb"},
+      {"unsandhied": "宦", "lemma": "宦", "tag": "noun"},
       {"unsandhied": "宜", "lemma": "宜", "tag": "auxiliary"},
       {"unsandhied": "官", "lemma": "官", "tag": "noun"},
       {"unsandhied": "門", "lemma": "門", "tag": "noun"},
       {"unsandhied": "戶", "lemma": "戶", "tag": "noun"},
       {"unsandhied": "昌熾", "lemma": "昌熾", "tag": "adjective"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0912b01_13",
@@ -2529,7 +2747,8 @@
       {"unsandhied": "慈", "lemma": "慈", "tag": "adjective"},
       {"unsandhied": "子", "lemma": "子", "tag": "noun"},
       {"unsandhied": "孝", "lemma": "孝", "tag": "adjective"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0912b02_3",
@@ -2540,12 +2759,14 @@
     "full_analysis": [
       {"unsandhied": "男", "lemma": "男", "tag": "noun"},
       {"unsandhied": "女", "lemma": "女", "tag": "noun"},
-      {"unsandhied": "忠貞", "lemma": "忠貞", "tag": "adjective"},
+      {"unsandhied": "忠", "lemma": "忠", "tag": "adjective"},
+      {"unsandhied": "貞", "lemma": "貞", "tag": "adjective"},
       {"unsandhied": "兄", "lemma": "兄", "tag": "noun"},
       {"unsandhied": "良", "lemma": "良", "tag": "adjective"},
       {"unsandhied": "弟", "lemma": "弟", "tag": "noun"},
       {"unsandhied": "順", "lemma": "順", "tag": "adjective"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0912b02_12",
@@ -2554,7 +2775,7 @@
     "analyzed": "崇 義 仁 賢 所 願 如 意  ",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T21n1394_p0912b02",
     "full_analysis": [
-      {"unsandhied": "崇", "lemma": "崇", "tag": "adjective"},
+      {"unsandhied": "崇", "lemma": "崇", "tag": "verb"},
       {"unsandhied": "義", "lemma": "義", "tag": "noun"},
       {"unsandhied": "仁", "lemma": "仁", "tag": "adjective"},
       {"unsandhied": "賢", "lemma": "賢", "tag": "adjective"},
@@ -2562,7 +2783,8 @@
       {"unsandhied": "願", "lemma": "願", "tag": "verb"},
       {"unsandhied": "如", "lemma": "如", "tag": "verb"},
       {"unsandhied": "意", "lemma": "意", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0912b03_6",
@@ -2574,14 +2796,15 @@
       {"unsandhied": "十", "lemma": "十", "tag": "numeral"},
       {"unsandhied": "方", "lemma": "方", "tag": "noun"},
       {"unsandhied": "證明", "lemma": "證明", "tag": "verb"},
-      {"unsandhied": "行", "lemma": "行", "tag": "verb"},
+      {"unsandhied": "行", "lemma": "行", "tag": "noun"},
       {"unsandhied": "如", "lemma": "如", "tag": "subordinating conjunction"},
       {"unsandhied": "菩薩", "lemma": "菩薩", "tag": "noun"},
       {"unsandhied": "得", "lemma": "得", "tag": "verb"},
       {"unsandhied": "道", "lemma": "道", "tag": "noun"},
-      {"unsandhied": "如", "lemma": "如", "tag": "subordinating conjunction"},
+      {"unsandhied": "如", "lemma": "如", "tag": "verb"},
       {"unsandhied": "佛", "lemma": "佛", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0912b03_15",
@@ -2597,6 +2820,9 @@
       {"unsandhied": "欲", "lemma": "欲", "tag": "auxiliary"},
       {"unsandhied": "安", "lemma": "安", "tag": "verb"},
       {"unsandhied": "宅", "lemma": "宅", "tag": "noun"}
+    ],
+    "named_entities": [
+      {"text": "阿難", "type": "PERSON", "words": [2, 3]}
     ]
   },
   {
@@ -2606,14 +2832,15 @@
     "analyzed": "露 出 中 庭 然 四 十 九 燈  ",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T21n1394_p0912b04",
     "full_analysis": [
-      {"unsandhied": "露", "lemma": "露", "tag": "adverb"},
+      {"unsandhied": "露", "lemma": "露", "tag": "verb"},
       {"unsandhied": "出", "lemma": "出", "tag": "verb"},
       {"unsandhied": "中", "lemma": "中", "tag": "noun"},
       {"unsandhied": "庭", "lemma": "庭", "tag": "noun"},
       {"unsandhied": "然", "lemma": "然", "tag": "verb"},
       {"unsandhied": "四十九", "lemma": "四十九", "tag": "numeral"},
       {"unsandhied": "燈", "lemma": "燈", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0912b04_15",
@@ -2628,7 +2855,8 @@
       {"unsandhied": "一", "lemma": "一", "tag": "numeral"},
       {"unsandhied": "心", "lemma": "心", "tag": "noun"},
       {"unsandhied": "懺悔", "lemma": "懺悔", "tag": "verb"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0912b05_2",
@@ -2642,7 +2870,8 @@
       {"unsandhied": "方", "lemma": "方", "tag": "noun"},
       {"unsandhied": "諸", "lemma": "諸", "tag": "particle"},
       {"unsandhied": "佛", "lemma": "佛", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0912b05_9",
@@ -2656,6 +2885,9 @@
       {"unsandhied": "白", "lemma": "白", "tag": "verb"},
       {"unsandhied": "佛", "lemma": "佛", "tag": "noun"},
       {"unsandhied": "言", "lemma": "言", "tag": "verb"}
+    ],
+    "named_entities": [
+      {"text": "阿難", "type": "PERSON", "words": [0, 1]}
     ]
   },
   {
@@ -2670,7 +2902,8 @@
       {"unsandhied": "名", "lemma": "名", "tag": "verb"},
       {"unsandhied": "斯", "lemma": "斯", "tag": "pronoun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"}
-    ]
+    ],
+    "named_entities": []
   },
   {
     "segmentnr": "ZH_T21_1394_001:0912b05_20",
@@ -2682,6 +2915,9 @@
       {"unsandhied": "佛", "lemma": "佛", "tag": "noun"},
       {"unsandhied": "語", "lemma": "語", "tag": "verb"},
       {"unsandhied": "阿難", "lemma": "阿難", "tag": "proper noun"}
+    ],
+    "named_entities": [
+      {"text": "阿難", "type": "PERSON", "words": [2, 3]}
     ]
   },
   {
@@ -2697,8 +2933,11 @@
       {"unsandhied": "如來", "lemma": "如來", "tag": "noun"},
       {"unsandhied": "大", "lemma": "大", "tag": "adjective"},
       {"unsandhied": "悲", "lemma": "悲", "tag": "noun"},
-      {"unsandhied": "不可思議", "lemma": "不可思議", "tag": "adverb"},
+      {"unsandhied": "不可思議", "lemma": "不可思議", "tag": "adjective"},
       {"unsandhied": "神力", "lemma": "神力", "tag": "noun"}
+    ],
+    "named_entities": [
+      {"text": "如來大悲不可思議神力", "type": "TEXT", "words": [3, 8]}
     ]
   },
   {
@@ -2713,8 +2952,7 @@
       {"unsandhied": "愍念", "lemma": "愍念", "tag": "verb"},
       {"unsandhied": "眾生", "lemma": "眾生", "tag": "noun"},
       {"unsandhied": "安宅", "lemma": "安宅", "tag": "noun"},
-      {"unsandhied": "破", "lemma": "破", "tag": "verb"},
-      {"unsandhied": "魔", "lemma": "魔", "tag": "noun"},
+      {"unsandhied": "破魔", "lemma": "破魔", "tag": "noun"},
       {"unsandhied": "神呪", "lemma": "神呪", "tag": "noun"},
       {"unsandhied": "佛", "lemma": "佛", "tag": "noun"},
       {"unsandhied": "說", "lemma": "說", "tag": "verb"},
@@ -2726,6 +2964,9 @@
       {"unsandhied": "作", "lemma": "作", "tag": "verb"},
       {"unsandhied": "禮", "lemma": "禮", "tag": "noun"},
       {"unsandhied": "奉行", "lemma": "奉行", "tag": "verb"}
+    ],
+    "named_entities": [
+      {"text": "愍念眾生安宅破魔神呪", "type": "TEXT", "words": [2, 7]}
     ]
   },
   {
@@ -2740,6 +2981,9 @@
       {"unsandhied": "安宅", "lemma": "安宅", "tag": "noun"},
       {"unsandhied": "神呪", "lemma": "神呪", "tag": "noun"},
       {"unsandhied": "經", "lemma": "經", "tag": "noun"}
+    ],
+    "named_entities": [
+      {"text": "佛說安宅神呪經", "type": "TEXT", "words": [0, 5]}
     ]
   }
 ]

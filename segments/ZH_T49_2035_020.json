@@ -11,15 +11,19 @@
       {"unsandhied": "二十三", "lemma": "二十三", "tag": "numeral"},
       {"unsandhied": "人", "lemma": "人", "tag": "noun"},
       {"unsandhied": "本紀", "lemma": "本紀", "tag": "noun"},
-      {"unsandhied": "原文", "lemma": "原文", "tag": "noun"},
+      {"unsandhied": "原", "lemma": "原", "tag": "adjective"},
+      {"unsandhied": "文", "lemma": "文", "tag": "noun"},
       {"unsandhied": "遺失", "lemma": "遺失", "tag": "verb"},
-      {"unsandhied": "佛", "lemma": "佛", "tag": "noun"},
-      {"unsandhied": "祖", "lemma": "祖", "tag": "noun"},
+      {"unsandhied": "佛祖", "lemma": "佛祖", "tag": "noun"},
       {"unsandhied": "統", "lemma": "統", "tag": "noun"},
       {"unsandhied": "紀", "lemma": "紀", "tag": "noun"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
       {"unsandhied": "第", "lemma": "第", "tag": "particle"},
       {"unsandhied": "二十", "lemma": "二十", "tag": "numeral"}
+    ],
+    "named_entities": [
+      {"text": "本紀", "type": "TEXT", "words": [4, 5]},
+      {"text": "佛祖統紀", "type": "TEXT", "words": [8, 11]}
     ]
   },
   {
@@ -31,11 +35,18 @@
     "full_analysis": [
       {"unsandhied": "宋", "lemma": "宋", "tag": "proper noun"},
       {"unsandhied": "景定", "lemma": "景定", "tag": "proper noun"},
-      {"unsandhied": "四明", "lemma": "四明", "tag": "numeral"},
+      {"unsandhied": "四明", "lemma": "四明", "tag": "proper noun"},
       {"unsandhied": "東湖", "lemma": "東湖", "tag": "proper noun"},
       {"unsandhied": "沙門", "lemma": "沙門", "tag": "noun"},
       {"unsandhied": "志磐", "lemma": "志磐", "tag": "proper noun"},
       {"unsandhied": "撰", "lemma": "撰", "tag": "verb"}
+    ],
+    "named_entities": [
+      {"text": "宋", "type": "POLITY", "words": [0, 1]},
+      {"text": "景定", "type": "DATE", "words": [1, 2]},
+      {"text": "四明", "type": "PLACE", "words": [2, 3]},
+      {"text": "東湖", "type": "PLACE", "words": [3, 4]},
+      {"text": "志磐", "type": "PERSON", "words": [5, 6]}
     ]
   },
   {
@@ -49,9 +60,13 @@
       {"unsandhied": "師", "lemma": "師", "tag": "noun"},
       {"unsandhied": "列", "lemma": "列", "tag": "noun"},
       {"unsandhied": "傳", "lemma": "傳", "tag": "noun"},
-      {"unsandhied": "第六", "lemma": "第六", "tag": "particle"},
+      {"unsandhied": "第", "lemma": "第", "tag": "particle"},
+      {"unsandhied": "六", "lemma": "六", "tag": "numeral"},
       {"unsandhied": "之", "lemma": "之", "tag": "particle"},
       {"unsandhied": "十", "lemma": "十", "tag": "numeral"}
+    ],
+    "named_entities": [
+      {"text": "諸師列傳", "type": "TEXT", "words": [0, 4]}
     ]
   },
   {
@@ -70,10 +85,16 @@
       {"unsandhied": "下", "lemma": "下", "tag": "noun"},
       {"unsandhied": "第七", "lemma": "第七", "tag": "numeral"},
       {"unsandhied": "世", "lemma": "世", "tag": "noun"},
-      {"unsandhied": "訥堂", "lemma": "訥堂", "tag": "proper noun"},
-      {"unsandhied": "慧辯", "lemma": "慧辯", "tag": "proper noun"},
+      {"unsandhied": "訥堂慧辯", "lemma": "訥堂慧辯", "tag": "proper noun"},
       {"unsandhied": "法師", "lemma": "法師", "tag": "noun"},
       {"unsandhied": "頑", "lemma": "頑", "tag": "proper noun"}
+    ],
+    "named_entities": [
+      {"text": "嘯巖", "type": "PERSON", "words": [0, 1]},
+      {"text": "虎", "type": "PERSON", "words": [1, 2]},
+      {"text": "廣智", "type": "PERSON", "words": [5, 6]},
+      {"text": "訥堂慧辯", "type": "PERSON", "words": [9, 10]},
+      {"text": "頑", "type": "PERSON", "words": [11, 12]}
     ]
   },
   {
@@ -84,16 +105,23 @@
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T49n2035_p0241a06",
     "full_analysis": [
       {"unsandhied": "空", "lemma": "空", "tag": "noun"},
-      {"unsandhied": "智覺", "lemma": "智覺", "tag": "noun"},
-      {"unsandhied": "法師", "lemma": "法師", "tag": "noun"},
-      {"unsandhied": "松㵎", "lemma": "松㵎", "tag": "proper noun"},
-      {"unsandhied": "善助", "lemma": "善助", "tag": "proper noun"},
+      {"unsandhied": "智覺", "lemma": "智覺", "tag": "proper noun"},
+      {"unsandhied": "法", "lemma": "法", "tag": "noun"},
+      {"unsandhied": "師", "lemma": "師", "tag": "noun"},
+      {"unsandhied": "松㵎善助", "lemma": "松㵎善助", "tag": "proper noun"},
       {"unsandhied": "法師", "lemma": "法師", "tag": "noun"},
       {"unsandhied": "寒谷", "lemma": "寒谷", "tag": "proper noun"},
       {"unsandhied": "妙暉", "lemma": "妙暉", "tag": "proper noun"},
       {"unsandhied": "法師", "lemma": "法師", "tag": "noun"},
       {"unsandhied": "東山", "lemma": "東山", "tag": "proper noun"},
       {"unsandhied": "夔", "lemma": "夔", "tag": "proper noun"}
+    ],
+    "named_entities": [
+      {"text": "空智覺", "type": "PERSON", "words": [0, 2]},
+      {"text": "松㵎善助", "type": "PERSON", "words": [4, 5]},
+      {"text": "寒谷妙暉", "type": "PERSON", "words": [6, 8]},
+      {"text": "東山", "type": "PLACE", "words": [9, 10]},
+      {"text": "夔", "type": "PERSON", "words": [10, 11]}
     ]
   },
   {
@@ -106,13 +134,22 @@
       {"unsandhied": "公", "lemma": "公", "tag": "noun"},
       {"unsandhied": "首座", "lemma": "首座", "tag": "noun"},
       {"unsandhied": "東山", "lemma": "東山", "tag": "proper noun"},
-      {"unsandhied": "皎公", "lemma": "皎公", "tag": "proper noun"},
-      {"unsandhied": "法師", "lemma": "法師", "tag": "noun"},
+      {"unsandhied": "皎", "lemma": "皎", "tag": "proper noun"},
+      {"unsandhied": "公", "lemma": "公", "tag": "noun"},
+      {"unsandhied": "法", "lemma": "法", "tag": "noun"},
+      {"unsandhied": "師", "lemma": "師", "tag": "noun"},
       {"unsandhied": "東山", "lemma": "東山", "tag": "proper noun"},
       {"unsandhied": "義問", "lemma": "義問", "tag": "proper noun"},
       {"unsandhied": "書記", "lemma": "書記", "tag": "noun"},
       {"unsandhied": "法明昶", "lemma": "法明昶", "tag": "proper noun"},
       {"unsandhied": "法師", "lemma": "法師", "tag": "noun"}
+    ],
+    "named_entities": [
+      {"text": "東山", "type": "PLACE", "words": [2, 3]},
+      {"text": "皎", "type": "PERSON", "words": [3, 4]},
+      {"text": "東山", "type": "PLACE", "words": [7, 8]},
+      {"text": "義問", "type": "PERSON", "words": [8, 9]},
+      {"text": "法明昶", "type": "PERSON", "words": [10, 11]}
     ]
   },
   {
@@ -122,17 +159,24 @@
     "analyzed": "法嗣法明行依法師寶壇智尚法師同菴憲法師法",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T49n2035_p0241a06",
     "full_analysis": [
-      {"unsandhied": "法嗣", "lemma": "法嗣", "tag": "noun"},
+      {"unsandhied": "法", "lemma": "法", "tag": "noun"},
+      {"unsandhied": "嗣", "lemma": "嗣", "tag": "noun"},
       {"unsandhied": "法明", "lemma": "法明", "tag": "proper noun"},
-      {"unsandhied": "行依", "lemma": "行依", "tag": "noun"},
+      {"unsandhied": "行依", "lemma": "行依", "tag": "proper noun"},
       {"unsandhied": "法師", "lemma": "法師", "tag": "noun"},
       {"unsandhied": "寶壇", "lemma": "寶壇", "tag": "proper noun"},
       {"unsandhied": "智尚", "lemma": "智尚", "tag": "proper noun"},
-      {"unsandhied": "法師", "lemma": "法師", "tag": "noun"},
-      {"unsandhied": "同菴", "lemma": "同菴", "tag": "proper noun"},
-      {"unsandhied": "憲", "lemma": "憲", "tag": "proper noun"},
+      {"unsandhied": "法", "lemma": "法", "tag": "noun"},
+      {"unsandhied": "師", "lemma": "師", "tag": "noun"},
+      {"unsandhied": "同菴憲", "lemma": "同菴憲", "tag": "proper noun"},
       {"unsandhied": "法師", "lemma": "法師", "tag": "noun"},
       {"unsandhied": "法", "lemma": "法", "tag": "noun"}
+    ],
+    "named_entities": [
+      {"text": "法明行依", "type": "PERSON", "words": [2, 4]},
+      {"text": "寶壇", "type": "INSTITUTION", "words": [5, 6]},
+      {"text": "智尚", "type": "PERSON", "words": [6, 7]},
+      {"text": "同菴憲", "type": "PERSON", "words": [9, 10]}
     ]
   },
   {
@@ -143,16 +187,25 @@
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T49n2035_p0241a06",
     "full_analysis": [
       {"unsandhied": "嗣", "lemma": "嗣", "tag": "noun"},
-      {"unsandhied": "圓菴", "lemma": "圓菴", "tag": "proper noun"},
-      {"unsandhied": "行果", "lemma": "行果", "tag": "proper noun"},
+      {"unsandhied": "圓菴行果", "lemma": "圓菴行果", "tag": "proper noun"},
       {"unsandhied": "法師", "lemma": "法師", "tag": "noun"},
-      {"unsandhied": "東林", "lemma": "東林", "tag": "proper noun"},
+      {"unsandhied": "東", "lemma": "東", "tag": "proper noun"},
+      {"unsandhied": "林", "lemma": "林", "tag": "noun"},
       {"unsandhied": "覺先", "lemma": "覺先", "tag": "proper noun"},
       {"unsandhied": "法師", "lemma": "法師", "tag": "noun"},
       {"unsandhied": "香山", "lemma": "香山", "tag": "proper noun"},
       {"unsandhied": "唯一", "lemma": "唯一", "tag": "proper noun"},
       {"unsandhied": "法師", "lemma": "法師", "tag": "noun"},
       {"unsandhied": "浩", "lemma": "浩", "tag": "proper noun"}
+    ],
+    "named_entities": [
+      {"text": "圓菴行果", "type": "PERSON", "words": [1, 2]},
+      {"text": "東", "type": "PLACE", "words": [3, 4]},
+      {"text": "林", "type": "INSTITUTION", "words": [4, 5]},
+      {"text": "覺先", "type": "PERSON", "words": [5, 6]},
+      {"text": "香山", "type": "PLACE", "words": [7, 8]},
+      {"text": "唯一", "type": "PERSON", "words": [8, 9]},
+      {"text": "浩", "type": "PERSON", "words": [10, 11]}
     ]
   },
   {
@@ -162,8 +215,7 @@
     "analyzed": "翁惠川法師石翁法介法師柯山本悟法師虎巖行",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T49n2035_p0241a06",
     "full_analysis": [
-      {"unsandhied": "翁", "lemma": "翁", "tag": "noun"},
-      {"unsandhied": "惠川", "lemma": "惠川", "tag": "proper noun"},
+      {"unsandhied": "翁惠川", "lemma": "翁惠川", "tag": "noun"},
       {"unsandhied": "法師", "lemma": "法師", "tag": "noun"},
       {"unsandhied": "石翁", "lemma": "石翁", "tag": "proper noun"},
       {"unsandhied": "法介", "lemma": "法介", "tag": "proper noun"},
@@ -173,6 +225,13 @@
       {"unsandhied": "法師", "lemma": "法師", "tag": "noun"},
       {"unsandhied": "虎巖", "lemma": "虎巖", "tag": "proper noun"},
       {"unsandhied": "行", "lemma": "行", "tag": "proper noun"}
+    ],
+    "named_entities": [
+      {"text": "翁惠川", "type": "PERSON", "words": [0, 1]},
+      {"text": "石翁法介", "type": "PERSON", "words": [2, 4]},
+      {"text": "柯山", "type": "PLACE", "words": [5, 6]},
+      {"text": "本悟", "type": "PERSON", "words": [6, 7]},
+      {"text": "虎巖行", "type": "PERSON", "words": [8, 10]}
     ]
   },
   {
@@ -182,17 +241,21 @@
     "analyzed": "珪法師石林文藻法師安道清寧法師無聞若訥法",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T49n2035_p0241a06",
     "full_analysis": [
-      {"unsandhied": "珪", "lemma": "珪", "tag": "noun"},
+      {"unsandhied": "珪", "lemma": "珪", "tag": "pronoun"},
       {"unsandhied": "法師", "lemma": "法師", "tag": "noun"},
       {"unsandhied": "石林", "lemma": "石林", "tag": "proper noun"},
       {"unsandhied": "文藻", "lemma": "文藻", "tag": "proper noun"},
       {"unsandhied": "法師", "lemma": "法師", "tag": "noun"},
-      {"unsandhied": "安道", "lemma": "安道", "tag": "proper noun"},
-      {"unsandhied": "清寧", "lemma": "清寧", "tag": "proper noun"},
+      {"unsandhied": "安道清寧", "lemma": "安道清寧", "tag": "proper noun"},
       {"unsandhied": "法師", "lemma": "法師", "tag": "noun"},
-      {"unsandhied": "無聞", "lemma": "無聞", "tag": "proper noun"},
-      {"unsandhied": "若訥", "lemma": "若訥", "tag": "subordinating conjunction"},
+      {"unsandhied": "無聞若訥", "lemma": "無聞若訥", "tag": "proper noun"},
       {"unsandhied": "法", "lemma": "法", "tag": "noun"}
+    ],
+    "named_entities": [
+      {"text": "珪", "type": "PERSON", "words": [0, 1]},
+      {"text": "石林文藻", "type": "PERSON", "words": [2, 4]},
+      {"text": "安道清寧", "type": "PERSON", "words": [5, 6]},
+      {"text": "無聞若訥", "type": "PERSON", "words": [7, 8]}
     ]
   },
   {
@@ -203,15 +266,22 @@
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T49n2035_p0241a06",
     "full_analysis": [
       {"unsandhied": "師", "lemma": "師", "tag": "noun"},
-      {"unsandhied": "聖水", "lemma": "聖水", "tag": "proper noun"},
-      {"unsandhied": "善濟", "lemma": "善濟", "tag": "proper noun"},
+      {"unsandhied": "聖水善濟", "lemma": "聖水善濟", "tag": "proper noun"},
       {"unsandhied": "法師", "lemma": "法師", "tag": "noun"},
       {"unsandhied": "默菴", "lemma": "默菴", "tag": "proper noun"},
       {"unsandhied": "普聞", "lemma": "普聞", "tag": "proper noun"},
-      {"unsandhied": "行人", "lemma": "行人", "tag": "noun"},
+      {"unsandhied": "行", "lemma": "行", "tag": "noun"},
+      {"unsandhied": "人", "lemma": "人", "tag": "noun"},
       {"unsandhied": "退若可昇", "lemma": "退若可昇", "tag": "proper noun"},
       {"unsandhied": "法師", "lemma": "法師", "tag": "noun"},
       {"unsandhied": "石", "lemma": "石", "tag": "proper noun"}
+    ],
+    "named_entities": [
+      {"text": "聖水善濟", "type": "PERSON", "words": [1, 2]},
+      {"text": "默菴普聞", "type": "PERSON", "words": [3, 5]},
+      {"text": "人", "type": "PERSON", "words": [6, 7]},
+      {"text": "退若可昇", "type": "PERSON", "words": [7, 8]},
+      {"text": "石", "type": "PERSON", "words": [9, 10]}
     ]
   },
   {
@@ -221,18 +291,22 @@
     "analyzed": "坡啟法師法嗣無住宗淨法師此卷二十三人本紀",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T49n2035_p0241a06",
     "full_analysis": [
-      {"unsandhied": "坡", "lemma": "坡", "tag": "noun"},
-      {"unsandhied": "啟", "lemma": "啟", "tag": "proper noun"},
+      {"unsandhied": "坡啟", "lemma": "坡啟", "tag": "noun"},
       {"unsandhied": "法師", "lemma": "法師", "tag": "noun"},
-      {"unsandhied": "法嗣", "lemma": "法嗣", "tag": "noun"},
-      {"unsandhied": "無住", "lemma": "無住", "tag": "proper noun"},
-      {"unsandhied": "宗淨", "lemma": "宗淨", "tag": "proper noun"},
+      {"unsandhied": "法", "lemma": "法", "tag": "noun"},
+      {"unsandhied": "嗣", "lemma": "嗣", "tag": "noun"},
+      {"unsandhied": "無住宗淨", "lemma": "無住宗淨", "tag": "proper noun"},
       {"unsandhied": "法師", "lemma": "法師", "tag": "noun"},
       {"unsandhied": "此", "lemma": "此", "tag": "pronoun"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
       {"unsandhied": "二十三", "lemma": "二十三", "tag": "numeral"},
       {"unsandhied": "人", "lemma": "人", "tag": "noun"},
       {"unsandhied": "本紀", "lemma": "本紀", "tag": "noun"}
+    ],
+    "named_entities": [
+      {"text": "坡啟", "type": "PERSON", "words": [0, 1]},
+      {"text": "無住宗淨", "type": "PERSON", "words": [4, 5]},
+      {"text": "本紀", "type": "TEXT", "words": [10, 11]}
     ]
   },
   {
@@ -242,16 +316,19 @@
     "analyzed": "原文遺失佛祖統紀卷第二十終",
     "cbeta_link": "https://cbetaonline.dila.edu.tw/zh/T49n2035_p0241a06",
     "full_analysis": [
-      {"unsandhied": "原文", "lemma": "原文", "tag": "noun"},
+      {"unsandhied": "原", "lemma": "原", "tag": "adjective"},
+      {"unsandhied": "文", "lemma": "文", "tag": "noun"},
       {"unsandhied": "遺失", "lemma": "遺失", "tag": "verb"},
-      {"unsandhied": "佛", "lemma": "佛", "tag": "noun"},
-      {"unsandhied": "祖", "lemma": "祖", "tag": "noun"},
+      {"unsandhied": "佛祖", "lemma": "佛祖", "tag": "noun"},
       {"unsandhied": "統", "lemma": "統", "tag": "noun"},
       {"unsandhied": "紀", "lemma": "紀", "tag": "noun"},
       {"unsandhied": "卷", "lemma": "卷", "tag": "noun"},
       {"unsandhied": "第", "lemma": "第", "tag": "particle"},
       {"unsandhied": "二十", "lemma": "二十", "tag": "numeral"},
-      {"unsandhied": "終", "lemma": "終", "tag": "verb"}
+      {"unsandhied": "終", "lemma": "終", "tag": "noun"}
+    ],
+    "named_entities": [
+      {"text": "佛祖統紀", "type": "TEXT", "words": [3, 6]}
     ]
   }
 ]
